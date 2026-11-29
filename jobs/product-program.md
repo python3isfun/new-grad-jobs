@@ -1,6 +1,6 @@
 # 📋 Product & Program
 
-**5 roles** · updated `2026-11-28 16:23 UTC` · [← all categories](../README.md)
+**5 roles** · updated `2026-11-29 16:22 UTC` · [← all categories](../README.md)
 
 Newest first. A role posted in several cities is listed once, with `+N` for the others (0 extra postings folded in); every one is in [`listings.json`](../data/listings.json). At most 8 per employer here — the full set is in the JSON.
 
@@ -8,11 +8,11 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 
 | Company | Role | Term | Location | Salary | Age | Apply |
 |---|---|---|---|---|---|---|
-| General Dynamics | Entry Level Engineer- Systems - Hull Planning Yard | — | Groton, CT | — | 33d | [apply](https://careers-gdeb.icims.com/jobs/21160/entry-level-engineer--systems---hull-planning-yard/job?in_iframe=1) |
-| UICGS / Bowhead Family of Companies | Junior Systems/ S&amp;T Engineer | — | Stafford, VA | $75,000–$90,000 | 35d | [apply](https://bowheadcareers-uicalaska.icims.com/jobs/26403/junior-systems--s%26t-engineer/job?in_iframe=1) |
-| Torch Technologies | Missile Defense Systems Engineer/Analyst-Entry Level | — | Huntsville, AL | — | 38d | [apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Missile-Defense-Systems-Engineer-Analyst-Entry-Level_R2071) |
-| MGAC | Data Center Construction- Junior to Mid Project Manager (Cost) | — | Fort Wayne, IN | — | 39d | [apply](https://job-boards.greenhouse.io/mgac/jobs/4458889009) |
-| MGAC | Data Center Construction- Junior to Mid Project Manager | — | Raleigh, NC | — | 42d | [apply](https://job-boards.greenhouse.io/mgac/jobs/4095220009) |
+| General Dynamics | Entry Level Engineer- Systems - Hull Planning Yard | — | Groton, CT | — | 34d | [apply](https://careers-gdeb.icims.com/jobs/21160/entry-level-engineer--systems---hull-planning-yard/job?in_iframe=1) |
+| UICGS / Bowhead Family of Companies | Junior Systems/ S&amp;T Engineer | — | Stafford, VA | $75,000–$90,000 | 36d | [apply](https://bowheadcareers-uicalaska.icims.com/jobs/26403/junior-systems--s%26t-engineer/job?in_iframe=1) |
+| Torch Technologies | Missile Defense Systems Engineer/Analyst-Entry Level | — | Huntsville, AL | — | 39d | [apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Missile-Defense-Systems-Engineer-Analyst-Entry-Level_R2071) |
+| MGAC | Data Center Construction- Junior to Mid Project Manager (Cost) | — | Fort Wayne, IN | — | 40d | [apply](https://job-boards.greenhouse.io/mgac/jobs/4458889009) |
+| MGAC | Data Center Construction- Junior to Mid Project Manager | — | Raleigh, NC | — | 43d | [apply](https://job-boards.greenhouse.io/mgac/jobs/4095220009) |
 
 [← back to the front page](../README.md)
 

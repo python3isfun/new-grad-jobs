@@ -1,141 +1,131 @@
 # 🏗️ Civil & Environmental
 
-**147 roles** · updated `2026-11-28 16:23 UTC` · [← all categories](../README.md)
+**137 roles** · updated `2026-11-29 16:22 UTC` · [← all categories](../README.md)
 
-Newest first. A role posted in several cities is listed once, with `+N` for the others (37 extra postings folded in); every one is in [`listings.json`](../data/listings.json). At most 8 per employer here — the full set is in the JSON.
+Newest first. A role posted in several cities is listed once, with `+N` for the others (29 extra postings folded in); every one is in [`listings.json`](../data/listings.json). At most 8 per employer here — the full set is in the JSON.
 
 **Legend:** 🛂 does **not** sponsor visas · 🇺🇸 requires US citizenship · 🌏 sponsorship available — each read from the posting's own text. No marker means neither source says anything.
 
 | Company | Role | Term | Location | Salary | Age | Apply |
 |---|---|---|---|---|---|---|
-| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | — | Nashville, TN | — | 25d | [apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4463385009) |
-| LOCKHEED MARTIN | Project Engineer Asc - Early Career | — | Cape Canaveral, FL +2 | — | 25d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477304200) |
-| WSP | Entry-Level Structural Engineer - Hydraulic Structures | — | Sacramento, CA | — | 25d | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98451) |
-| WSP | Early Career Structural Engineer | — | San Francisco, CA | — | 25d | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98663) |
-| WSP | Early Career Environmental Engineering | — | Minneapolis, MN | — | 25d | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98658) |
-| Hazen and Sawyer | Assistant Engineer (Entry-level) | — | Seattle, WA | — | 25d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=92597001-ac6f-4a45-92ec-13f78d7b2194&jobId=9200597273787_1&lang=en_US) |
-| E2 Optics | Junior Project Engineer | — | Cedar Rapids, IA | — | 26d | [apply](https://careers-e2optics.icims.com/jobs/3996/junior-project-engineer-/job?in_iframe=1) |
-| Shannon & Wilson | Geotechnical Engineer (Entry-Level) | — | Boise, ID | — | 26d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4615779/2ac3d74b-b7c4-4f20-a84f-64f048df636e) |
-| GoldenWolf | Junior Construction Project Engineer - Federal Construction | — | Richmond, KY +1 | — | 28d | [apply](https://golden-wolf-llc.careerplug.com/jobs/3669611) |
-| TTL | Entry-Level Construction Quality Assurance Field Technician | — | Tuscaloosa, AL | — | 28d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=594ce148-8cd1-499a-af36-586c4855d27c&jobId=9207704278144_9&lang=en_US) |
-| Geosyntec Consultants | Early-Career Geotechnical Engineer | — | Houston, TX +1 | — | 28d | [apply](https://careers-geosyntec.icims.com/jobs/5039/early-career-geotechnical-engineer/job?in_iframe=1) |
-| AECOM | Entry-Level Water Resources Engineer | — | Conshohocken, PA +3 | — | 28d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000158822899) |
-| WSP | Early Career Structural Engineer - Buildings | — | Boston, MA | — | 28d | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98236) |
-| Building & Earth Sciences | $18/hr. - Construction Field Technician Trainee | — | Tulsa, OK +1 | — | 29d | [apply](https://careers-buildingandearth.icims.com/jobs/5594/%2418-hr.---construction-field-technician-trainee/job?in_iframe=1) |
-| Building & Earth Sciences | $17/hr. - Construction Field Technician Trainee | — | Columbus, GA | — | 29d | [apply](https://careers-buildingandearth.icims.com/jobs/5586/%2417-hr.---construction-field-technician-trainee/job?in_iframe=1) |
-| TERRACON | Entry Level Environmental Scientist Ecologist | — | Savannah, GA | — | 29d | [apply](https://careers.terracon.com/job/savannah/entry-level-environmental-scientist-ecologist/37184/102589804832) |
-| Kleinfelder | Entry Level Water Resources Engineer | — | Boston, MA | — | 29d | [apply](https://careers-kleinfelder.icims.com/jobs/10553/entry-level-water-resources-engineer/job?in_iframe=1) |
-| Langan Engineering & Environmental Services | Entry-Level Environmental Engineer, Geologist, or Scientist | — | Philadelphia, PA | — | 29d | [apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4465003009) |
-| Wade Trim | Entry Level Civil/Environmental Engineer - #3078 | — | Taylor, MI | — | 29d | [apply](https://jobs.lever.co/wadetrim/0f5dc0d3-1224-482c-80b3-3b98d3bcf1b7) |
-| GFT | Entry Level Geotechnical Engineer | — | Mechanicsburg, PA | — | 29d | [apply](https://careers-gannettfleming.icims.com/jobs/15022/entry-level-geotechnical-engineer/job?in_iframe=1) |
-| Olsson | Entry-Level Geotechnical Engineer (EIT) | — | Denver, CO | — | 30d | [apply](https://job-boards.greenhouse.io/olsson/jobs/5466862008) |
-| civ.works | Entry Level Site/Civil Engineer | — | Richmond, VA +3 | — | 30d | [apply](https://careers-dewberry.icims.com/jobs/16553/entry-level-site-civil-engineer/job?in_iframe=1) |
-| Intertek | Entry-Level Field Technician - Construction Materials Testing | — | Orlando, FL +3 | — | 30d | [apply](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16187) |
-| Simpson Gumpertz & Heger | Entry-Level, Structural Engineer | — | Portland, ME | — | 30d | [apply](https://www.sgh.com/careers/job-openings/view-job/8922349002?gh_jid=8922349002) |
-| Advantage Engineers, LLC, A Network Connex | Junior Field Technician (L1) - Data Centers | — | Columbus, OH | — | 30d | [apply](https://jobs.lever.co/networkconnex/63e0eee2-d5d6-455c-a4c1-ce918aa2d62a) |
-| Intertek Building & Construction | Entry-Level Field Technician - Construction Materials Testing | — | Orlando, FL +3 | — | 30d | [apply](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/16187) |
-| WSP | Early Career Civil/Structural Engineer - Renewables | — | Billings, MT | — | 30d | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96745) |
-| Kleinfelder | Entry-Level Geotechnical Engineer or Engineering Geologist | — | Exton, PA | — | 30d | [apply](https://careers-kleinfelder.icims.com/jobs/10512/entry-level-geotechnical-engineer-or-engineering-geologist/job?in_iframe=1) |
-| Wade Trim | Entry Level Civil/Environmental Engineer - #3076 | — | Detroit, MI | — | 30d | [apply](https://jobs.lever.co/wadetrim/fa21286f-94e6-48a7-acdd-006b03144a75) |
-| Kimley-Horn | Entry-Level Civil Design Technician - Land Development | — | Saint Paul, MN | — | 30d | [apply](https://careers-kimley-horn.icims.com/jobs/27405/entry-level-civil-design-technician---land-development/job?in_iframe=1) |
-| AMT Engineering | Entry Level Transportation Engineer - December 2026 | 2026 | Towson, MD | — | 30d | [apply](https://jobs.lever.co/amtengineering/e73e9177-1be1-4a33-b389-cc771aca28c1) |
-| AECOM | Entry-Level Structural Engineer - Hiring Event with AECOM - Arlington, VA | — | Hunt Valley, MD | — | 30d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000158335424) |
-| AECOM | Entry-Level Highway Design Engineer | — | Pittsburgh, PA | — | 31d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000157943553) |
-| PULLMAN | Construction Project Engineer (Entry Level) - Chicago | — | Chicago, IL | — | 31d | [apply](https://structural.wd12.myworkdayjobs.com/PULLMANCAREERS/job/Chicago-IL/Construction-Project-Engineer--Entry-Level----Chicago_JR-6828) |
-| SCS Engineers | Entry Level Civil Or Environmental Engineer Houston Tx | — | Houston, TX | $65,000–$72,000 | 31d | [apply](https://www.scsengineers.com/job/entry-level-civil-or-environmental-engineer-houston-tx/) |
-| SCS Engineers | Entry Level Civil Or Environmental Engineer Fort Worth Tx | — | Fort Worth, TX | $65,000–$70,000 | 31d | [apply](https://www.scsengineers.com/job/entry-level-civil-or-environmental-engineer-fort-worth-tx/) |
-| Hazen and Sawyer | Assistant Engineer I (Entry-Level) | — | Charlottesville, VA +1 | — | 31d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=92597001-ac6f-4a45-92ec-13f78d7b2194&jobId=9201095950386_4&lang=en_US) |
-| Kimley-Horn | Structural Design Technician - Entry-Level | — | Saint Paul, MN | — | 31d | [apply](https://careers-kimley-horn.icims.com/jobs/27363/structural-design-technician---entry-level/job?in_iframe=1) |
-| AECOM | Entry-Level Water/Wastewater Engineer | — | North Charleston, SC | — | 31d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000158146309) |
-| VHB | Entry Level Traffic Engineer - 2027 Graduate | 2027 | Wethersfield, CT | — | 31d | [apply](https://careers-vhb.icims.com/jobs/6449/entry-level-traffic-engineer---2027-graduate/job?in_iframe=1) |
-| AECOM | Entry Level Roadway Engineer | — | Ridgeland, MS | — | 31d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000158112086) |
-| AECOM | Entry-Level Civil Engineer - Hiring Event with AECOM – Atlanta, GA | — | Atlanta, GA | — | 32d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000158088859) |
-| WSP | Early Career Civil Engineer | — | Raleigh, NC +1 | — | 32d | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98268) |
-| EA Engineering, Science, and Technology, Inc., PBC | Early Career Environmental Engineer | — | Albuquerque, NM | — | 32d | [apply](https://eaest.com/apply-now/?gh_jid=5461778008) |
-| Sargent Lundy | Structural Engineer 1 (Entry-Level) - Nuclear (January 2027) | 2027 | Warrenville, IL +2 | — | 32d | [apply](https://careers-sargentlundy.icims.com/jobs/28242/structural-engineer-1-%28entry-level%29---nuclear-%28january-2027%29/job?in_iframe=1) |
-| AECOM | Entry-Level Deputy Project Manager | — | Philadelphia, PA | — | 33d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000157843708) |
-| AECOM | Entry-Level Civil Engineer - Remediation | — | Conshohocken, PA | — | 33d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000157713139) |
-| Omb Electrical Engineers | Entry Level Commissioning Engineer | — | New York, NY | — | 35d | [apply](https://recruiting2.ultipro.com/SAL1016SALO/JobBoard/3347ce03-ba60-4bdc-8af2-26369c80b18f/OpportunityDetail?opportunityId=816dfdaf-7fb0-4a71-bd3b-eed0e49c513c) |
-| Exp Federal | Jr. Project Coordinator - Construction & Mission Support | — | Chicago, IL | — | 35d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25038cea-e9b1-4806-8553-40e00bd99997&jobId=9200929233667_3&lang=en_US) |
-| Walsh Group, The | Project Engineer - Entry Level - December 2026 Grads - Milwaukee Region | 2026 | Mount Pleasant, WI | — | 35d | [apply](https://walshgroup.jobs/jobs/project-engineer-entry-level-december-2026-grads-milwaukee-region/F044E717702D4F499D91A88FC88C71F0) |
-| Omb Electrical Engineers | Entry Level Structural Engineer | — | New York, NY | — | 35d | [apply](https://recruiting2.ultipro.com/SAL1016SALO/JobBoard/3347ce03-ba60-4bdc-8af2-26369c80b18f/OpportunityDetail?opportunityId=ccae0613-6d27-4d7d-8ed4-3e06114f0392) |
-| Sargent Lundy | Associate Project Manager (Entry Level) - Substation &amp; Transmission | — | Charlotte, NC | — | 35d | [apply](https://careers-sargentlundy.icims.com/jobs/28202/associate-project-manager-%28entry-level%29---substation-%26-transmission/job?in_iframe=1) |
-| 360X Staffing | Apprentice Electricians Commercial Construction | — | Mesa, AZ | — | 35d | [apply](https://360xstaffing.com/jobs/apprentice-electricians-commercial-construction-6127/) |
-| Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | — | Salt Lake City, UT | — | 35d | [apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4453216009) |
-| MGAC | Data Center Construction- Junior to Mid Construction Project Manager (Scheduler) | — | Fort Wayne, IN | — | 36d | [apply](https://job-boards.greenhouse.io/mgac/jobs/4463937009) |
-| Nova Engineering and Environmental | Entry-level Structural Engineer (Forensics) | — | Buford, GA | — | 37d | [apply](https://recruiting.ultipro.com/NOV1013NOVAE/JobBoard/aecd1e88-706d-4e88-b1ad-814f7103d3a9/OpportunityDetail?opportunityId=6645d2cc-17ef-4c10-89ff-0d14fa29678c) |
-| civ.works | Entry Level Civil Engineer | — | New York, NY | — | 37d | [apply](https://careers-dewberry.icims.com/jobs/16266/entry-level-civil-engineer/job?in_iframe=1) |
-| Grand Hotel | Maintenance Engineer, Entry Level - PT | — | Kapaa, HI | $25.00/hr | 37d | [apply](https://careers-davidsonhospitality.icims.com/jobs/30567/maintenance-engineer%2c-entry-level---pt/job?hub=10&amp;in_iframe=1) |
-| Timmons Group | New Graduate Project Engineer I - Transportation Design | — | Richmond, VA | — | 38d | [apply](https://jobs.smartrecruiters.com/TimmonsGroup1/744000156401069) |
-| Lennar Mortgage | Construction Manager Trainee | — | Lakeland, FL +1 | — | 38d | [apply](https://lennar.wd1.myworkdayjobs.com/Lennar_Jobs/job/Lakeland-FL-Job-Posting-Location/Construction-Manager-Trainee_R26_0000003822) |
-| CEI | Entry Level Civil Engineer - Aviation | — | Rochester, NY | — | 38d | [apply](https://jobs-challp.icims.com/jobs/7877/entry-level-civil-engineer---aviation/job?in_iframe=1) |
-| BCCI Construction | Rotational Project Engineer | — | Boston, MA | — | 38d | [apply](https://fa-exrr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/bcci/job/53942) |
-| Abbott Construction | Rotational Project Engineer | — | Boston, MA | — | 38d | [apply](https://fa-exrr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/abbott/job/53942) |
-| LOCKHEED MARTIN | Project Engineer - Early Career | — | Englewood, CO | — | 39d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477451840) |
-| Arcadis | Entry Level Water Engineer | — | Plantation, FL | — | 39d | [apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/45305) |
-| Techno Consult | Jr. Project/Office Engineer (Transportation Infrastructure Programs) | — | Newark, NJ | — | 39d | [apply](https://job-boards.greenhouse.io/techno/jobs/4449659009) |
-| Walsh Group, The | Project Engineer - Entry Level - Nashville, TN - 2026 - 2027 | 2026 | Nashville, TN | — | 39d | [apply](https://walshgroup.jobs/jobs/project-engineer-entry-level-nashville-tn-2026-2027/73ADA332FF684F34B010020444137B62) |
-| Langan Engineering & Environmental Services | Entry-Level Environmental Engineer, Scientist or Geologist | — | Parsippany, NJ | — | 39d | [apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302559009) |
-| Geosyntec Consultants | Early-Career Environmental Remediation Engineer or Geologist | — | Raleigh, NC | — | 39d | [apply](https://careers-geosyntec.icims.com/jobs/4995/early-career-environmental-remediation-engineer-or-geologist/job?in_iframe=1) |
-| J.S. Held | Junior Environmental Consultant | — | Summit, NJ | — | 39d | [apply](https://jobs.smartrecruiters.com/jsheldllc/744000156377669) |
-| EA Engineering, Science, and Technology, Inc., PBC | Early Career Environmental Scientist | — | Anchorage, AK | — | 40d | [apply](https://eaest.com/apply-now/?gh_jid=5455324008) |
-| Magnolia Companies | Wastewater Apprentice | — | Laurel, MD | — | 41d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/3384404/32fedc6b-8102-40b2-84cc-70277e656ab7) |
-| Bluebix Solutions | Structural Engineer Entry Level Jo7d1ovh | — | Midtown Manhattan, NY | $70,000–$100,000 | 41d | [apply](https://www.bluebixinc.com/jobs/structural-engineer-entry-level-jo7d1ovh) |
-| Bluebix Solutions | Jr Construction Project Manager Albany Region Job2bc0zk | — | Ballston, NY | — | 41d | [apply](https://www.bluebixinc.com/jobs/jr-construction-project-manager-albany-region-job2bc0zk) |
-| GFT | Entry Level Structural Engineer | — | Chicago, IL | — | 42d | [apply](https://careers-gannettfleming.icims.com/jobs/14954/entry-level-structural-engineer/job?in_iframe=1) |
-| Kleinfelder | Entry Level Water Resources Engineer-In-Training | — | TX | — | 42d | [apply](https://careers-kleinfelder.icims.com/jobs/10310/entry-level-water-resources-engineer-in-training/job?in_iframe=1) |
-| VHB | Entry-Level Traffic Engineer - 2027 Graduate | 2027 | Tampa, FL | — | 43d | [apply](https://careers-vhb.icims.com/jobs/6425/entry-level-traffic-engineer---2027-graduate/job?in_iframe=1) |
-| WSP | Early Career Geotechnical Engineer | — | Louisville, KY | — | 43d | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97717) |
-| Amentum | Early Career Structural Designer | — | Oak Ridge, TN | — | 43d | [apply](https://veterans.amentumcareers.com/jobs/early-career-structural-designer/3FA8BF5A35134213A9E6C909517B0476) |
-| HNTB | New Grad Civil Engineer I | — | Miami, FL +1 | — | 43d | [apply](https://hntb.wd5.myworkdayjobs.com/HNTB_Careers/job/Miami-FL/New-Grad-Civil-Engineer-I_R-32058-1) |
-| Ardurra | Entry-Level Water/Wastewater Engineer | — | Greenville, SC | — | 43d | [apply](https://recruiting.ultipro.com/KIN1006KEAI/JobBoard/8e199c52-6215-4abe-8c26-7a342cd4ff7e/OpportunityDetail?opportunityId=ccaba723-2530-422a-b82c-8190512817e2) |
-| WSP | Early Career Civil Engineer (Overhead Transmission Lines) | — | Freeport, ME | — | 43d | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97115) |
-| EXP | Junior Structural Engineer | — | Maitland, FL | — | 43d | [apply](https://elcn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/113327) |
-| emwork consultants | Entry-Level Structural Engineer - Restoration | — | Ann Arbor, MI | — | 43d | [apply](https://jobs.lever.co/walkerconsultants/336688de-ea08-44cc-ad29-2997889a0526) |
-| Phlow | Jr. Project Manager, Pharmaceutical R&D | — | VA | — | 44d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4534380/5efe89f9-9c82-4d80-9ca7-f4342e64e752) |
-| Reliance Test & Technology | Junior Range Safety Engineer (877) | — | Patuxent River, MD | $35.10/hr | 44d | [apply](https://careers-rtt.icims.com/jobs/5720/junior-range-safety-engineer-%28877%29/job?in_iframe=1) |
-| Reliance Test & Technology | Junior Range Safety Engineer (876) | — | Patuxent River, MD | $35.10/hr | 44d | [apply](https://careers-rtt.icims.com/jobs/5719/junior-range-safety-engineer-%28876%29/job?in_iframe=1) |
-| Harford County | Water/Wastewater Facility Mechanic Trainee (Perm/FT/Benefits) | — | Perryman, MD | — | 44d | [apply](https://harfordcountymd.wd503.myworkdayjobs.com/Harford_County_External_Career_Site/job/Perryman-MD/Water-Wastewater-Facility-Mechanic-Trainee--Perm-FT-Benefits-_JR000439) |
-| Amentum | Mission Critical Construction Manager (MEP) – Entry Level (GRAD) | — | Sterling, VA | — | 44d | [apply](https://veterans.amentumcareers.com/jobs/mission-critical-construction-manager-mep-entry-level-grad/EAEF1F45E41F45CBBBDBEC3D4C81B6A3) |
-| Coffman Engineers | Fire Protection Engineer (Entry-Level) | — | Bozeman, MT | — | 44d | [apply](https://jobs.smartrecruiters.com/CoffmanEngineersInc/744000155557342) |
-| IMEG | Structural Engineering New Graduate \| San Francisco, CA | — | San Francisco, CA | — | 44d | [apply](https://imeg.wd1.myworkdayjobs.com/Imeg_Careers/job/San-Francisco-CA/Structural-Engineering-New-Graduate---San-Francisco--CA_R-16849) |
-| VHB | Entry Level Transit &amp; Rail Engineer | — | Washington, DC | — | 44d | [apply](https://careers-vhb.icims.com/jobs/6415/entry-level-transit-%26-rail-engineer/job?in_iframe=1) |
-| VHB | Entry Level Structural Engineer | — | Washington, DC | — | 44d | [apply](https://careers-vhb.icims.com/jobs/6416/entry-level-structural-engineer/job?in_iframe=1) |
-| Oldcastle APG | Albany Construction Superintendent Trainee NY | — | Albany, NY | — | 52d | [apply](https://jobs.crh.com/job/Albany-Construction-Superintendent-Trainee-NY-12211/1445318133/) |
-| Simpson Gumpertz & Heger | Entry-Level, Structural Engineer 2027 | 2027 | Los Angeles, CA +1 | — | 57d | [apply](https://www.sgh.com/careers/job-openings/view-job/8860968002?gh_jid=8860968002) |
-| State of Illinois - Illinois Student Assistance Commission | Springfield Civil Engineer Trainee District 6 IL | — | Springfield, IL | — | 58d | [apply](https://illinois.jobs2web.com/job/Springfield-CIVIL-ENGINEER-TRAINEE-DISTRICT-6-IL-62703/1434646300/) |
-| State of Illinois - Illinois Student Assistance Commission | Springfield Civil Engineer Trainee Bureau OF Safety Programs &amp; Engineering IL | — | Springfield, IL | — | 58d | [apply](https://illinois.jobs2web.com/job/Springfield-CIVIL-ENGINEER-TRAINEE-BUREAU-OF-SAFETY-PROGRAMS-&amp;-ENGINEERING-IL-62764/1435446100/) |
-| State of Illinois - Illinois Student Assistance Commission | Springfield Civil Engineer Trainee Bureau OF Operations IL | — | Springfield, IL | — | 58d | [apply](https://illinois.jobs2web.com/job/Springfield-CIVIL-ENGINEER-TRAINEE-BUREAU-OF-OPERATIONS-IL-62764/1435447700/) |
-| State of Illinois - Illinois Student Assistance Commission | Springfield Civil Engineer Trainee Bureau OF Bridges &amp; Structures IL | — | Springfield, IL | — | 58d | [apply](https://illinois.jobs2web.com/job/Springfield-CIVIL-ENGINEER-TRAINEE-BUREAU-OF-BRIDGES-&amp;-STRUCTURES-IL-62764/1434857400/) |
-| State of Illinois - Illinois Student Assistance Commission | Schaumburg Civil Engineer Trainee District 1 IL | — | Schaumburg, IL | — | 58d | [apply](https://illinois.jobs2web.com/job/Schaumburg-CIVIL-ENGINEER-TRAINEE-DISTRICT-1-IL-60196/1434652100/) |
-| State of Illinois - Illinois Student Assistance Commission | Peoria Civil Engineer Trainee District 4 IL | — | Peoria, IL | — | 58d | [apply](https://illinois.jobs2web.com/job/Peoria-CIVIL-ENGINEER-TRAINEE-DISTRICT-4-IL-61602/1434846800/) |
-| State of Illinois - Illinois Student Assistance Commission | Ottawa Civil Engineer Trainee District 3 IL | — | Ottawa, IL | — | 58d | [apply](https://illinois.jobs2web.com/job/Ottawa-CIVIL-ENGINEER-TRAINEE-DISTRICT-3-IL-61350/1434823800/) |
-| State of Illinois - Illinois Student Assistance Commission | Effingham Civil Engineer Trainee District 7 IL | — | Effingham, IL | — | 58d | [apply](https://illinois.jobs2web.com/job/Effingham-CIVIL-ENGINEER-TRAINEE-DISTRICT-7-IL-62401/1435344500/) |
-| BAE Systems | Junior Project Manager | — | Washington, DC +1 | — | 60d | [apply](https://jobs.baesystems.com/global/en/job/130508BR/Junior-Project-Manager) |
-| CHA Consulting | Entry Level Water Wastewater Engineer | — | Albany, NY | — | 60d | [apply](https://jobs-challp.icims.com/jobs/7821/entry-level-water-wastewater-engineer/job?in_iframe=1) |
-| North Wind Group | Jr. Biocontainment Safety Engineer 04248 LBYD Federal | — | BETHESDA, MD | — | 64d | [apply](https://north-wind-group.breezy.hr/p/e4913ec74b2b-jr-biocontainment-safety-engineer-04248-lbyd-federal) |
-| KEP Electric/ IES RESIDENTIAL | Project Engineer - Entry Level | — | Austell, GA | — | 69d | [apply](https://careers-ieselectrical.icims.com/jobs/24275/login) |
-| Simpson Gumpertz & Heger | Entry-level Engineer, Structural Engineering | — | Oakland, CA +1 | — | 72d | [apply](https://www.sgh.com/careers/job-openings/view-job/8701339002?gh_jid=8701339002) |
-| Simpson Gumpertz & Heger | Entry-level Engineer, Fire Protection | — | Los Angeles, CA | — | 72d | [apply](https://www.sgh.com/careers/job-openings/view-job/8700637002?gh_jid=8700637002) |
-| ARCO/Murray | Project Manager, Entry Level | — | Emeryville, CA | — | 72d | [apply](https://job-boards.greenhouse.io/amn/jobs/4391032009) |
-| ARCO/Murray | Construction Project Manager (New Grad 2027) | 2027 | Chicago, IL +3 | — | 72d | [apply](https://job-boards.greenhouse.io/amn/jobs/4379204009) |
-| Dewberry | Entry Level Water Resources Engineer | — | New York, NY | — | 72d | [apply](https://careers-dewberry.icims.com/jobs/16385/entry-level-water-resources-engineer/job?in_iframe=1) |
-| Skanska | Project Engineer (Owner's Agent) - 2027 New Grad | 2027 | Conshohocken, PA | — | 72d | [apply](https://careers-skanska.icims.com/jobs/9086/login) |
-| civ.works | Entry Level Transportation Engineer | — | Roanoke, VA +1 | — | 74d | [apply](https://careers-dewberry.icims.com/jobs/16238/entry-level-transportation-engineer/job?in_iframe=1) |
-| civ.works | Entry Level Highway Engineer | — | Boston, MA | — | 74d | [apply](https://careers-dewberry.icims.com/jobs/16166/entry-level-highway-engineer/job?in_iframe=1) |
-| Wade Trim | Entry Level Civil/Environmental Engineer - #3044 | — | Flint, MI | — | 75d | [apply](https://jobs.lever.co/wadetrim/512dc8a8-d3a2-4ecd-8667-3e6f5518f40d) |
-| Wade Trim | Entry Level Civil/Environmental Engineer - #3042 | — | Pittsburgh, PA | — | 75d | [apply](https://jobs.lever.co/wadetrim/c28b77ff-c888-43ee-9f0d-a5bc69e9ad33) |
-| Snowpine Lodge | Maintenance Engineer - Entry Level | — | Alexandria, VA | — | 75d | [apply](https://careers-davidsonhospitality.icims.com/jobs/28765/maintenance-engineer---entry-level/job?hub=10&amp;in_iframe=1) |
-| Morrison-Maierle | Entry-Level Civil Engineer | — | Billings, MT | — | 76d | [apply](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4052097009) |
-| Barr Engineering | Civil Engineer – Entry Level - 2+ Years – Renewables Focus (Hybrid) | — | Denver, CO | — | 76d | [apply](https://barr.wd1.myworkdayjobs.com/BarrCareers/job/Denver-CO/Civil-Engineer---Entry-Level--Hybrid-_R-102244) |
-| Wade Trim | Entry Level Civil/Environmental Engineer - #3040 | — | Fort Worth, TX | — | 77d | [apply](https://jobs.lever.co/wadetrim/b0084dcc-892e-4d64-854c-8a84dac48a39) |
-| Wade Trim | Entry Level Civil/Environmental Engineer - #3024 | — | Taylor, MI | — | 77d | [apply](https://jobs.lever.co/wadetrim/67ff8eaf-b0ba-4df2-a322-5fdf649b2995) |
-| Wade Trim | Entry Level Civil/Environmental Engineer - #3023 | — | Detroit, MI | — | 77d | [apply](https://jobs.lever.co/wadetrim/832fa425-7a17-456f-ac27-c5354cbe66b9) |
-| Sargent Lundy | Structural Engineer 1 (Entry-Level) - Nuclear (Summer 2027) | Summer 2027 | Warrenville, IL | — | 77d | [apply](https://careers-sargentlundy.icims.com/jobs/26651/structural-engineer-1-%28entry-level%29---nuclear-%28summer-2027%29/job?in_iframe=1) |
-| WorldQuant | Junior Quantitative Project Manager | — | Old Greenwich, CT | — | 77d | [apply](https://job-boards.greenhouse.io/worldquant/jobs/4697683006) |
-| Dewberry | Entry Level Water/Wastewater Engineer | — | Parsippany, NJ | — | 77d | [apply](https://careers-dewberry.icims.com/jobs/16257/entry-level-water-wastewater-engineer/job?in_iframe=1) |
-| civ.works | Entry Level Water Resources Engineer | — | Charlotte, NC +1 | — | 77d | [apply](https://careers-dewberry.icims.com/jobs/16175/entry-level-water-resources-engineer/job?in_iframe=1) |
-| civ.works | Entry Level Structural (Bridge) Engineer | — | Canonsburg, PA | — | 77d | [apply](https://careers-dewberry.icims.com/jobs/16256/entry-level-structural-%28bridge%29-engineer/job?in_iframe=1) |
+| Langan Engineering & Environmental Services | Entry-Level Civil Engineer | — | Nashville, TN | — | 26d | [apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4463385009) |
+| LOCKHEED MARTIN | Project Engineer Asc - Early Career | — | Cape Canaveral, FL +2 | — | 26d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477304200) |
+| WSP | Entry-Level Structural Engineer - Hydraulic Structures | — | Sacramento, CA | — | 26d | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98451) |
+| WSP | Early Career Structural Engineer | — | San Francisco, CA | — | 26d | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98663) |
+| WSP | Early Career Environmental Engineering | — | Minneapolis, MN | — | 26d | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98658) |
+| Hazen and Sawyer | Assistant Engineer (Entry-level) | — | Seattle, WA | — | 26d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=92597001-ac6f-4a45-92ec-13f78d7b2194&jobId=9200597273787_1&lang=en_US) |
+| E2 Optics | Junior Project Engineer | — | Cedar Rapids, IA | — | 27d | [apply](https://careers-e2optics.icims.com/jobs/3996/junior-project-engineer-/job?in_iframe=1) |
+| Shannon & Wilson | Geotechnical Engineer (Entry-Level) | — | Boise, ID | — | 27d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4615779/2ac3d74b-b7c4-4f20-a84f-64f048df636e) |
+| GoldenWolf | Junior Construction Project Engineer - Federal Construction | — | Richmond, KY +1 | — | 29d | [apply](https://golden-wolf-llc.careerplug.com/jobs/3669611) |
+| TTL | Entry-Level Construction Quality Assurance Field Technician | — | Tuscaloosa, AL | — | 29d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=594ce148-8cd1-499a-af36-586c4855d27c&jobId=9207704278144_9&lang=en_US) |
+| Geosyntec Consultants | Early-Career Geotechnical Engineer | — | Houston, TX +1 | — | 29d | [apply](https://careers-geosyntec.icims.com/jobs/5039/early-career-geotechnical-engineer/job?in_iframe=1) |
+| AECOM | Entry-Level Water Resources Engineer | — | Conshohocken, PA +3 | — | 29d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000158822899) |
+| WSP | Early Career Structural Engineer - Buildings | — | Boston, MA | — | 29d | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98236) |
+| Building & Earth Sciences | $18/hr. - Construction Field Technician Trainee | — | Tulsa, OK +1 | — | 30d | [apply](https://careers-buildingandearth.icims.com/jobs/5594/%2418-hr.---construction-field-technician-trainee/job?in_iframe=1) |
+| Building & Earth Sciences | $17/hr. - Construction Field Technician Trainee | — | Columbus, GA | — | 30d | [apply](https://careers-buildingandearth.icims.com/jobs/5586/%2417-hr.---construction-field-technician-trainee/job?in_iframe=1) |
+| TERRACON | Entry Level Environmental Scientist Ecologist | — | Savannah, GA | — | 30d | [apply](https://careers.terracon.com/job/savannah/entry-level-environmental-scientist-ecologist/37184/102589804832) |
+| Kleinfelder | Entry Level Water Resources Engineer | — | Boston, MA | — | 30d | [apply](https://careers-kleinfelder.icims.com/jobs/10553/entry-level-water-resources-engineer/job?in_iframe=1) |
+| Langan Engineering & Environmental Services | Entry-Level Environmental Engineer, Geologist, or Scientist | — | Philadelphia, PA | — | 30d | [apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4465003009) |
+| Wade Trim | Entry Level Civil/Environmental Engineer - #3078 | — | Taylor, MI | — | 30d | [apply](https://jobs.lever.co/wadetrim/0f5dc0d3-1224-482c-80b3-3b98d3bcf1b7) |
+| GFT | Entry Level Geotechnical Engineer | — | Mechanicsburg, PA | — | 30d | [apply](https://careers-gannettfleming.icims.com/jobs/15022/entry-level-geotechnical-engineer/job?in_iframe=1) |
+| Olsson | Entry-Level Geotechnical Engineer (EIT) | — | Denver, CO | — | 31d | [apply](https://job-boards.greenhouse.io/olsson/jobs/5466862008) |
+| civ.works | Entry Level Site/Civil Engineer | — | Richmond, VA +3 | — | 31d | [apply](https://careers-dewberry.icims.com/jobs/16553/entry-level-site-civil-engineer/job?in_iframe=1) |
+| Intertek | Entry-Level Field Technician - Construction Materials Testing | — | Orlando, FL +1 | — | 31d | [apply](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16187) |
+| Simpson Gumpertz & Heger | Entry-Level, Structural Engineer | — | Portland, ME | — | 31d | [apply](https://www.sgh.com/careers/job-openings/view-job/8922349002?gh_jid=8922349002) |
+| Advantage Engineers, LLC, A Network Connex | Junior Field Technician (L1) - Data Centers | — | Columbus, OH | — | 31d | [apply](https://jobs.lever.co/networkconnex/63e0eee2-d5d6-455c-a4c1-ce918aa2d62a) |
+| Intertek Building & Construction | Entry-Level Field Technician - Construction Materials Testing | — | Orlando, FL +1 | — | 31d | [apply](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/16187) |
+| WSP | Early Career Civil/Structural Engineer - Renewables | — | Billings, MT | — | 31d | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96745) |
+| Kleinfelder | Entry-Level Geotechnical Engineer or Engineering Geologist | — | Exton, PA | — | 31d | [apply](https://careers-kleinfelder.icims.com/jobs/10512/entry-level-geotechnical-engineer-or-engineering-geologist/job?in_iframe=1) |
+| Wade Trim | Entry Level Civil/Environmental Engineer - #3076 | — | Detroit, MI | — | 31d | [apply](https://jobs.lever.co/wadetrim/fa21286f-94e6-48a7-acdd-006b03144a75) |
+| Kimley-Horn | Entry-Level Civil Design Technician - Land Development | — | Saint Paul, MN | — | 31d | [apply](https://careers-kimley-horn.icims.com/jobs/27405/entry-level-civil-design-technician---land-development/job?in_iframe=1) |
+| AMT Engineering | Entry Level Transportation Engineer - December 2026 | 2026 | Towson, MD | — | 31d | [apply](https://jobs.lever.co/amtengineering/e73e9177-1be1-4a33-b389-cc771aca28c1) |
+| AECOM | Entry-Level Structural Engineer - Hiring Event with AECOM - Arlington, VA | — | Hunt Valley, MD | — | 31d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000158335424) |
+| AECOM | Entry-Level Highway Design Engineer | — | Pittsburgh, PA | — | 32d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000157943553) |
+| PULLMAN | Construction Project Engineer (Entry Level) - Chicago | — | Chicago, IL | — | 32d | [apply](https://structural.wd12.myworkdayjobs.com/PULLMANCAREERS/job/Chicago-IL/Construction-Project-Engineer--Entry-Level----Chicago_JR-6828) |
+| SCS Engineers | Entry Level Civil Or Environmental Engineer Houston Tx | — | Houston, TX | $65,000–$72,000 | 32d | [apply](https://www.scsengineers.com/job/entry-level-civil-or-environmental-engineer-houston-tx/) |
+| SCS Engineers | Entry Level Civil Or Environmental Engineer Fort Worth Tx | — | Fort Worth, TX | $65,000–$70,000 | 32d | [apply](https://www.scsengineers.com/job/entry-level-civil-or-environmental-engineer-fort-worth-tx/) |
+| Hazen and Sawyer | Assistant Engineer I (Entry-Level) | — | Charlottesville, VA +1 | — | 32d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=92597001-ac6f-4a45-92ec-13f78d7b2194&jobId=9201095950386_4&lang=en_US) |
+| Kimley-Horn | Structural Design Technician - Entry-Level | — | Saint Paul, MN | — | 32d | [apply](https://careers-kimley-horn.icims.com/jobs/27363/structural-design-technician---entry-level/job?in_iframe=1) |
+| AECOM | Entry-Level Water/Wastewater Engineer | — | North Charleston, SC | — | 32d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000158146309) |
+| VHB | Entry Level Traffic Engineer - 2027 Graduate | 2027 | Wethersfield, CT | — | 32d | [apply](https://careers-vhb.icims.com/jobs/6449/entry-level-traffic-engineer---2027-graduate/job?in_iframe=1) |
+| AECOM | Entry Level Roadway Engineer | — | Ridgeland, MS | — | 32d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000158112086) |
+| AECOM | Entry-Level Civil Engineer - Hiring Event with AECOM – Atlanta, GA | — | Atlanta, GA | — | 33d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000158088859) |
+| WSP | Early Career Civil Engineer | — | Raleigh, NC | — | 33d | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98268) |
+| EA Engineering, Science, and Technology, Inc., PBC | Early Career Environmental Engineer | — | Albuquerque, NM | — | 33d | [apply](https://eaest.com/apply-now/?gh_jid=5461778008) |
+| Sargent Lundy | Structural Engineer 1 (Entry-Level) - Nuclear (January 2027) | 2027 | Warrenville, IL +2 | — | 33d | [apply](https://careers-sargentlundy.icims.com/jobs/28242/structural-engineer-1-%28entry-level%29---nuclear-%28january-2027%29/job?in_iframe=1) |
+| AECOM | Entry-Level Deputy Project Manager | — | Philadelphia, PA | — | 34d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000157843708) |
+| AECOM | Entry-Level Civil Engineer - Remediation | — | Conshohocken, PA | — | 34d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000157713139) |
+| Omb Electrical Engineers | Entry Level Commissioning Engineer | — | New York, NY | — | 36d | [apply](https://recruiting2.ultipro.com/SAL1016SALO/JobBoard/3347ce03-ba60-4bdc-8af2-26369c80b18f/OpportunityDetail?opportunityId=816dfdaf-7fb0-4a71-bd3b-eed0e49c513c) |
+| Exp Federal | Jr. Project Coordinator - Construction & Mission Support | — | Chicago, IL | — | 36d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25038cea-e9b1-4806-8553-40e00bd99997&jobId=9200929233667_3&lang=en_US) |
+| Walsh Group, The | Project Engineer - Entry Level - December 2026 Grads - Milwaukee Region | 2026 | Mount Pleasant, WI | — | 36d | [apply](https://walshgroup.jobs/jobs/project-engineer-entry-level-december-2026-grads-milwaukee-region/F044E717702D4F499D91A88FC88C71F0) |
+| Omb Electrical Engineers | Entry Level Structural Engineer | — | New York, NY | — | 36d | [apply](https://recruiting2.ultipro.com/SAL1016SALO/JobBoard/3347ce03-ba60-4bdc-8af2-26369c80b18f/OpportunityDetail?opportunityId=ccae0613-6d27-4d7d-8ed4-3e06114f0392) |
+| Sargent Lundy | Associate Project Manager (Entry Level) - Substation &amp; Transmission | — | Charlotte, NC | — | 36d | [apply](https://careers-sargentlundy.icims.com/jobs/28202/associate-project-manager-%28entry-level%29---substation-%26-transmission/job?in_iframe=1) |
+| 360X Staffing | Apprentice Electricians Commercial Construction | — | Mesa, AZ | — | 36d | [apply](https://360xstaffing.com/jobs/apprentice-electricians-commercial-construction-6127/) |
+| Langan Engineering & Environmental Services | Entry-Level Geotechnical Engineer | — | Salt Lake City, UT | — | 36d | [apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4453216009) |
+| MGAC | Data Center Construction- Junior to Mid Construction Project Manager (Scheduler) | — | Fort Wayne, IN | — | 37d | [apply](https://job-boards.greenhouse.io/mgac/jobs/4463937009) |
+| Nova Engineering and Environmental | Entry-level Structural Engineer (Forensics) | — | Buford, GA | — | 38d | [apply](https://recruiting.ultipro.com/NOV1013NOVAE/JobBoard/aecd1e88-706d-4e88-b1ad-814f7103d3a9/OpportunityDetail?opportunityId=6645d2cc-17ef-4c10-89ff-0d14fa29678c) |
+| civ.works | Entry Level Civil Engineer | — | New York, NY | — | 38d | [apply](https://careers-dewberry.icims.com/jobs/16266/entry-level-civil-engineer/job?in_iframe=1) |
+| Grand Hotel | Maintenance Engineer, Entry Level - PT | — | Kapaa, HI | $25.00/hr | 38d | [apply](https://careers-davidsonhospitality.icims.com/jobs/30567/maintenance-engineer%2c-entry-level---pt/job?hub=10&amp;in_iframe=1) |
+| Timmons Group | New Graduate Project Engineer I - Transportation Design | — | Richmond, VA | — | 39d | [apply](https://jobs.smartrecruiters.com/TimmonsGroup1/744000156401069) |
+| Lennar Mortgage | Construction Manager Trainee | — | Lakeland, FL +1 | — | 39d | [apply](https://lennar.wd1.myworkdayjobs.com/Lennar_Jobs/job/Lakeland-FL-Job-Posting-Location/Construction-Manager-Trainee_R26_0000003822) |
+| CEI | Entry Level Civil Engineer - Aviation | — | Rochester, NY | — | 39d | [apply](https://jobs-challp.icims.com/jobs/7877/entry-level-civil-engineer---aviation/job?in_iframe=1) |
+| BCCI Construction | Rotational Project Engineer | — | Boston, MA | — | 39d | [apply](https://fa-exrr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/bcci/job/53942) |
+| Abbott Construction | Rotational Project Engineer | — | Boston, MA | — | 39d | [apply](https://fa-exrr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/abbott/job/53942) |
+| LOCKHEED MARTIN | Project Engineer - Early Career | — | Englewood, CO | — | 40d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477451840) |
+| Arcadis | Entry Level Water Engineer | — | Plantation, FL | — | 40d | [apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/45305) |
+| Techno Consult | Jr. Project/Office Engineer (Transportation Infrastructure Programs) | — | Newark, NJ | — | 40d | [apply](https://job-boards.greenhouse.io/techno/jobs/4449659009) |
+| Walsh Group, The | Project Engineer - Entry Level - Nashville, TN - 2026 - 2027 | 2026 | Nashville, TN | — | 40d | [apply](https://walshgroup.jobs/jobs/project-engineer-entry-level-nashville-tn-2026-2027/73ADA332FF684F34B010020444137B62) |
+| Langan Engineering & Environmental Services | Entry-Level Environmental Engineer, Scientist or Geologist | — | Parsippany, NJ | — | 40d | [apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302559009) |
+| Geosyntec Consultants | Early-Career Environmental Remediation Engineer or Geologist | — | Raleigh, NC | — | 40d | [apply](https://careers-geosyntec.icims.com/jobs/4995/early-career-environmental-remediation-engineer-or-geologist/job?in_iframe=1) |
+| J.S. Held | Junior Environmental Consultant | — | Summit, NJ | — | 40d | [apply](https://jobs.smartrecruiters.com/jsheldllc/744000156377669) |
+| EA Engineering, Science, and Technology, Inc., PBC | Early Career Environmental Scientist | — | Anchorage, AK | — | 41d | [apply](https://eaest.com/apply-now/?gh_jid=5455324008) |
+| Magnolia Companies | Wastewater Apprentice | — | Laurel, MD | — | 42d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/3384404/32fedc6b-8102-40b2-84cc-70277e656ab7) |
+| Bluebix Solutions | Structural Engineer Entry Level Jo7d1ovh | — | Midtown Manhattan, NY | $70,000–$100,000 | 42d | [apply](https://www.bluebixinc.com/jobs/structural-engineer-entry-level-jo7d1ovh) |
+| Bluebix Solutions | Jr Construction Project Manager Albany Region Job2bc0zk | — | Ballston, NY | — | 42d | [apply](https://www.bluebixinc.com/jobs/jr-construction-project-manager-albany-region-job2bc0zk) |
+| GFT | Entry Level Structural Engineer | — | Chicago, IL | — | 43d | [apply](https://careers-gannettfleming.icims.com/jobs/14954/entry-level-structural-engineer/job?in_iframe=1) |
+| Kleinfelder | Entry Level Water Resources Engineer-In-Training | — | TX | — | 43d | [apply](https://careers-kleinfelder.icims.com/jobs/10310/entry-level-water-resources-engineer-in-training/job?in_iframe=1) |
+| VHB | Entry-Level Traffic Engineer - 2027 Graduate | 2027 | Tampa, FL | — | 44d | [apply](https://careers-vhb.icims.com/jobs/6425/entry-level-traffic-engineer---2027-graduate/job?in_iframe=1) |
+| WSP | Early Career Geotechnical Engineer | — | Louisville, KY | — | 44d | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97717) |
+| Amentum | Early Career Structural Designer | — | Oak Ridge, TN | — | 44d | [apply](https://veterans.amentumcareers.com/jobs/early-career-structural-designer/3FA8BF5A35134213A9E6C909517B0476) |
+| HNTB | New Grad Civil Engineer I | — | Miami, FL +1 | — | 44d | [apply](https://hntb.wd5.myworkdayjobs.com/HNTB_Careers/job/Miami-FL/New-Grad-Civil-Engineer-I_R-32058-1) |
+| Ardurra | Entry-Level Water/Wastewater Engineer | — | Greenville, SC | — | 44d | [apply](https://recruiting.ultipro.com/KIN1006KEAI/JobBoard/8e199c52-6215-4abe-8c26-7a342cd4ff7e/OpportunityDetail?opportunityId=ccaba723-2530-422a-b82c-8190512817e2) |
+| WSP | Early Career Civil Engineer (Overhead Transmission Lines) | — | Freeport, ME | — | 44d | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97115) |
+| EXP | Junior Structural Engineer | — | Maitland, FL | — | 44d | [apply](https://elcn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/113327) |
+| emwork consultants | Entry-Level Structural Engineer - Restoration | — | Ann Arbor, MI | — | 44d | [apply](https://jobs.lever.co/walkerconsultants/336688de-ea08-44cc-ad29-2997889a0526) |
+| Oldcastle APG | Albany Construction Superintendent Trainee NY | — | Albany, NY | — | 53d | [apply](https://jobs.crh.com/job/Albany-Construction-Superintendent-Trainee-NY-12211/1445318133/) |
+| Simpson Gumpertz & Heger | Entry-Level, Structural Engineer 2027 | 2027 | Los Angeles, CA +1 | — | 58d | [apply](https://www.sgh.com/careers/job-openings/view-job/8860968002?gh_jid=8860968002) |
+| State of Illinois - Illinois Student Assistance Commission | Springfield Civil Engineer Trainee District 6 IL | — | Springfield, IL | — | 59d | [apply](https://illinois.jobs2web.com/job/Springfield-CIVIL-ENGINEER-TRAINEE-DISTRICT-6-IL-62703/1434646300/) |
+| State of Illinois - Illinois Student Assistance Commission | Springfield Civil Engineer Trainee Bureau OF Safety Programs &amp; Engineering IL | — | Springfield, IL | — | 59d | [apply](https://illinois.jobs2web.com/job/Springfield-CIVIL-ENGINEER-TRAINEE-BUREAU-OF-SAFETY-PROGRAMS-&amp;-ENGINEERING-IL-62764/1435446100/) |
+| State of Illinois - Illinois Student Assistance Commission | Springfield Civil Engineer Trainee Bureau OF Operations IL | — | Springfield, IL | — | 59d | [apply](https://illinois.jobs2web.com/job/Springfield-CIVIL-ENGINEER-TRAINEE-BUREAU-OF-OPERATIONS-IL-62764/1435447700/) |
+| State of Illinois - Illinois Student Assistance Commission | Springfield Civil Engineer Trainee Bureau OF Bridges &amp; Structures IL | — | Springfield, IL | — | 59d | [apply](https://illinois.jobs2web.com/job/Springfield-CIVIL-ENGINEER-TRAINEE-BUREAU-OF-BRIDGES-&amp;-STRUCTURES-IL-62764/1434857400/) |
+| State of Illinois - Illinois Student Assistance Commission | Schaumburg Civil Engineer Trainee District 1 IL | — | Schaumburg, IL | — | 59d | [apply](https://illinois.jobs2web.com/job/Schaumburg-CIVIL-ENGINEER-TRAINEE-DISTRICT-1-IL-60196/1434652100/) |
+| State of Illinois - Illinois Student Assistance Commission | Peoria Civil Engineer Trainee District 4 IL | — | Peoria, IL | — | 59d | [apply](https://illinois.jobs2web.com/job/Peoria-CIVIL-ENGINEER-TRAINEE-DISTRICT-4-IL-61602/1434846800/) |
+| State of Illinois - Illinois Student Assistance Commission | Ottawa Civil Engineer Trainee District 3 IL | — | Ottawa, IL | — | 59d | [apply](https://illinois.jobs2web.com/job/Ottawa-CIVIL-ENGINEER-TRAINEE-DISTRICT-3-IL-61350/1434823800/) |
+| State of Illinois - Illinois Student Assistance Commission | Effingham Civil Engineer Trainee District 7 IL | — | Effingham, IL | — | 59d | [apply](https://illinois.jobs2web.com/job/Effingham-CIVIL-ENGINEER-TRAINEE-DISTRICT-7-IL-62401/1435344500/) |
+| CHA Consulting | Entry Level Water Wastewater Engineer | — | Albany, NY | — | 61d | [apply](https://jobs-challp.icims.com/jobs/7821/entry-level-water-wastewater-engineer/job?in_iframe=1) |
+| North Wind Group | Jr. Biocontainment Safety Engineer 04248 LBYD Federal | — | BETHESDA, MD | — | 65d | [apply](https://north-wind-group.breezy.hr/p/e4913ec74b2b-jr-biocontainment-safety-engineer-04248-lbyd-federal) |
+| BAE Systems | Junior Project Manager | — | Greenlawn, NY | — | 68d | [apply](https://jobs.baesystems.com/global/en/job/130064BR/Junior-Project-Manager) |
+| KEP Electric/ IES RESIDENTIAL | Project Engineer - Entry Level | — | Austell, GA | — | 70d | [apply](https://careers-ieselectrical.icims.com/jobs/24275/login) |
+| Simpson Gumpertz & Heger | Entry-level Engineer, Structural Engineering | — | Oakland, CA +1 | — | 73d | [apply](https://www.sgh.com/careers/job-openings/view-job/8701339002?gh_jid=8701339002) |
+| Simpson Gumpertz & Heger | Entry-level Engineer, Fire Protection | — | Los Angeles, CA | — | 73d | [apply](https://www.sgh.com/careers/job-openings/view-job/8700637002?gh_jid=8700637002) |
+| ARCO/Murray | Project Manager, Entry Level | — | Emeryville, CA | — | 73d | [apply](https://job-boards.greenhouse.io/amn/jobs/4391032009) |
+| ARCO/Murray | Construction Project Manager (New Grad 2027) | 2027 | Chicago, IL +3 | — | 73d | [apply](https://job-boards.greenhouse.io/amn/jobs/4379204009) |
+| Dewberry | Entry Level Water Resources Engineer | — | New York, NY | — | 73d | [apply](https://careers-dewberry.icims.com/jobs/16385/entry-level-water-resources-engineer/job?in_iframe=1) |
+| Skanska | Project Engineer (Owner's Agent) - 2027 New Grad | 2027 | Conshohocken, PA | — | 73d | [apply](https://careers-skanska.icims.com/jobs/9086/login) |
+| civ.works | Entry Level Transportation Engineer | — | Roanoke, VA +1 | — | 75d | [apply](https://careers-dewberry.icims.com/jobs/16238/entry-level-transportation-engineer/job?in_iframe=1) |
+| civ.works | Entry Level Highway Engineer | — | Boston, MA | — | 75d | [apply](https://careers-dewberry.icims.com/jobs/16166/entry-level-highway-engineer/job?in_iframe=1) |
+| Wade Trim | Entry Level Civil/Environmental Engineer - #3044 | — | Flint, MI | — | 76d | [apply](https://jobs.lever.co/wadetrim/512dc8a8-d3a2-4ecd-8667-3e6f5518f40d) |
+| Wade Trim | Entry Level Civil/Environmental Engineer - #3042 | — | Pittsburgh, PA | — | 76d | [apply](https://jobs.lever.co/wadetrim/c28b77ff-c888-43ee-9f0d-a5bc69e9ad33) |
+| Morrison-Maierle | Entry-Level Civil Engineer | — | Billings, MT | — | 77d | [apply](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4052097009) |
+| Barr Engineering | Civil Engineer – Entry Level - 2+ Years – Renewables Focus (Hybrid) | — | Denver, CO | — | 77d | [apply](https://barr.wd1.myworkdayjobs.com/BarrCareers/job/Denver-CO/Civil-Engineer---Entry-Level--Hybrid-_R-102244) |
+| Wade Trim | Entry Level Civil/Environmental Engineer - #3040 | — | Fort Worth, TX | — | 78d | [apply](https://jobs.lever.co/wadetrim/b0084dcc-892e-4d64-854c-8a84dac48a39) |
+| Wade Trim | Entry Level Civil/Environmental Engineer - #3024 | — | Taylor, MI | — | 78d | [apply](https://jobs.lever.co/wadetrim/67ff8eaf-b0ba-4df2-a322-5fdf649b2995) |
+| Wade Trim | Entry Level Civil/Environmental Engineer - #3023 | — | Detroit, MI | — | 78d | [apply](https://jobs.lever.co/wadetrim/832fa425-7a17-456f-ac27-c5354cbe66b9) |
+| Sargent Lundy | Structural Engineer 1 (Entry-Level) - Nuclear (Summer 2027) | Summer 2027 | Warrenville, IL | — | 78d | [apply](https://careers-sargentlundy.icims.com/jobs/26651/structural-engineer-1-%28entry-level%29---nuclear-%28summer-2027%29/job?in_iframe=1) |
+| WorldQuant | Junior Quantitative Project Manager | — | Old Greenwich, CT | — | 78d | [apply](https://job-boards.greenhouse.io/worldquant/jobs/4697683006) |
+| Dewberry | Entry Level Water/Wastewater Engineer | — | Parsippany, NJ | — | 78d | [apply](https://careers-dewberry.icims.com/jobs/16257/entry-level-water-wastewater-engineer/job?in_iframe=1) |
+| civ.works | Entry Level Water Resources Engineer | — | Charlotte, NC +1 | — | 78d | [apply](https://careers-dewberry.icims.com/jobs/16175/entry-level-water-resources-engineer/job?in_iframe=1) |
+| civ.works | Entry Level Structural (Bridge) Engineer | — | Canonsburg, PA | — | 78d | [apply](https://careers-dewberry.icims.com/jobs/16256/entry-level-structural-%28bridge%29-engineer/job?in_iframe=1) |
 
 [← back to the front page](../README.md)
 
