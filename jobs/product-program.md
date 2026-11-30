@@ -1,6 +1,6 @@
 # 📋 Product & Program
 
-**33 roles** · updated `2026-11-30 11:33 UTC` · [← all categories](../README.md)
+**33 roles** · updated `2026-11-30 16:42 UTC` · [← all categories](../README.md)
 
 Newest first. A role posted in several cities is listed once, with `+N` for the others (8 extra postings folded in); every one is in [`listings.json`](../data/listings.json). At most 8 per employer here — the full set is in the JSON.
 
@@ -10,7 +10,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 |---|---|---|---|---|---|---|
 | Kairos | Supply Acquisition Analyst, Junior | — | St. Inigoes, MD | $55,000–$75,000 | today | [apply](https://kairosinc.applytojob.com/apply/tKG2llrlPe/Supply-Acquisition-Analyst-Junior) |
 | Synectic Solutions | Program/Project/Management Analyst (Junior) – NAVAIR Program Office Support | — | Lexington Park, MD | $75,000–$105,000 | today | [apply](https://synecsolu.applytojob.com/apply/XU5mLWRO1S/ProgramProjectManagement-Analyst-Junior-NAVAIR-Program-Office-Support) |
-| ASM Research, An Accenture Federal Services | Junior Cloud Administrator/Systems Engineer St. Louis, MO (Onsite or Weekly Travel Required) | — | St. Louis, MO | — | today | [apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4731758006?gh_jid=4731758006) |
+| Accenture Federal Services | Junior Cloud Administrator/Systems Engineer St. Louis, MO (Onsite or Weekly Travel Required) | — | St. Louis, MO | — | today | [apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4731758006?gh_jid=4731758006) |
 | LOCKHEED MARTIN | Manufacturing Planner Associate - Early Career | — | Arlington, TX +1 | — | today | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477566820) |
 | Applied Materials Korea | Technical Project Program Management I New College Grad Bachelor S Austin Tx | — | Austin, TX | — | today | [apply](https://jobs.appliedmaterials.com/job/austin/technical-project-program-management-i-new-college-grad-bachelor-s-austin-tx/95/100654815712) |
 | Applied Materials Korea | Technical Project Manager I New College Graduate Bachelors Kalispell Mt | — | Kalispell, MT | — | today | [apply](https://jobs.appliedmaterials.com/job/kalispell/technical-project-manager-i-new-college-graduate-bachelors-kalispell-mt/95/103107047168) |
@@ -23,24 +23,24 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Hitachi Energy | Procurement Junior Analyst (Fixed Term - 1 Year Contract) | — | Remote | — | 32d | [apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/DEAI-HD-AR-Remote/Procurement-IT-Category-Manager--Fixed-Term---1-Year-Contract-_R0149227) |
 | General Dynamics | Entry Level Engineer- Systems - Hull Planning Yard | — | Groton, CT | — | 35d | [apply](https://careers-gdeb.icims.com/jobs/21160/entry-level-engineer--systems---hull-planning-yard/job?in_iframe=1) |
 | UICGS / Bowhead Family of Companies | Junior Systems/ S&amp;T Engineer | — | Stafford, VA | $75,000–$90,000 | 37d | [apply](https://bowheadcareers-uicalaska.icims.com/jobs/26403/junior-systems--s%26t-engineer/job?in_iframe=1) |
-| Torch Technologies | Missile Defense Systems Engineer/Analyst-Entry Level | — | Huntsville, AL | — | 39d | [apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Missile-Defense-Systems-Engineer-Analyst-Entry-Level_R2071) |
-| MGAC | Data Center Construction- Junior to Mid Project Manager (Cost) | — | Fort Wayne, IN +2 | — | 40d | [apply](https://job-boards.greenhouse.io/mgac/jobs/4458889009) |
+| Torch Technologies | Missile Defense Systems Engineer/Analyst-Entry Level | — | Huntsville, AL | — | 40d | [apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Missile-Defense-Systems-Engineer-Analyst-Entry-Level_R2071) |
+| MGAC | Data Center Construction- Junior to Mid Project Manager (Cost) | — | Fort Wayne, IN +2 | — | 41d | [apply](https://job-boards.greenhouse.io/mgac/jobs/4458889009) |
 | MGAC | Data Center Construction- Junior to Mid Project Manager | — | Raleigh, NC +4 | — | 44d | [apply](https://job-boards.greenhouse.io/mgac/jobs/4095220009) |
 | Linesight | Cost Engineer (Recent Graduate) | — | Milwaukee, WI | — | 48d | [apply](https://careers-linesight.icims.com/jobs/6337/cost-engineer-%28recent-graduate%29/job?in_iframe=1) |
 | Unitedengineparts | Junior Inventory Analyst | — | Oklahoma City, OK | — | 50d | [apply](https://unitedcareers-kirbycorp.icims.com/jobs/4564/junior-inventory-analyst/job?in_iframe=1) |
 | LOCKHEED MARTIN | Manufacturing Planner Asc - Early Career | — | Grand Prairie, TX +1 | — | 59d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477137111) |
 | Na Ali'i Consulting & Sales | Junior Logistics Analyst | — | Gulfport, MS | — | 60d | [apply](https://careers-nakupuna.icims.com/jobs/7017/junior-logistics-analyst/job?in_iframe=1) |
 | GlobalFoundries | CMOS FEOL Reliability Principal Engineer (2027 New College Graduate) | 2027 | Malta, NY | — | 62d | [apply](https://globalfoundries.eightfold.ai/careers/job/563980770506005) |
-| Stryker | R D Software Engineering Graduate Program September | — | Cork, CO | — | 67d | [apply](https://careers.stryker.com/r-d-software-engineering-graduate-program-september-2027/job/5A4464A6EB34988086F170005CA7C7F4) |
-| Owais Construction Group | Construction Junior Scheduler | — | Los Angeles, CA | — | 72d | [apply](https://owais-construction-group.careerplug.com/jobs/3276843) |
+| Stryker Surgical Technologies | R D Software Engineering Graduate Program September | — | Cork, CO | — | 67d | [apply](https://careers.stryker.com/r-d-software-engineering-graduate-program-september-2027/job/5A4464A6EB34988086F170005CA7C7F4) |
+| Owais Construction Group | Construction Junior Scheduler | — | Los Angeles, CA | — | 73d | [apply](https://owais-construction-group.careerplug.com/jobs/3276843) |
 | Adams Communications | Junior Program/Project/Management Analyst - NAS Patuxent River | — | Patuxent River, MD | — | 75d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=681d5b8e-72d4-432f-a659-5a8e4b91db49&jobId=9201438342768_1&lang=en_US) |
 | BreakthroughFuel | IT Infrastructure Youth Apprentice | — | Appleton, WI | — | 78d | [apply](https://careers.usventure.com/us/en/job/USVEUSR8547/IT-Infrastructure-Youth-Apprentice) |
 | GetGo Café + Market | Jr Real Estate Development Manager | — | Raleigh, NC | — | 78d | [apply](https://workwithus.circlek.com/global/en/job/CIKCGLOBALR609892EXTERNALENGLOBAL/Jr-Real-Estate-Development-Manager) |
 | Hepburn and Sons | Junior Acquisition Analyst | — | DC | — | 78d | [apply](https://careers-hepburnandsons.icims.com/jobs/1638/junior-acquisition-analyst/job?in_iframe=1) |
 | NVIDIA | Applied Systems Engineering Rotation Engineer - New College Graduate 2026 | 2026 | Santa Clara, CA | — | 78d | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Systems-Engineering-Rotation-Engineer---New-College-Graduate-2026_JR2024713) |
-| JMJ Phillip Group | Junior Supply Chain Analyst Job Opening Milwaukee Wisconsin | — | Milwaukee, WI | — | 78d | [apply](https://jmjphillip.com/jobs/2023/09/09/junior-supply-chain-analyst-job-opening-milwaukee-wisconsin/) |
+| JMJ Phillip Group | Junior Supply Chain Analyst Job Opening Milwaukee Wisconsin | — | Milwaukee, WI | — | 79d | [apply](https://jmjphillip.com/jobs/2023/09/09/junior-supply-chain-analyst-job-opening-milwaukee-wisconsin/) |
 | Integrated Resources | Junior Procurement Analyst | — | Hicksville, NY | — | 79d | [apply](https://jobs.smartrecruiters.com/IntegratedResourcesINC/89217049) |
-| Apogee Engineering | Technical Project Management Support, Apprentice | — | Wright Patterson AFB, OH | — | 79d | [apply](https://careers-apogeeusa.icims.com/jobs/1453/technical-project-management-support%2c-apprentice/job?in_iframe=1) |
+| Apogee Engineering | Technical Project Management Support, Apprentice | — | Wright Patterson AFB, OH | — | 80d | [apply](https://careers-apogeeusa.icims.com/jobs/1453/technical-project-management-support%2c-apprentice/job?in_iframe=1) |
 
 [← back to the front page](../README.md)
 

@@ -1,6 +1,6 @@
 # 📊 Data & Analytics
 
-**112 roles** · updated `2026-11-30 11:33 UTC` · [← all categories](../README.md)
+**111 roles** · updated `2026-11-30 16:42 UTC` · [← all categories](../README.md)
 
 Newest first. A role posted in several cities is listed once, with `+N` for the others (2 extra postings folded in); every one is in [`listings.json`](../data/listings.json). At most 8 per employer here — the full set is in the JSON.
 
@@ -35,7 +35,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Randstad Enterprise | Sql Server Database Architect Jr Onsite Nyc New York | — | New York, NY | — | 37d | [apply](https://www.randstadusa.com/jobs/4/1365432/sql-server-database-architect-jr-onsite-nyc_new-york/) |
 | Luxury Presence | Junior Data Specialist (Remote) | — | Remote | — | 37d | [apply](https://jobs.lever.co/luxurypresence/eaf2e426-725a-4563-ac47-b917b27a209d) |
 | Global Tel Link | Associate (Entry Level) Criminal Intelligence Analyst | — | Columbus, OH | — | 37d | [apply](https://careers-viapath.icims.com/jobs/4034/associate-%28entry-level%29-criminal-intelligence-analyst/job?in_iframe=1) |
-| AECOM | Entry-Level Environmental Statistician | — | Grand Rapids, MI +1 | — | 37d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000157479969) |
+| AECOM | Entry-Level Environmental Statistician | — | Grand Rapids, MI +1 | — | 38d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000157479969) |
 | Zel Technologies | Junior Data Engineer | — | Charlottesville, VA | — | 38d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=143ad7a2-63a5-4e78-bb9e-f11b63c50548&jobId=9201090776720_1&lang=en_US) |
 | LexisNexis | General Management Associate, Executive Development Rotational Program (Hybrid) | — | USA - Raleigh, NC | — | 38d | [apply](https://relx.wd3.myworkdayjobs.com/LexisNexisLegal/job/USA---Raleigh-NC-RDU/General-Management-Associate--Executive-Development-Rotational-Program--Hybrid-_R119011) |
 | LOCKHEED MARTIN | Database Administration Asc - Early Career | — | Herndon, VA | — | 38d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477235430) |
@@ -44,12 +44,12 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | MLee Medical Employment | Arlington Data Apprentice Full Time Texas | — | TX | — | 39d | [apply](https://mlee.com/jobs/tx/arlington/arlington-data-apprentice-full-time-texas) |
 | PCG Staffing | Apprentice Business Analyst | — | Remote | — | 39d | [apply](https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/US-Remote-Client/Apprentice-Business-Analyst_JR102024) |
 | WSP | Junior Data Analyst | — | Newark, NJ | — | 40d | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97943) |
-| Weekday AI | Junior Data Scientist | — | Remote | — | 40d | [apply](https://apply.workable.com/weekday-1/j/427EA8BE44/) |
+| Weekday AI | Junior Data Scientist | — | Remote | — | 41d | [apply](https://apply.workable.com/weekday-1/j/427EA8BE44/) |
 | Concentric Group | Junior Open Source Intelligence Analyst (Singapore, Remote) | — | Remote | — | 41d | [apply](https://job-boards.greenhouse.io/concentric/jobs/4721532006) |
 | Global Seamless | Business Analyst Functional Junior | — | Lafayette, LA | — | 41d | [apply](https://opportunities.ledfaststart.com/global/en/job/J1026-1401/Business-Analyst-Functional-Junior) |
-| Peraton | Junior Business Analyst (Data &amp; Integration) | — | Remote | — | 41d | [apply](https://careers-peraton.icims.com/jobs/172445/junior-business-analyst-%28data-%26-integration%29/job?in_iframe=1) |
+| Peraton | Junior Business Analyst (Data &amp; Integration) | — | Remote | — | 42d | [apply](https://careers-peraton.icims.com/jobs/172445/junior-business-analyst-%28data-%26-integration%29/job?in_iframe=1) |
 | Entech Staffing Solutions | Junior Data Analyst Hybrid | — | Melvindale, MI | — | 46d | [apply](https://www.entechstaffingsolutions.com/job/junior-data-analyst-hybrid/) |
-| Gravity IT Resources | 10188 Data Analyst I Junior Cma Specialist Charlotte North Carolina | — | Charlotte, NC | — | 46d | [apply](https://www.gravityitresources.com/job/10188-data-analyst-i-junior-cma-specialist-charlotte-north-carolina/) |
+| Gravity IT Resources | 10188 Data Analyst I Junior Cma Specialist Charlotte North Carolina | — | Charlotte, NC | — | 47d | [apply](https://www.gravityitresources.com/job/10188-data-analyst-i-junior-cma-specialist-charlotte-north-carolina/) |
 | Woolpert | Jr. Data Engineer / Analyst 🇺🇸 | — | Remote | — | 47d | [apply](https://job-boards.greenhouse.io/woolpert/jobs/4434848009) |
 | Arrow Electronics | Apprentice - Cloud Infrastructure | — | KA Bangalore India SKAV Seethalakshmi GESC, IN | — | 48d | [apply](https://arrow.wd1.myworkdayjobs.com/AC/job/IN-KA-Bangalore-India-SKAV-Seethalakshmi-GESC/Apprentice---Cloud-Infrastructure_R247419) |
 | Pivot Path Solutions | Junior Database Developer | — | Jacksonville, FL | — | 51d | [apply](https://pivotpathsolutions.applytojob.com/apply/hJjk4qLNsT/Junior-Database-Developer) |
@@ -80,17 +80,16 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | ID.me | Summer 2027 - Data Scientist (New Grad) | Summer 2027 | Mountain View, CA | — | 70d | [apply](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986505003) |
 | Geo Owl | Entry-Level Full Motion Video (FMV) Intelligence Analyst | — | McLean, VA | — | 70d | [apply](https://geoowl.applytojob.com/apply/Hte2eg8GXu/EntryLevel-Full-Motion-Video-FMV-Intelligence-Analyst) |
 | AKUNA CAPITAL | Junior Quantitative Researcher | — | Chicago, IL | — | 71d | [apply](https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541) |
-| AQR Capital Management | Junior Project Manager / Business Analyst | — | Greenwich, CT | — | 71d | [apply](https://careers.aqr.com/jobs?gh_jid=7270996&gh_jid=7270996) |
-| BlueWater Federal Solutions | Jr. Data Engineer-Top Secret cleared | — | Tampa, FL | — | 72d | [apply](https://apply-bwfed.icims.com/jobs/3302/login) |
-| Peraton Labs | Junior Data Engineer / Active Secret | — | Beltsville, MD | — | 73d | [apply](https://careers-peraton.icims.com/jobs/170925/junior-data-engineer---active-secret/job?in_iframe=1) |
+| AQR Capital Management | Junior Project Manager / Business Analyst | — | Greenwich, CT | — | 72d | [apply](https://careers.aqr.com/jobs?gh_jid=7270996&gh_jid=7270996) |
+| BlueWater Federal Solutions | Jr. Data Engineer-Top Secret cleared | — | Tampa, FL | — | 73d | [apply](https://apply-bwfed.icims.com/jobs/3302/login) |
+| Peraton | Junior Data Engineer / Active Secret | — | Beltsville, MD | — | 74d | [apply](https://careers-peraton.icims.com/jobs/170925/junior-data-engineer---active-secret/job?in_iframe=1) |
 | Vantor | Junior Data Scientist | — | Remote | — | 75d | [apply](https://maxar.wd1.myworkdayjobs.com/Vantor/job/Remote-United-States/Junior-Data-Scientist_R24603) |
-| Applied Materials Korea | Business Intelligence Analyst I New College Grad Bachelor S Santa Clara Ca | — | Santa Clara, CA | — | 75d | [apply](https://jobs.appliedmaterials.com/job/santa-clara/business-intelligence-analyst-i-new-college-grad-bachelor-s-santa-clara-ca/95/100654815440) |
+| Applied Materials Korea | Business Intelligence Analyst I New College Grad Bachelor S Santa Clara Ca | — | Santa Clara, CA | — | 76d | [apply](https://jobs.appliedmaterials.com/job/santa-clara/business-intelligence-analyst-i-new-college-grad-bachelor-s-santa-clara-ca/95/100654815440) |
 | UICGS / Bowhead Family of Companies | Junior Data Engineer | — | Stafford, VA | $75,000–$90,000 | 76d | [apply](https://bowheadcareers-uicalaska.icims.com/jobs/26146/junior-data-engineer/job?in_iframe=1) |
 | Redhorse | Junior Graph Data Engineer | — | Arlington, VA | — | 77d | [apply](https://jobs.lever.co/redhorsecorp/7e25f5b6-1f91-47ef-8fd1-24663fa7a77b) |
 | Asia Live | Junior Business Analyst - Maryland | — | Hanover, MD | $45,576–$62,863 | 77d | [apply](https://mdcareers-livech.icims.com/jobs/12927/junior-business-analyst---maryland/job?hub=6&amp;in_iframe=1) |
 | RED Cedar Harmonia | Junior Data Analyst- UTEP | — | El Paso, TX | — | 77d | [apply](https://careers-steampunk.icims.com/jobs/8183/junior-data-analyst--utep/job?in_iframe=1) |
-| GlobalFoundries | Global Tapeout and Mask Operations, Biz App and Data Engineer (2026 New College Graduate) | 2026 | Austin, TX | — | 77d | [apply](https://globalfoundries.eightfold.ai/careers/job/563980768903435) |
-| Praxis Engineering | Junior Intelligence Analyst Onsite Active Top Secret Required | — | Vienna, VA | — | 77d | [apply](https://www.gdit.com/careers/job/246b97b60/junior-intelligence-analyst-onsite-active-top-secret-required/) |
+| Praxis Engineering | Junior Intelligence Analyst Onsite Active Top Secret Required | — | Vienna, VA | — | 78d | [apply](https://www.gdit.com/careers/job/246b97b60/junior-intelligence-analyst-onsite-active-top-secret-required/) |
 | Bluehawk LLC, Intelligence Services | Data Engineer - Jr. | — | HI | — | 78d | [apply](https://careers-bluehawk.icims.com/jobs/2787/data-engineer---jr./job?in_iframe=1) |
 | INSPYR Solutions | 26 158685 Jr Data Engineer Fort Worth Tx | — | Fort Worth, TX | — | 78d | [apply](https://www.inspyrsolutions.com/job/26-158685-jr-data-engineer-fort-worth-tx/) |
 | KGS Technology Group | Junior Business Analyst | — | Remote | — | 78d | [apply](https://jobs.smartrecruiters.com/kgstechnologygroupinc/743999923048913) |
@@ -101,21 +100,21 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Mindlance | Entry Level Database Developer | — | Frisco, TX | — | 78d | [apply](https://jobs.smartrecruiters.com/Mindlance2/743999656707257) |
 | CAA ICON | Jr. Data Scientist | — | Los Angeles, CA | — | 78d | [apply](https://caa.wd1.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Jr-Data-Scientist_JR9171) |
 | Auto-Owners Insurance | Entry Level Business Analyst | — | Lansing, MI | — | 78d | [apply](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Entry-Level-Business-Analyst_R_2366) |
-| Hire Hangar | Junior Data Analyst | — | Remote | — | 78d | [apply](https://jobs.ashbyhq.com/hirehangar/3c708fbc-3ef1-437f-b45b-7277ed2e3adf) |
-| JMJ Phillip Group | Junior Business Analyst Job Opening Detroit Michigan 2 | — | Detroit, MI | — | 78d | [apply](https://jmjphillip.com/jobs/2023/09/09/junior-business-analyst-job-opening-detroit-michigan-2/) |
-| ASM Research, An Accenture Federal Services | Jr. Data Scientist | — | Annapolis Junction, MD | — | 78d | [apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4689012006?gh_jid=4689012006) |
+| Hire Hangar | Junior Data Analyst | — | Remote | — | 79d | [apply](https://jobs.ashbyhq.com/hirehangar/3c708fbc-3ef1-437f-b45b-7277ed2e3adf) |
+| JMJ Phillip Group | Junior Business Analyst Job Opening Detroit Michigan 2 | — | Detroit, MI | — | 79d | [apply](https://jmjphillip.com/jobs/2023/09/09/junior-business-analyst-job-opening-detroit-michigan-2/) |
+| ASM Research, An Accenture Federal Services | Jr. Data Scientist | — | Annapolis Junction, MD | — | 79d | [apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4689012006?gh_jid=4689012006) |
 | Trellance Cooperative | ProBridge \| Junior Snowflake Database Administrator | — | San Antonio, TX | — | 79d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6cb9e80-f827-43e7-8834-84752ac03f5a&jobId=9202446972229_1&lang=en_US) |
 | Integrated Resources | Junior Database Developer | — | Columbia, SC | — | 79d | [apply](https://jobs.smartrecruiters.com/IntegratedResourcesINC/86249241) |
 | Idealforce | Jr Business Analyst (32020) | — | Phoenix, AZ | — | 79d | [apply](https://jobs.smartrecruiters.com/IDEALFORCELLC/80488256) |
 | Idealforce | Business Analyst Jr (28318) | — | Austin, TX | — | 79d | [apply](https://jobs.smartrecruiters.com/IDEALFORCELLC/76219431) |
-| Apogee Engineering | Technical Intelligence Analyst, Junior | — | Wright Patterson AFB, OH | — | 79d | [apply](https://careers-apogeeusa.icims.com/jobs/1442/technical-intelligence-analyst%2c-junior/job?in_iframe=1) |
-| Apogee Engineering | Technical Intelligence Analyst, Apprentice | — | Wright Patterson AFB, OH | — | 79d | [apply](https://careers-apogeeusa.icims.com/jobs/1443/technical-intelligence-analyst%2c-apprentice/job?in_iframe=1) |
-| VeriiPro | Junior Data Engineer Job Full Time At Techvilla Solutions In Plano Texas | — | Plano, TX | — | 79d | [apply](https://veriipro.com/job/junior-data-engineer-job-full-time-at-techvilla-solutions-in-plano-texas-21770/) |
-| Tempus AI | Junior Clinical Trials Data Specialist | — | Remote | — | 79d | [apply](https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Remote---Illinois/Junior-Clinical-Trials-Data-Specialist_JR202600459) |
-| vTech Solution | Jr. Business Analyst | — | Harrisburg, PA | — | 79d | [apply](https://jobs.smartrecruiters.com/VTechSolution1/108163953) |
-| CGS Federal | HR Data Analytics & Reporting Specialist (HRDARS) – Junior | — | Washington, DC | — | 79d | [apply](https://jobs.lever.co/cgsfederal/4bab3e18-7cf6-4d4f-aa11-56db4e83e7ed) |
-| Newcomb and | Business Data Analyst, Construction (Entry Level) | — | Baltimore, MD | $65,000–$95,000 | 79d | [apply](https://careers-emcorgroup.icims.com/jobs/1763/business-data-analyst%2c-construction-%28entry-level%29/job?in_iframe=1) |
-| CGS Federal | Analytics/Dashboarding Analyst (ADA) – Junior | — | Washington, DC | — | 79d | [apply](https://jobs.lever.co/cgsfederal/3c087454-4d74-4a3a-afe6-e2b18ca0fbfb) |
+| Apogee Engineering | Technical Intelligence Analyst, Junior | — | Wright Patterson AFB, OH | — | 80d | [apply](https://careers-apogeeusa.icims.com/jobs/1442/technical-intelligence-analyst%2c-junior/job?in_iframe=1) |
+| Apogee Engineering | Technical Intelligence Analyst, Apprentice | — | Wright Patterson AFB, OH | — | 80d | [apply](https://careers-apogeeusa.icims.com/jobs/1443/technical-intelligence-analyst%2c-apprentice/job?in_iframe=1) |
+| VeriiPro | Junior Data Engineer Job Full Time At Techvilla Solutions In Plano Texas | — | Plano, TX | — | 80d | [apply](https://veriipro.com/job/junior-data-engineer-job-full-time-at-techvilla-solutions-in-plano-texas-21770/) |
+| Tempus AI | Junior Clinical Trials Data Specialist | — | Remote | — | 80d | [apply](https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Remote---Illinois/Junior-Clinical-Trials-Data-Specialist_JR202600459) |
+| vTech Solution | Jr. Business Analyst | — | Harrisburg, PA | — | 80d | [apply](https://jobs.smartrecruiters.com/VTechSolution1/108163953) |
+| Contact Government Services | HR Data Analytics & Reporting Specialist (HRDARS) – Junior | — | Washington, DC | — | 80d | [apply](https://jobs.lever.co/cgsfederal/4bab3e18-7cf6-4d4f-aa11-56db4e83e7ed) |
+| 3C Engineering | Business Data Analyst, Construction (Entry Level) | — | Baltimore, MD | $65,000–$95,000 | 80d | [apply](https://careers-emcorgroup.icims.com/jobs/1763/business-data-analyst%2c-construction-%28entry-level%29/job?in_iframe=1) |
+| Contact Government Services | Analytics/Dashboarding Analyst (ADA) – Junior | — | Washington, DC | — | 80d | [apply](https://jobs.lever.co/cgsfederal/3c087454-4d74-4a3a-afe6-e2b18ca0fbfb) |
 | Amentum | Identity Intelligence Analyst (Junior-Level)(Deployable) | — | Charlottesville, VA | — | 80d | [apply](https://veterans.amentumcareers.com/jobs/identity-intelligence-analyst-junior-leveldeployable/C4F7195532EE45BF92903C33374EC9D1) |
 | Amentum | Cyber Intelligence Analyst – Junior | — | Washington, DC | — | 80d | [apply](https://veterans.amentumcareers.com/jobs/cyber-intelligence-analyst-junior/905FB6AED1B54C858E17B630E29839F1) |
 | Tech Solutions | Administrative Assistant/Entry Level Business Analyst | — | Berkeley Heights, NJ | — | 80d | [apply](https://jobs.smartrecruiters.com/ustechsolutions2/86114043) |
