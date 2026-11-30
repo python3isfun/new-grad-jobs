@@ -1,8 +1,8 @@
 # 🖥️ IT & Infrastructure
 
-**158 roles** · updated `2026-11-30 08:10 UTC` · [← all categories](../README.md)
+**150 roles** · updated `2026-11-30 11:33 UTC` · [← all categories](../README.md)
 
-Newest first. A role posted in several cities is listed once, with `+N` for the others (18 extra postings folded in); every one is in [`listings.json`](../data/listings.json). At most 8 per employer here — the full set is in the JSON.
+Newest first. A role posted in several cities is listed once, with `+N` for the others (14 extra postings folded in); every one is in [`listings.json`](../data/listings.json). At most 8 per employer here — the full set is in the JSON.
 
 **Legend:** 🛂 does **not** sponsor visas · 🇺🇸 requires US citizenship · 🌏 sponsorship available — each read from the posting's own text. No marker means neither source says anything.
 
@@ -18,9 +18,10 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | RAYTHEON | Jr Information Systems Security Officer SAP ISSO | — | cedar rapids, IA | — | today | [apply](https://careers.rtx.com/global/en/job/01891509/Jr-Information-Systems-Security-Officer-SAP-ISSO) |
 | Blue Moon Metals | IT & OT Technician (Junior) - Springer Mine, Winnemucca NV | — | Winnemucca, NV | — | today | [apply](https://job-boards.greenhouse.io/bluemoonmetals/jobs/4482588009) |
 | THOR Solutions | System Administrator, Junior | — | San Diego, CA | $45,000–$55,000 | today | [apply](https://thorsolutionsllc.applytojob.com/apply/sz8oPk2eIK/System-Administrator-Junior) |
-| Eurofins MET Labs Union City | Laboratory Support Technician-(entry-level), Eurofins Environment Testing, Earth City , MO | — | Earth City, MO | — | today | [apply](https://jobs.smartrecruiters.com/Eurofins/744000162807529) |
+| Eurofins USA Material Sciences | Laboratory Support Technician-(entry-level), Eurofins Environment Testing, Earth City , MO | — | Earth City, MO | — | today | [apply](https://jobs.smartrecruiters.com/Eurofins/744000162807529) |
 | Mutual of Omaha Mortgage | Junior System Administrator | — | San Diego, CA | $60,000–$80,000 | today | [apply](https://mutualmortgage.applytojob.com/apply/f3cor46l99/Junior-System-Administrator) |
 | Praxis Engineering | Junior Network Engineer Palo Alto | — | Richmond, VA | — | today | [apply](https://www.gdit.com/careers/job/8cdf3a51e/junior-network-engineer-palo-alto/) |
+| UGI | Junior Desktop Engineer | — | King Of Prussia, PA | — | today | [apply](https://careers.ugicorp.com/AmeriGas/job/King-Of-Prussia-Junior-Desktop-Engineer-PA-19406/1447412100/) |
 | Apprenticely | Tectro IT-IT Support Apprenticeship | — | Rogers, AR | — | today | [apply](https://jobs.lever.co/acds/a0b53070-6980-4761-a28a-c7ca9487e8b1) |
 | SAS | Technical Support Engineer - Rotational Program (Emerging Career) | — | Cary HQ, NC | — | today | [apply](https://careers-sas.icims.com/jobs/45908/technical-support-engineer---rotational-program-%28emerging-career%29/job?hub=9&amp;in_iframe=1) |
 | Reliance Test & Technology | Network Systems Administrator, Junior (884) | — | Patuxent River, MD | $30.76/hr | today | [apply](https://careers-rtt.icims.com/jobs/5733/network-systems-administrator%2c-junior-%28884%29/job?in_iframe=1) |
@@ -28,14 +29,10 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | thyssenkrupp Materials NA | Junior Cybersecurity Engineer Atlanta | — | Atlanta, GA | — | today | [apply](https://jobs.thyssenkrupp.com/en/job/Junior-Cybersecurity-Engineer-Atlanta/977036) |
 | Amentum | Cybersecurity Engineer Junior | — | Cocoa Beach, FL | — | today | [apply](https://veterans.amentumcareers.com/jobs/cybersecurity-engineer-junior/B45FAA43F8BD476BA0A3CB2D73AE07ED) |
 | San Francisco Municipal Transportation Agency | Workplace Security Analyst Trainee (9910) - Department of Public Health - EXEMPT | — | San Francisco, CA | — | today | [apply](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016859665) |
-| VetJobs | Entry Level IT Support | — | Pensacola, VA | — | today | [apply](https://jobs.vetjobs.org/jobs/entry-level-it-support/9604F00F348B436FA5E0F7F9C5368B63) |
 | EEI | Support Engineer - New Graduate 2027 | 2027 | Phoenix, AZ | — | today | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4619847/446e86c9-9c4f-4c0e-84b8-3c5bae3fffe9) |
 | LOCKHEED MARTIN | Linux Infrastructure Engineer - Early Career | — | Moorestown, NJ | — | today | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477783693) |
-| VetJobs | Jr. Security Analyst | — | Reston, VA | — | today | [apply](https://jobs.vetjobs.org/jobs/jr-security-analyst/D3FE32CDC5924AC2BA81C0AD59EDAD93) |
 | TekSynap | Jr. Security Analyst | — | Reston, VA | — | today | [apply](https://careers-teksynap.icims.com/jobs/10095/jr.-security-analyst/job?in_iframe=1) |
-| VetJobs | Jr. Network Specialist (Port Chester) | — | Port Chester, NY | — | today | [apply](https://jobs.vetjobs.org/jobs/jr-network-specialist-port-chester/AAB493B03050452F8E3C6913F59D58BF) |
-| VetJobs | Entry Level Network Operations Technician | — | Seward, AK | — | today | [apply](https://jobs.vetjobs.org/jobs/entry-level-network-operations-technician/E07F86A1EF464383B694034E44ABAF9D) |
-| Peraton | RedHat Cloud Engineer (Jr) | — | Chantilly, VA | — | today | [apply](https://careers-peraton.icims.com/jobs/178214/redhat-cloud-engineer-%28jr%29/job?in_iframe=1) |
+| Peraton Labs | RedHat Cloud Engineer (Jr) | — | Chantilly, VA | — | today | [apply](https://careers-peraton.icims.com/jobs/178214/redhat-cloud-engineer-%28jr%29/job?in_iframe=1) |
 | PTW Semiconductor India Private | Trainee Technical Support Representative - Contract | — | Remote | — | today | [apply](https://apply.workable.com/sideinc/j/C04022F51C/) |
 | RAYTHEON | Junior Network Administrator Analyst Tewksbury MA Onsite | — | tewksbury, MA | — | today | [apply](https://careers.rtx.com/global/en/job/01887174/Junior-Network-Administrator-Analyst-Tewksbury-MA-ONSITE) |
 | INSPYR Solutions | 26 160475 Desktop Support Analyst Entry Level It Support Technician Henderson Nv 2 | — | Henderson, NV | — | today | [apply](https://www.inspyrsolutions.com/job/26-160475-desktop-support-analyst-entry-level-it-support-technician-henderson-nv-2/) |
@@ -56,12 +53,8 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Martek Global | Junior Computer User Support Specialist | — | Wright-Patterson Air Force Base, OH | $20.00/hr–$23.00/hr | today | [apply](https://martekglobal.applytojob.com/apply/nYFnstSkrv/Junior-Computer-User-Support-Specialist) |
 | INDUS Technology | Jr. Systems Administrator | — | Newport, RI | — | today | [apply](https://careers-industechnology.icims.com/jobs/2398/jr.-systems-administrator/job?in_iframe=1) |
 | DXC Technology | Junior Network Engineer Winston-Salem NC | — | Winston-Salem, NC | — | today | [apply](https://dxctechnology.wd1.myworkdayjobs.com/DXCJobs/job/USA---NC---ANY-CITY/Junior-Network-Engineer-Winston-Salem-NC_51594452-1) |
-| VetJobs | Entry Level IT Technician | — | Cleveland, OH | — | today | [apply](https://jobs.vetjobs.org/jobs/entry-level-it-technician/D4F3ED2D2582440F986ACB36453A25AB) |
-| VetJobs | Linux Infrastructure Engineer - Early Career | — | Moorestown, NJ | — | today | [apply](https://jobs.vetjobs.org/jobs/linux-infrastructure-engineer-early-career/BF3CB850A9054DD295D3A6AED926E2F3) |
 | Leidos | Junior Salesforce Health Cloud System Administrator | — | Remote | — | today | [apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Junior-Salesforce-Health-Cloud-System-Administrator_R-00196200) |
 | ViaSat | Information Security Specialist, Early Career | — | Carlsbad, CA | — | today | [apply](https://careers.viasat.com/jobs/6458?lang=en-us) |
-| VetJobs | Jr. TS/SCI Network Engineer | — | Huntsville, AL | — | today | [apply](https://jobs.vetjobs.org/jobs/jr-tssci-network-engineer/C62112C3BA7247779484673B098D4B01) |
-| VetJobs | Entry Level Service Desk Support, Herndon, VA | — | Herndon, VA | — | today | [apply](https://jobs.vetjobs.org/jobs/entry-level-service-desk-support-herndon-va/0A3327C5A05D4A3E900F5023EE9682A2) |
 | Irby Construction | Junior OneStream Support Engineer | — | Houston, TX | — | today | [apply](https://careers-quanta.icims.com/jobs/19700/junior-onestream-support-engineer/job?in_iframe=1) |
 | Quanta Government Solutions | Junior OneStream Support Engineer | — | Houston, TX | — | today | [apply](https://careers-quanta.icims.com/jobs/19700/junior-onestream-support-engineer/job?hub=15&amp;in_iframe=1) |
 | LMI | Management Analyst/Mission Support Specialist - Junior | — | DC | — | today | [apply](https://careers-lmi.icims.com/jobs/14921/management-analyst-mission-support-specialist---junior/job?in_iframe=1) |
@@ -91,8 +84,8 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Via Logic | AI/ML Security Specialist - Junior, Mid-Level & Senior [U.S. Citizenship Required] | — | Ashburn, VA | — | 41d | [apply](https://job-boards.greenhouse.io/vialogic/jobs/5456874008) |
 | DecisionPoint | Junior Computer User Support Specialist - Weekend | — | Portsmouth, VA | — | 41d | [apply](https://careers-decisionpointcorp.icims.com/jobs/3963/junior-computer-user-support-specialist%c2%a0--weekend/job?in_iframe=1) |
 | Chenega PRO Federal Solutions | Junior Help Desk Technician | — | West Point, NY | — | 41d | [apply](https://careers-chenega.icims.com/jobs/42883/login) |
-| Arrow Electronics | Cybersecurity Apprentice - Security Operations | — | KA Bangalore India SKAV Seethalakshmi GESC, IN | — | 41d | [apply](https://arrow.wd1.myworkdayjobs.com/AC/job/IN-KA-Bangalore-India-SKAV-Seethalakshmi-GESC/Cybersecurity-Apprentice---Security-Operations_R247592-1) |
-| Randstad Enterprise | Security Analyst Jr Onsite Nyc New York | — | New York, NY | — | 44d | [apply](https://www.randstadusa.com/jobs/4/1364471/security-analyst-jr-onsite-nyc_new-york/) |
+| Arrow Electronics | Cybersecurity Apprentice - Security Operations | — | KA Bangalore India SKAV Seethalakshmi GESC, IN | — | 42d | [apply](https://arrow.wd1.myworkdayjobs.com/AC/job/IN-KA-Bangalore-India-SKAV-Seethalakshmi-GESC/Cybersecurity-Apprentice---Security-Operations_R247592-1) |
+| Randstad Enterprise | Security Analyst Jr Onsite Nyc New York | — | New York, NY | — | 45d | [apply](https://www.randstadusa.com/jobs/4/1364471/security-analyst-jr-onsite-nyc_new-york/) |
 | SpaceX | New Graduate Engineer, Infrastructure | — | Starbase, TX | — | 45d | [apply](https://boards.greenhouse.io/spacex/jobs/8893406002?gh_jid=8893406002) |
 | COVID-19 Vaccine Location-The Meritage, Carneros Ballroom | Junior Technical Support Engineer | — | Remote | — | 45d | [apply](https://jobs.lever.co/everbridge/9110ee08-1dba-4812-a0d7-638a0f8b69f3) |
 | OtterBase | Junior Systems Administrator | — | Dearborn, MI | — | 45d | [apply](https://www.jobs.otterbase.com/jobs/junior-systems-administrator-30384/) |
@@ -111,14 +104,15 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Tria Federal | Junior Application Service Desk Analyst | — | Vienna, VA | — | 58d | [apply](https://triafed.com/jobs/?gh_jid=5442250008) |
 | AGE Solutions | Cybersecurity Engineer Jr. (Connection Approval Support) | — | Ft. Meade, MD | — | 58d | [apply](https://job-boards.greenhouse.io/agecareers/jobs/5442084008) |
 | Peraton Labs | Junior Help Desk Support Technician / active Top Secret | — | Quantico, VA | — | 59d | [apply](https://careers-peraton.icims.com/jobs/171558/junior-help-desk-support-technician---active-top-secret/job?in_iframe=1) |
-| TransPerfect Connect | Trainee Solutions Engineer | — | Chennai, TN | — | 59d | [apply](https://transperfect.com/o/trainee-solutions-engineer-1) |
+| TransPerfect Connect | Trainee Solutions Engineer | — | Chennai, TN | — | 60d | [apply](https://transperfect.com/o/trainee-solutions-engineer-1) |
 | Empower AI | TIER I SERVICE DESK AGENT (JUNIOR, EXTENDED HOURS) | — | Remote | — | 60d | [apply](https://careers-empowerai.icims.com/jobs/9537/tier-i-service-desk-agent-%28junior%2c-extended-hours%29/job?in_iframe=1) |
 | Black Canyon Consulting | Junior Solutions Analyst | — | Bethesda, MD | — | 62d | [apply](https://job-boards.greenhouse.io/blackcanyonconsulting/jobs/8005671003) |
 | Global Seamless | Junior AWS Production Support Engineer CGI | — | Lafayette, LA | — | 62d | [apply](https://opportunities.ledfaststart.com/global/en/job/18632/Junior-AWS-Production-Support-Engineer-CGI) |
 | TechSur Solutions | Junior Infrastructure Engineer | — | Reston, VA | — | 62d | [apply](https://jobs.smartrecruiters.com/TechSurSolutions/3743990015608116) |
 | Gruve | Junior Network Engineer | — | Remote | — | 62d | [apply](https://gruve.ai/careers/?gh_jid=5423492008) |
-| UIC Nappairit | Utility Systems Specialist - Rotational - UIC Municipal Services | — | North Slope, AK | — | 65d | [apply](https://uiccareers-uicalaska.icims.com/jobs/26189/utility-systems-specialist---rotational---uic-municipal-services/job?in_iframe=1) |
-| Paragone Solutions | Jr. Systems Administrator | — | Remote | — | 65d | [apply](https://paragonesolutionsinc.applytojob.com/apply/FEYO7ls5MZ/Jr-Systems-Administrator) |
+| UIC Nappairit | Utility Systems Specialist - Rotational - UIC Municipal Services | — | North Slope, AK | — | 66d | [apply](https://uiccareers-uicalaska.icims.com/jobs/26189/utility-systems-specialist---rotational---uic-municipal-services/job?in_iframe=1) |
+| Paragone Solutions | Jr. Systems Administrator | — | Remote | — | 66d | [apply](https://paragonesolutionsinc.applytojob.com/apply/FEYO7ls5MZ/Jr-Systems-Administrator) |
+| Gursey Schneider | Junior Service Desk Technician | — | Century City, CA | — | 66d | [apply](https://jobs.lever.co/gursey/5a3a6ceb-2bb8-4c4e-9ae6-c404c92ce904) |
 | Computer World Services | Network Specialist - Junior | — | Scott AFB, IL | — | 66d | [apply](https://jobs.lever.co/cwsc/831aef2f-632d-4a08-a5c1-64b044d2e767) |
 | Cayuse Native Hawaiian Veterans | Cyber Incident Response Analyst- Junior | — | Washington, DC | $83,500–$87,500 | 66d | [apply](https://careers-cayuseholdings.icims.com/jobs/4406/cyber-incident-response-analyst--junior/job?in_iframe=1) |
 | Praxis Engineering | Junior Help Desk Technician Tier 1 All Shifts Available Active Top Secret Required | — | Washington, DC | — | 67d | [apply](https://www.gdit.com/careers/job/0c3405d8e/junior-help-desk-technician-tier-1-all-shifts-available-active-top-secret-required/) |
@@ -137,7 +131,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | TransPerfect Connect | Junior Helpdesk Support Specialist \| Barcelona | — | Barcelona, CT | — | 74d | [apply](https://transperfect.com/o/junior-helpdesk-support-specialist-barcelona) |
 | ArchWell Health | It Analyst Network Engineer Jr Network Engineer | — | Nashville, TN | — | 75d | [apply](https://careers.archwellhealth.com/job/nashville/it-analyst-network-engineer-jr-network-engineer/46631/100678445360) |
 | RAYTHEON | Junior Network Administrator Analyst Tucson AZ Onsite 3 Openings | — | tucson, AZ | — | 75d | [apply](https://careers.rtx.com/mx/es/job/01868078/Junior-Network-Administrator-Analyst-Tucson-AZ-Onsite-3-openings) |
-| Elanco | Capstone Rotational Associate, IT Capstone Program | — | Indianapolis, IN | — | 75d | [apply](https://elanco.wd5.myworkdayjobs.com/External_Career/job/Indianapolis-IN/Capstone-Rotational-Associate--IT-Capstone-Program_R0027110) |
+| Elanco | Capstone Rotational Associate, IT Capstone Program | — | Indianapolis, IN | — | 76d | [apply](https://elanco.wd5.myworkdayjobs.com/External_Career/job/Indianapolis-IN/Capstone-Rotational-Associate--IT-Capstone-Program_R0027110) |
 | Stonebridge | Junior IT Specialist | — | Montgomery, TX | — | 77d | [apply](https://sbcos.wd1.myworkdayjobs.com/SBCOS2/job/Margaritaville-Lake-Conroe---Montgomery/Junior-IT-Specialist_R0032749) |
 | Digital Management | Jr. Service Desk Analyst, Technician | — | Atlanta, GA | — | 77d | [apply](https://careers-dminc.icims.com/jobs/28791/jr.-service-desk-analyst%2c-technician/job?in_iframe=1) |
 | Digital Management | Jr. Network Engineer, Administrator | — | Atlanta, GA | — | 77d | [apply](https://careers-dminc.icims.com/jobs/28798/jr.-network-engineer%2c-administrator/job?in_iframe=1) |
@@ -152,8 +146,9 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Freedom Technology Solutions Group | Junior DevOps System Administrator 758 | — | Annapolis Junction, MD | — | 78d | [apply](https://job-boards.greenhouse.io/freedomconsulting/jobs/5219731007) |
 | City of Philadelphia | Junior Cloud Engineer | — | Philadelphia, PA | — | 78d | [apply](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000146469759) |
 | Accenture Federal Services | Junior Cloud Systems Administrator | — | Colorado Springs, CO | — | 78d | [apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4688938006?gh_jid=4688938006) |
-| TekSynap | Jr. Wireless Engineer | — | MacDill AFB, FL | — | 78d | [apply](https://careers-teksynap.icims.com/jobs/9628/jr.-wireless-engineer/job?in_iframe=1) |
+| TekSynap | Jr. Wireless Engineer | — | MacDill AFB, FL | — | 79d | [apply](https://careers-teksynap.icims.com/jobs/9628/jr.-wireless-engineer/job?in_iframe=1) |
 | Celestar | All-Source (CT) Analyst- Junior | — | Crystal City, VA | — | 79d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/3990818/dc52c7e3-9722-418c-a62a-a6faf7ace911) |
+| ECLARO | Junior It Specialist | — | New York, NY | — | 79d | [apply](https://www.careers-eclaro.com/job/5897/junior_it_specialist) |
 | TeamLogic IT | Onsite Entry Level IT Support Technician | — | Naples, FL | — | 79d | [apply](https://teamlogic-it-careers.careerplug.com/jobs/3586870) |
 | Idealforce | Information Security Technician/JR(33602) | — | Phoenix, AZ | — | 79d | [apply](https://jobs.smartrecruiters.com/IDEALFORCELLC/82107362) |
 | Terrestris | Junior Network Administrator | — | Remote | — | 79d | [apply](https://terrestris-global-solutions.breezy.hr/p/9ba412d7b23801-junior-network-administrator) |

@@ -1,8 +1,8 @@
 # 🔌 Hardware & Electrical (ECE)
 
-**626 roles** · updated `2026-11-30 08:10 UTC` · [← all categories](../README.md)
+**612 roles** · updated `2026-11-30 11:33 UTC` · [← all categories](../README.md)
 
-Newest first. A role posted in several cities is listed once, with `+N` for the others (162 extra postings folded in); every one is in [`listings.json`](../data/listings.json). At most 8 per employer here — the full set is in the JSON.
+Newest first. A role posted in several cities is listed once, with `+N` for the others (160 extra postings folded in); every one is in [`listings.json`](../data/listings.json). At most 8 per employer here — the full set is in the JSON.
 
 **Legend:** 🛂 does **not** sponsor visas · 🇺🇸 requires US citizenship · 🌏 sponsorship available — each read from the posting's own text. No marker means neither source says anything.
 
@@ -11,7 +11,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Dodge Marion | Manufacturing Engineering Trainee - January 2027 | 2027 | Marion, NC | — | today | [apply](https://recruiting.ultipro.com/ROL1001RBCAI/JobBoard/323503a8-be53-4e45-a425-31ab5d011434/OpportunityDetail?opportunityId=a302f35d-f2c8-40fc-9494-be1ad65ece9e) |
 | Sargent Lundy | Instrumentation &amp; Controls Engineer 1 (Entry-Level) - Nuclear | — | Richland, WA +4 | — | today | [apply](https://careers-sargentlundy.icims.com/jobs/28918/instrumentation-%26-controls-engineer-1-%28entry-level%29---nuclear/job?in_iframe=1) |
 | Heim Bearings | Entry Level Manufacturing Engineer | — | Fairfield, Town of, CT | — | today | [apply](https://recruiting.ultipro.com/ROL1001RBCAI/JobBoard/323503a8-be53-4e45-a425-31ab5d011434/OpportunityDetail?opportunityId=cd036dd4-9bf0-4985-8ff9-3461e51f22d3) |
-| Sargent Lundy | Electrical Engineer 1 (Entry-Level) - Nuclear | — | Farmington Hills, MI +2 | — | today | [apply](https://careers-sargentlundy.icims.com/jobs/29157/electrical-engineer-1-%28entry-level%29---nuclear/job?in_iframe=1) |
+| Sargent Lundy | Electrical Engineer 1 (Entry-Level) - Nuclear | — | Farmington Hills, MI +1 | — | today | [apply](https://careers-sargentlundy.icims.com/jobs/29157/electrical-engineer-1-%28entry-level%29---nuclear/job?in_iframe=1) |
 | Sargent Lundy | Electrical Engineer 1 (Entry-Level) - Mission Critical | — | Albuquerque, NM +1 | — | today | [apply](https://careers-sargentlundy.icims.com/jobs/30588/electrical-engineer-1-%28entry-level%29---mission-critical/job?in_iframe=1) |
 | Sargent Lundy | Electrical Engineer 1 (Entry Level) - Energy &amp; Industrial | — | Chicago, IL +1 | — | today | [apply](https://careers-sargentlundy.icims.com/jobs/28996/electrical-engineer-1-%28entry-level%29---energy-%26-industrial/job?in_iframe=1) |
 | Sargent Lundy | Distribution Engineer 1 (Entry-Level) - Grid | — | Chicago, IL +3 | — | today | [apply](https://careers-sargentlundy.icims.com/jobs/29154/distribution-engineer-1-%28entry-level%29---grid/job?in_iframe=1) |
@@ -22,7 +22,6 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | National Vision | Entry Level Manufacturing Associate - Day Shift - Mon-Fri | — | Lawrenceville, GA | — | today | [apply](https://jobs.smartrecruiters.com/NationalVision1/744000164035369) |
 | Amazon Science | Mechatronic Apprentice I, MQJ9 RME | — | Franklin, IN | — | today | [apply](https://www.amazon.jobs/en/jobs/10593928/mechatronic-apprentice-i-mqj9-rme) |
 | Amazon Music | Mechatronic Apprentice I | — | Shepherdsville, KY +8 | — | today | [apply](https://www.amazon.jobs/en/jobs/10613644/mechatronic-apprentice-i) |
-| VetJobs | Junior Manufacturing Technician | — | Colorado Springs, CO | — | today | [apply](https://jobs.vetjobs.org/jobs/junior-manufacturing-technician/8DF696BF019041DA9B0357BF751957A8) |
 | Wavetronix | Electrical Engineer— Entry-Level | — | Springville, UT | — | today | [apply](https://wavetronix.breezy.hr/p/e8291a28d1b7-electrical-engineer-entry-level) |
 | URBN | URBN Junior Industrial Engineer | — | Gap, PA | — | today | [apply](https://homeoffice-na-urbn.icims.com/jobs/36818/urbn-junior-industrial-engineer/job?in_iframe=1) |
 | General Dynamics | Mechanical Engineer - Facilities (Entry Level) | — | Groton, CT | — | today | [apply](https://careers-gdeb.icims.com/jobs/20705/mechanical-engineer---facilities-%28entry-level%29/job?in_iframe=1) |
@@ -40,21 +39,19 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | BAE Systems | Communication Systems Electrical Engineer Entry Level | — | Saint Inigoes, MD | — | today | [apply](https://jobs.baesystems.com/global/en/job/133326BR/Communication-Systems-Electrical-Engineer-Entry-Level) |
 | Enercon Services | (Dec 2026 New Graduates) - Associate Electrical Engineer - Nuclear Design Team | 2026 | Kennesaw, GA | — | today | [apply](https://collegecareers-enercon.icims.com/jobs/4949/login) |
 | Eight Sleep | Mechanical Engineer (New Grad 2027) | 2027 | San Francisco, CA | $100,000–$130,000 | today | [apply](https://jobs.ashbyhq.com/eightsleep/1e79beda-c664-40aa-82ce-63632e03d5f2) |
-| Eurofins MET Labs Union City | Manufacturing Quality Specialist (Entry Level 2nd Shift) | — | Louisville, KY | — | today | [apply](https://jobs.smartrecruiters.com/Eurofins/744000160621479) |
+| Eurofins USA Material Sciences | Manufacturing Quality Specialist (Entry Level 2nd Shift) | — | Louisville, KY | — | today | [apply](https://jobs.smartrecruiters.com/Eurofins/744000160621479) |
 | Red Wrench Plumbing | Electrical Apprentice - Marietta | — | Marietta, GA | — | today | [apply](https://careers-coolray.icims.com/jobs/15691/login) |
 | Zachry Group | Electrical Apprentice | — | Freeport, TX | — | today | [apply](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16623) |
 | Ressac Climate Control | Commercial Electrical Technician Apprentice | — | GA +1 | — | today | [apply](https://careers-nextechna.icims.com/jobs/10137/login) |
 | Flex Craft | Manufacturing Process Technician Entry Level | — | NEPTUNE CITY, NJ +1 | — | today | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bca69d08-6fb8-4b5d-ad81-2d065b0f9f2e&jobId=9202921527348_11&lang=en_US) |
 | Core Personnel Staffing Services | Junior Manufacturing Technician Liaison In Warehouse Jobs | — | Ft. Worth, TX | — | today | [apply](https://www.corepersonnelstaffing.com/job-details/junior-manufacturing-technician-liaison-in-warehouse-jobs-1797502) |
 | Powertronix | Jr. Electrical Engineer | — | Hackettstown, NJ | — | today | [apply](https://www.astrodynetdi.com/careers?gh_jid=5281377007) |
-| VetJobs | GTS - Junior FSE - Control Systems | — | Austin, TX | — | today | [apply](https://jobs.vetjobs.org/jobs/gts-junior-fse-control-systems/DD234944972A4FA78024BEAAC428832D) |
 | Reliance Test & Technology | Environmental Technical Specialist, Junior - Sustainability (LOE 880) | — | Patuxent River, MD | $36.26/hr | today | [apply](https://careers-rtt.icims.com/jobs/5732/environmental-technical-specialist%2c-junior---sustainability-%28loe-880%29/job?in_iframe=1) |
 | Space Dynamics Laboratory | Entry-Level Electrical Engineer | — | North Logan, UT | $66,500–$118,500 | today | [apply](https://spacedynamicslaboratory.applytojob.com/apply/7QSiMLXt98/EntryLevel-Electrical-Engineer) |
 | Haley Mechanical | Electrical Apprentice | — | Dexter, MI | $25.00/hr–$35.00/hr | today | [apply](https://careers-haleymechanical.icims.com/jobs/23468/electrical-apprentice/job?in_iframe=1) |
 | GlobalFoundries | Advanced Manufacturing Equipment Engineer (2027 New College Graduate) | 2027 | Malta, NY | — | today | [apply](https://globalfoundries.eightfold.ai/careers/job/563980770506435) |
 | Amazon Game Studios | Mechatronic Apprentice I | — | Houston, TX +2 | — | today | [apply](https://www.amazon.jobs/en/jobs/10589042/mechatronic-apprentice-i) |
 | LOCKHEED MARTIN | Mechanical Engineer (Analysis) - Early Career | — | Owego, NY | — | today | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477879109) |
-| VetJobs | Entry-Level Electrical Engineer | — | North Logan, UT | — | today | [apply](https://jobs.vetjobs.org/jobs/entry-level-electrical-engineer/FD73113306F74723B9DA81F1AF984AA2) |
 | Shield AI | RF Engineer I - New Grad (R6108) | — | Seattle, WA | $35.00/hr–$75.00/hr | today | [apply](https://jobs.ashbyhq.com/shield/076e1129-ec52-4ee7-9219-dabb0541dd17) |
 | General Matter | Process Engineer (New Grad) | — | Los Angeles, CA | — | today | [apply](https://job-boards.greenhouse.io/generalmatter/jobs/5485524008) |
 | SpaceX | New Graduate Engineer, Mechanical - Satellites (Starlink) | — | Redmond, WA | — | today | [apply](https://boards.greenhouse.io/spacex/jobs/8931509002?gh_jid=8931509002) |
@@ -79,18 +76,13 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | LOCKHEED MARTIN | Industrial Engineer Asc - Early Career | — | Fort Worth, TX +2 | — | today | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477891064) |
 | LOCKHEED MARTIN | Electro Mechanical Engineer Asc - Early Career | — | Englewood, CO | — | today | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477892626) |
 | LOCKHEED MARTIN | Circuit Design Engineer Asc - Early Career | — | Littleton, CO | — | today | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477890060) |
-| VetJobs | Junior Electrical Engineer | — | Charlottesville, VA | — | today | [apply](https://jobs.vetjobs.org/jobs/junior-electrical-engineer/4E9A385AB32C4C61941AA5A4911C46E5) |
-| VetJobs | Communication Systems Electrical Engineer (Entry Level) | — | Saint Inigoes, MD | — | today | [apply](https://jobs.vetjobs.org/jobs/communication-systems-electrical-engineer-entry-level/418CC084381142D699928A0867997F67) |
 | Amazon Game Studios | Mechatronic Apprentice, DAL3 RME | — | Fort Worth, TX | — | today | [apply](https://www.amazon.jobs/en/jobs/10601317/mechatronic-apprentice-dal3-rme) |
 | Tuskegee University | Mechatronic Apprentice I | — | Louisville, TN | — | today | [apply](https://www.amazon.jobs/en/jobs/10608755/mechatronic-apprentice-i) |
 | Amazon Science | Mechatronic Apprentice I | — | Bristol, IN +3 | — | today | [apply](https://www.amazon.jobs/en/jobs/10601240/mechatronic-apprentice-i) |
 | Citi One Realty | Junior Full Stack Engineer With Ai | — | Chennai, TN | — | today | [apply](https://jobs.citi.com/job/chennai/junior-full-stack-engineer-with-ai/287/103374648624) |
-| VetJobs | Junior Forward Deployment Engineer | — | Coral Gables, FL | — | today | [apply](https://jobs.vetjobs.org/jobs/junior-forward-deployment-engineer/AC4322F000694A3F85E01A87B54A0369) |
 | GFT | Entry Level Substation Engineer | — | St. Louis, MO | — | today | [apply](https://careers-gannettfleming.icims.com/jobs/15288/entry-level-substation-engineer/job?in_iframe=1) |
 | Hays Electrical Services | Electrical Apprentice | — | Houston, TX +1 | $18.00/hr–$37.00/hr | today | [apply](https://hayselectricalservices.applytojob.com/apply/uttnKC8Iom/Electrical-Apprentice) |
-| VetJobs | 2027 Entry Level: Associate Manufacturing Engineer (Lavonia, GA) | 2027 | Lavonia, GA | — | today | [apply](https://jobs.vetjobs.org/jobs/2027-entry-level-associate-manufacturing-engineer-lavonia-ga/59CA8512170F4B0CA422352A75C46811) |
 | General Dynamics | Welding/Materials Engineer - Early Career | — | Groton, CT | — | today | [apply](https://careers-gdeb.icims.com/jobs/24317/welding-materials-engineer---early-career/job?in_iframe=1) |
-| VetJobs | Mechatronic Apprentice | — | Oklahoma City, OK +1 | — | today | [apply](https://jobs.vetjobs.org/jobs/mechatronic-apprentice/EC77A88C549F4A54A220DACF80769A31) |
 | Greene Resources | Entry Level Computer Hardware Repair Tech 17 18 Hr | — | Durham, NC | $17.00/hr–$18.00/hr | today | [apply](https://www.greeneresources.com/jobs/entry-level-computer-hardware-repair-tech-17-18-hr) |
 | Black & Veatch | 4609 - Electrical Apprentice 2 | — | Lake Cormorant, MS | — | today | [apply](https://careers.bv.com/OCI/job/Lake-Cormorant-4609-Electrical-Apprentice-2-MS-38641/1455728633/) |
 | Black & Veatch | 4608 - Electrical Apprentice 1 | — | Lake Cormorant, MS +1 | — | today | [apply](https://careers.bv.com/OCI/job/Lake-Cormorant-4608-Electrical-Apprentice-1-MS-38641/1456215333/) |
@@ -123,6 +115,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Piper Electric | Electrical Apprentice (3rd-4th year) | — | Arvada, CO | — | today | [apply](https://recruiting.ultipro.com/CRE1022CRETE/JobBoard/a5989202-3b1d-4d37-a3b4-86bf006497ca/OpportunityDetail?opportunityId=f4fcf595-d5a6-4e6f-a9a6-48825b616670) |
 | SUNRUN | Electrical Apprentice | — | Bloomington, IL | — | today | [apply](https://careers.sunrun.com/job/bloomington/electrical-apprentice/21632/103220793120) |
 | Ingevity | Entry Level Process Engineer | — | Covington, VA | — | today | [apply](https://ingevity.wd1.myworkdayjobs.com/Ingevity/job/Covington-VA/Entry-Level-Process-Engineer_R0002568) |
+| ECLARO | Jr Full Stack Engineer | — | New York, NY | — | today | [apply](https://www.careers-eclaro.com/job/6498/jr_full_stack_engineer) |
 | Global Seamless | Jr CNC Programmer CAM Technician Coastal Machine Supply | — | Lafayette, LA | — | today | [apply](https://opportunities.ledfaststart.com/global/en/job/18843/Jr-CNC-Programmer-CAM-Technician-Coastal-Machine-Supply) |
 | Global Seamless | Jr CNC Programmer CAM Technician | — | Carencro, LA | — | today | [apply](https://opportunities.ledfaststart.com/global/en/job/P-106037/Jr-CNC-Programmer-CAM-Technician) |
 | Kleinfelder | Entry-Level Electrical Controls Engineer | — | Perrysburg, OH | — | today | [apply](https://careers-kleinfelder.icims.com/jobs/11061/entry-level-electrical-controls-engineer/job?in_iframe=1) |
@@ -153,6 +146,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | INFICON | Jr. Electrical Engineer | — | East Syracuse, NY | — | 30d | [apply](https://jobs.smartrecruiters.com/inficon2/744000158797064) |
 | Wade Trim | Entry Level Civil/Mechanical Engineer - #3079 | — | Orlando, FL | — | 30d | [apply](https://jobs.lever.co/wadetrim/79016c5f-2dea-4a00-95d4-8e558b14d924) |
 | Climate Systems | Apprentice - Electrical | — | Charlotte, NC | — | 31d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cf0d7a2c-fadd-4bc1-ba82-75da00d0e1bf&jobId=9201632321604_3&lang=en_US) |
+| Under Control Robotics | Electrical Engineer (Early Career) | — | Sunnyvale, CA | — | 31d | [apply](https://job-boards.greenhouse.io/undercontrolroboticsinc/jobs/4473572009) |
 | M.C. Dean | Electrical Apprentice | — | Boydton, VA +2 | — | 31d | [apply](https://careers-mcdean.icims.com/jobs/33277/login) |
 | IMEG | Mechanical Engineering New Graduate \| Freeport, ME | — | Freeport, ME | — | 31d | [apply](https://imeg.wd1.myworkdayjobs.com/Imeg_Careers/job/Freeport-ME/Mechanical-Engineering-New-Graduate---Freeport--ME_R-16952) |
 | IMEG | Electrical Engineering New Graduate \| St. Louis, MO | — | St. Louis, MO | — | 31d | [apply](https://imeg.wd1.myworkdayjobs.com/Imeg_Careers/job/St-Louis-MO/Electrical-Engineering-New-Graduate---St-Louis--MO_R-16956-1) |
@@ -160,6 +154,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Amazon Science | Mechatronic Apprentice I, Amazon Fulfillment RME, AUS2 RME | — | Pflugerville, TX | — | 31d | [apply](https://www.amazon.jobs/en/jobs/10590183/mechatronic-apprentice-i-amazon-fulfillment-rme-aus2-rme) |
 | Shopbop | Mechatronic Apprentice I, Amazon Fulfillment RME, AUS2 RME | — | Pflugerville, TX | — | 31d | [apply](https://www.amazon.jobs/en/jobs/10590178/mechatronic-apprentice-i-amazon-fulfillment-rme-aus2-rme) |
 | Eaton | Entry Level Electrical Technician Minden Louisiana Usa | — | Minden, LA | — | 32d | [apply](https://eaton.eightfold.ai/careers/job/687239932321-entry-level-electrical-technician-minden-louisiana-usa-71055) |
+| DMG MORI USA | Service Apprentice/Trainee-Silicon Valley, CA | — | Hoffman Estates, IL | — | 32d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8765d173-d093-4acc-b89b-cd86baa956b2&jobId=9200587064890_1&lang=en_US) |
 | Piper Electric | Electrical Apprentice | — | Golden, CO +1 | — | 32d | [apply](https://recruiting.ultipro.com/CRE1022CRETE/JobBoard/a5989202-3b1d-4d37-a3b4-86bf006497ca/OpportunityDetail?opportunityId=78827e04-c3fc-49c2-9ce8-5e28020d995c) |
 | Amazon Science | Junior ASIC Design Verification Engineer, Amazon Leo 🇺🇸 | — | San Diego, CA | — | 32d | [apply](https://www.amazon.jobs/en/jobs/10560753/junior-asic-design-verification-engineer-amazon-leo) |
 | Mr Electric of Winter Haven | Electrical Apprentice | — | Gaffney, SC +8 | — | 32d | [apply](https://olivia.paradox.ai/co/MrElectricOfTheUpstateInc/Job?job_id=PDX_MEOTUI_1FD3EEB8-DB09-46ED-92B3-DB915CD6F727_22090692&posting_type=1) |
@@ -189,6 +184,8 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Pride Mobility Products | Junior Manufacturing Engineer - NV | — | North Las Vegas, NV | — | 37d | [apply](https://recruiting.ultipro.com/PRI1023PMPC/JobBoard/dfafc2d9-d71d-42e8-810a-be81d9719fbb/OpportunityDetail?opportunityId=b5611a3a-3ee6-4ab3-8d37-768ff0dfba7a) |
 | Pride Mobility Products | Junior Manufacturing Engineer - MS | — | Pontotoc, MS | — | 37d | [apply](https://recruiting.ultipro.com/PRI1023PMPC/JobBoard/dfafc2d9-d71d-42e8-810a-be81d9719fbb/OpportunityDetail?opportunityId=fd4cd09e-5887-479b-8e63-e2a72019ef93) |
 | NSS | Electrician Electrical Controls Specialist, Junior Technician (Union) | — | STENNIS SPACE CENTER, MS | — | 37d | [apply](https://nsscareers-chugach.icims.com/jobs/10596/electrician-electrical-controls-specialist%2c-junior-technician-%28union%29/job?in_iframe=1) |
+| Burns Engineering | Early Career Mechanical Design Associate - 2026/2027 Grad | 2026 | Philadelphia, PA | — | 37d | [apply](https://www.burns-group.com/careers/current-openings/?gh_jid=4464467009) |
+| Burns Engineering | Early Career Electrical Design Associate - 2026/2027 Grad | 2026 | Philadelphia, PA | — | 37d | [apply](https://www.burns-group.com/careers/current-openings/?gh_jid=4464463009) |
 | CLEAResult | Junior Energy Engineer | — | Remote | — | 37d | [apply](https://clearesult.wd1.myworkdayjobs.com/CLEAResult_External_Careers/job/Remote---Michigan/Junior-Energy-Engineer_R0018390) |
 | GlobalFoundries | CPU IP Design & Verification Engineer – RISC-V (2027 New College Graduate) | 2027 | Austin, TX | — | 37d | [apply](https://globalfoundries.eightfold.ai/careers/job/563980770505927) |
 | Honeywell | Field Service Technician I - Fire Alarms Systems (Entry Level) | — | Miami, FL | — | 37d | [apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160836) |
@@ -206,18 +203,19 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Weiss-Aug | Jr Tool Design Engineer | — | East Hanover, NJ | — | 38d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4607423/bef88ce1-8b7a-4b85-8b04-cd042b5ac1cf) |
 | Aero | Junior Full Stack Engineer | — | Chantilly, VA | — | 38d | [apply](https://aero.wd5.myworkdayjobs.com/External/job/Chantilly-VA/Junior-Full-Stack-Engineer_R016972) |
 | Applied Materials Korea | Process Engineer Iii New College Grad Doctorate Albany Ny | — | Albany, NY | — | 38d | [apply](https://jobs.appliedmaterials.com/job/albany/process-engineer-iii-new-college-grad-doctorate-albany-ny/95/102279089904) |
-| BAE Systems | Guidance Navigation And Control Systems New Grad Engineer Onsite Relocation Available | — | Cedar Rapids, IA | — | 38d | [apply](https://jobs.baesystems.com/global/en/job/131822BR/Guidance-Navigation-and-Control-Systems-New-Grad-Engineer-ONSITE-Relocation-Available) |
+| BAE Systems | Guidance Navigation And Control Systems New Grad Engineer Onsite Relocation Available | — | Cedar Rapids, IA | — | 39d | [apply](https://jobs.baesystems.com/global/en/job/131822BR/Guidance-Navigation-and-Control-Systems-New-Grad-Engineer-ONSITE-Relocation-Available) |
 | Amentum | Early Career Mechanical Process Engineer | — | Tullahoma, TN +2 | — | 39d | [apply](https://veterans.amentumcareers.com/jobs/early-career-mechanical-process-engineer/1B9F9DCB500B4DC0B5C76BC57AE6AF5E) |
 | Amentum | Early Career HVAC Mechanical Engineer | — | Oak Ridge, TN | — | 39d | [apply](https://veterans.amentumcareers.com/jobs/early-career-hvac-mechanical-engineer/131A73B2C67F475F96D23ECC8867CA6B) |
 | GlobalFoundries | Sr Failure Analysis Engineer (2027 New College Graduate) | 2027 | Malta, NY | — | 39d | [apply](https://globalfoundries.eightfold.ai/careers/job/563980770506507) |
 | MLee Medical Employment | Livingston Electrical Apprentice Full Time Montana | — | MT | — | 39d | [apply](https://mlee.com/jobs/mt/livingston/livingston-electrical-apprentice-full-time-montana) |
 | GlobalFoundries | Manufacturing Quality Engineer (2027 New College Graduate) | 2027 | Essex, VT | — | 39d | [apply](https://globalfoundries.eightfold.ai/careers/job/563980770506536) |
 | General Dynamics Mission Systems | Mechanical Engineer – Entry Level- June 2027 Start | 2027 | Manassas, VA | — | 39d | [apply](https://careers-gdms.icims.com/jobs/75706/mechanical-engineer-%e2%80%93-entry-level--june-2027-start/job?in_iframe=1) |
+| Brain | AI Product Engineer, 2027 New Grad | 2027 | San Francisco, CA | — | 40d | [apply](https://jobs.ashbyhq.com/brainco/c1788246-305f-4e4f-8b03-8444c76a466e) |
 | Coffman Engineers | Entry-Level OT/ICS Cybersecurity Engineering Specialist | — | Raleigh, NC | — | 40d | [apply](https://jobs.smartrecruiters.com/CoffmanEngineersInc/744000156416889) |
 | Georgia Tech Research Institute | Optical Engineer Eosl Open Rank Entry Junior Level Atlanta Georgia United States | — | Atlanta, GA | — | 40d | [apply](https://careers.gtri.gatech.edu/jobs/optical-engineer-eosl-open-rank-entry-junior-level-atlanta-georgia-united-states) |
 | Bradshaw Home | Junior Product Design Engineer | — | Remote | — | 40d | [apply](https://bradshaw-home.breezy.hr/p/3103b46bd5a2-junior-product-design-engineer) |
 | Sargent Lundy | Electrical Engineer 1 (Entry-Level) - Nuclear (January 2027) | 2027 | Farmington Hills, MI | — | 40d | [apply](https://careers-sargentlundy.icims.com/jobs/28089/electrical-engineer-1-%28entry-level%29---nuclear-%28january-2027%29/job?in_iframe=1) |
-| Georgia Tech Research Institute | Electrical Engineer Eosl Open Rank Entry Junior Level Atlanta Georgia United States | — | Atlanta, GA | — | 40d | [apply](https://careers.gtri.gatech.edu/jobs/electrical-engineer-eosl-open-rank-entry-junior-level-atlanta-georgia-united-states) |
+| Georgia Tech Research Institute | Electrical Engineer Eosl Open Rank Entry Junior Level Atlanta Georgia United States | — | Atlanta, GA | — | 41d | [apply](https://careers.gtri.gatech.edu/jobs/electrical-engineer-eosl-open-rank-entry-junior-level-atlanta-georgia-united-states) |
 | SpaceX | New Graduate Engineer, Electrical (Starshield) 🇺🇸 | — | Hawthorne, CA | — | 41d | [apply](https://boards.greenhouse.io/spacex/jobs/8900641002?gh_jid=8900641002) |
 | Sargent Lundy | Mechanical Engineer 1 (Entry-Level) - Nuclear (January 2027) | 2027 | Chicago, IL +1 | — | 41d | [apply](https://careers-sargentlundy.icims.com/jobs/28084/mechanical-engineer-1-%28entry-level%29---nuclear-%28january-2027%29/job?in_iframe=1) |
 | Sargent Lundy | Mechanical Engineer 1 (Entry-Level) - Nuclear | — | Wilmington, DE +3 | — | 41d | [apply](https://careers-sargentlundy.icims.com/jobs/28085/mechanical-engineer-1-%28entry-level%29---nuclear/job?in_iframe=1) |
@@ -265,7 +263,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | KEP Electric/ IES RESIDENTIAL | DOL Apprentice Electrical - San Antonio, TX | — | San Antonio, TX | — | 48d | [apply](https://careers-ieselectrical.icims.com/jobs/25043/login) |
 | Metallus | Mechanical Apprentice | — | Canton, OH | — | 49d | [apply](https://careers.metallus.com/job/Canton-Mechanical-Apprentice-OH-44706/1437474100/) |
 | Metallus | Electrical Apprentice | — | Canton, OH | — | 49d | [apply](https://careers.metallus.com/job/Canton-Electrical-Apprentice-OH-44706/1437474300/) |
-| Coolray Heating, Cooling, Plumbing, Electrical | Electrical Apprentice - Marietta | — | Marietta, GA | $18.00/hr–$21.00/hr | 49d | [apply](https://careers-coolray.icims.com/jobs/13521/electrical-apprentice---marietta/job?in_iframe=1) |
+| Coolray Heating, Cooling, Plumbing, Electrical | Electrical Apprentice - Marietta | — | Marietta, GA | $18.00/hr–$21.00/hr | 50d | [apply](https://careers-coolray.icims.com/jobs/13521/electrical-apprentice---marietta/job?in_iframe=1) |
 | DEKA Research & Development | Junior Mechanical Engineer | — | Manchester, NH | — | 50d | [apply](https://deka.applytojob.com/apply/zvy80JpEmE/Junior-Mechanical-Engineer) |
 | NVIDIA | ASIC Clocks Verification Engineer - New College Grad 2026 | 2026 | Santa Clara, CA | — | 51d | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/ASIC-Clocks-Verification-Engineer---New-College-Grad-2026_JR2027579) |
 | Black & Veatch | Electrical Apprentice 1 | — | Segno, TX | — | 51d | [apply](https://careers.bv.com/OCI/job/Segno-Electrical-Apprentice-1-TX-77351/1446251233/) |
@@ -279,7 +277,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Olsson | Entry-Level Power Systems Studies Engineer - Data Centers | — | Overland Park, KS | — | 53d | [apply](https://job-boards.greenhouse.io/olsson/jobs/5446995008) |
 | SkillStorm | Junior Full Stack Engineer | — | Houston, TX | — | 53d | [apply](https://careers.skillstorm.com/jobs/junior-full-stack-engineer-42559) |
 | Power Design | Mechanical Apprentice | — | Denver Aurora Lakewood Area, CO +2 | — | 53d | [apply](https://powerdesigninc.wd5.myworkdayjobs.com/PDI/job/CO-Denver-Aurora-Lakewood-Area/Mechanical-Apprentice_R12738-1) |
-| GD Barri & Associates | Electrical Engineer Entry Level | — | Tonopah , AZ | — | 53d | [apply](https://gdbarri.com/job-details/electrical-engineer-entry-level/) |
+| GD Barri & Associates | Electrical Engineer Entry Level | — | Tonopah , AZ | — | 54d | [apply](https://gdbarri.com/job-details/electrical-engineer-entry-level/) |
 | Dematic | Mechanical Engineer (New Graduate/Early Career) | — | Grand Rapids, MI +1 | — | 54d | [apply](https://kiongroup.wd3.myworkdayjobs.com/KION_SCS/job/Grand-Rapids-MI-United-States/Mechanical-Engineer--New-Graduate-Early-Career-_JR-0097411) |
 | KION North America | Mechanical Engineer (New Graduate/Early Career) | — | Grand Rapids, MI +1 | — | 54d | [apply](https://kiongroup.wd3.myworkdayjobs.com/KIONGroup/job/Grand-Rapids-MI-United-States/Mechanical-Engineer--New-Graduate-Early-Career-_JR-0097411-1) |
 | Taurus Industrial Group | Electrical Apprentice I | — | Deer Park, TX | — | 54d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d096c643-dacd-480f-a2ad-6416f29abc6c&jobId=9207151111228_1&lang=en_US) |
@@ -288,14 +286,15 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Beyond New Horizons | Early Career Mechanical Design Engineer - Base Operations | — | Arnold AFB, TN | — | 54d | [apply](https://careers-bnh.icims.com/jobs/25216/early-career-mechanical-design-engineer---base-operations/job?in_iframe=1) |
 | Beyond New Horizons | Early Career Electrical Design Engineer | — | Arnold AFB, TN | — | 54d | [apply](https://careers-bnh.icims.com/jobs/25215/early-career-electrical-design-engineer/job?in_iframe=1) |
 | REV Group | Charlotte Electrical Engineer Entry Level MI 48813 | — | Charlotte, MI | — | 54d | [apply](https://careers.revgroup.com/job/Charlotte-Electrical-Engineer-Entry-Level-MI-48813/1437270500/) |
-| Hart Companies | Process Mechanical Designer - Early career | — | Cumberland, RI | — | 54d | [apply](https://hartcompanies.applytojob.com/apply/VFrZi8qYh4/Process-Mechanical-Designer-Early-Career) |
-| Hart Companies | Electrical Engineer - Early Career | — | Cumberland, RI | — | 54d | [apply](https://hartcompanies.applytojob.com/apply/BuQUCIrR4J/Electrical-Engineer-Early-Career) |
+| Hart Companies | Process Mechanical Designer - Early career | — | Cumberland, RI | — | 55d | [apply](https://hartcompanies.applytojob.com/apply/VFrZi8qYh4/Process-Mechanical-Designer-Early-Career) |
+| Hart Companies | Electrical Engineer - Early Career | — | Cumberland, RI | — | 55d | [apply](https://hartcompanies.applytojob.com/apply/BuQUCIrR4J/Electrical-Engineer-Early-Career) |
 | Beyond New Horizons | Early Career Electrical Systems Engineer | — | Arnold AFB, TN | — | 55d | [apply](https://careers-bnh.icims.com/jobs/25200/early-career-electrical-systems-engineer/job?in_iframe=1) |
 | Con Edison | Jr. Designer L1-2, Regional Electrical Engineering | — | New York, NY | — | 55d | [apply](https://ejcu.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1033/job/11735) |
 | ARCH Medical Solutions | Entry Level Manufacturing Engineer | — | Woburn, MA | — | 57d | [apply](https://recruiting.ultipro.com/ARC1018/JobBoard/09f00247-96ed-6a4a-efbe-a0624f74ea2d/OpportunityDetail?opportunityId=1fc0e8db-b4a9-422e-94cd-741c4a38fba2) |
-| M.R. Electricians | Electrical Service Apprentice | — | Largo, FL | $15.00/hr–$17.00/hr | 57d | [apply](https://mrelectricians.us/jobs/electrical-service-apprentice/) |
+| M.R. Electricians | Electrical Service Apprentice | — | Largo, FL | $15.00/hr–$17.00/hr | 58d | [apply](https://mrelectricians.us/jobs/electrical-service-apprentice/) |
+| BMC Jobs | Hardware/Packout/Trainee | — | Jackson, TN | — | 58d | [apply](https://recruiting2.ultipro.com/BOB1006BOBR/JobBoard/f051b578-5d83-40ad-8259-399888decf31/OpportunityDetail?opportunityId=3c5e7fe5-e6ab-435b-bc6a-413039d8bc7d) |
 | Sierra Lobo | Jr. Electrical Engineering Technician | — | Milan, OH | — | 58d | [apply](https://jobs-sierralobo.icims.com/jobs/3478/jr.-electrical-engineering-technician/job?in_iframe=1) |
-| Amentum | Early Career Controls and Instrumentation Engineer | — | Tullahoma, TN +1 | — | 58d | [apply](https://veterans.amentumcareers.com/jobs/early-career-controls-and-instrumentation-engineer/A80FA7D25A09492B83A9AE15102CE7CE) |
+| Amentum | Early Career Controls and Instrumentation Engineer | — | Tullahoma, TN +1 | — | 59d | [apply](https://veterans.amentumcareers.com/jobs/early-career-controls-and-instrumentation-engineer/A80FA7D25A09492B83A9AE15102CE7CE) |
 | PrideStaff Phoenix Metro - Scottsdale | Electrical Apprentice | — | Houston, TX | — | 59d | [apply](https://jobs.pridestaff.com/job/PRIDUS590671/Electrical-Apprentice) |
 | DKW Communications | Junior Hardware Engineer - Pensacola, FL | — | Pensacola, FL | — | 59d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1051580c-40da-48c5-b373-358316c13222&jobId=9200703154919_1&lang=en_US) |
 | Entegris | Manufacturing Engineer - New Graduate Opportunity | — | Reno, NV | — | 59d | [apply](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Reno-NV/Manufacturing-Engineer--Mon-Friday-12-00-PM---8-30-PM_REQ-14897) |
@@ -307,7 +306,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Zappos | Mechatronic Apprentice, HOU2 RME | — | Houston, TX | — | 60d | [apply](https://www.amazon.jobs/en/jobs/10563844/mechatronic-apprentice-hou2-rme) |
 | Enercon Services | New Graduate- Associate Mechanical Engineer - ENERCON Federal Services | — | Kennewick, WA | — | 60d | [apply](https://collegecareers-enercon.icims.com/jobs/4727/login) |
 | HP Hood | Industrial Manufacturing Technician (IMT) Apprentice | — | Oneida, NY | — | 60d | [apply](https://job-boards.greenhouse.io/hoodhp/jobs/5437970008) |
-| FirstEnergy | Electronics Technician Junior - IM-2098 - IT Tx & Dx Systems and Compliance - Lebanon | — | Lebanon, PA | — | 60d | [apply](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/FirstEnergyCareers/job/105356) |
+| FirstEnergy | Electronics Technician Junior - IM-2098 - IT Tx & Dx Systems and Compliance - Lebanon | — | Lebanon, PA | — | 61d | [apply](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/FirstEnergyCareers/job/105356) |
 | Peraton Labs | Entry-Level Electrical Engineer | — | Aberdeen Proving Ground, MD | — | 61d | [apply](https://careers-peraton.icims.com/jobs/171444/entry-level-electrical-engineer/job?in_iframe=1) |
 | Applied Materials Korea | Mechanical Engineer New College Grad Bachelors Degree Kalispell Mt | — | Kalispell, MT | — | 61d | [apply](https://jobs.appliedmaterials.com/job/kalispell/mechanical-engineer-new-college-grad-bachelors-degree-kalispell-mt/95/101304764464) |
 | Technip Energies | New Graduate Furnace Mechanical Engineer | — | Houston, TX | — | 62d | [apply](https://hcxg.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16116) |
@@ -317,7 +316,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Peraton | Jr./Entry Level RF Compatibility Test Engineer - Space Programs | — | Greenbelt, MD | — | 62d | [apply](https://careers-peraton.icims.com/jobs/171287/jr.-entry-level-rf-compatibility-test-engineer---space-programs/job?in_iframe=1) |
 | Scot Forge | Manufacturing-Production- Entry Level - Metal Fab Forge | — | Franklin Park, IL | — | 62d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3acf2f6d-63b9-49b7-b462-773fb5204bf0&jobId=9201474355646_1&lang=en_US) |
 | NIKSUN | Junior Engineer, Products (Python) | — | Princeton, NJ | — | 63d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9206126317777_1&lang=en_US) |
-| Rockwell Collins Simulation & Training Solutions | 2027 Entry Level - Industrial Engineering - Amarillo, TX | 2027 | Amarillo, TX | — | 65d | [apply](https://textron.taleo.net/careersection/textron_ur/jobdetail.ftl?job=1540358) |
+| Rockwell Collins Simulation & Training Solutions | 2027 Entry Level - Industrial Engineering - Amarillo, TX | 2027 | Amarillo, TX | — | 66d | [apply](https://textron.taleo.net/careersection/textron_ur/jobdetail.ftl?job=1540358) |
 | NXP Semiconductors | ENTRY LEVEL - SYSTEMS & APPLICATIONS ENGINEER | — | Austin, TX | — | 66d | [apply](https://nxp.wd3.myworkdayjobs.com/careers/job/Austin-Oakhill-Office/ENTRY-LEVEL---SYSTEMS---APPLICATIONS-ENGINEER_R-10066569) |
 | Amazon Science | Cloud Hardware Development Engineer I, Annapurna Labs, Early Career - 2027 | 2027 | Austin, TX | — | 66d | [apply](https://www.amazon.jobs/en/jobs/10558923/cloud-hardware-development-engineer-i-annapurna-labs-early-career-2027) |
 | Enercon Services | New Graduate- Associate Mechanical Engineer - Nuclear Power Uprate Design Team | — | Kennesaw, GA | — | 66d | [apply](https://collegecareers-enercon.icims.com/jobs/4697/login) |
@@ -327,6 +326,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Cinder Residuals | Instrumentation & Electrical (I&E) Apprentice | — | Fairfield, TX | — | 67d | [apply](https://cinder-residuals-texas-llc.careerplug.com/jobs/3152058) |
 | SEnergy | Entry Level Electrical Engineer - System Planning | — | Boerne, TX | — | 67d | [apply](https://schneiderengineering.applytojob.com/apply/XYdmfr1Kwv/Entry-Level-Electrical-Engineer-System-Planning) |
 | HNTB | New Grad Electrical Engineering I (2027) | 2027 | Bellevue, WA | — | 68d | [apply](https://hntb.wd5.myworkdayjobs.com/HNTB_Careers/job/Bellevue-WA-Seattle/New-Grad-Electrical-Engineering-I--2027-_R-31682-1) |
+| Omb Electrical Engineers | Entry Level Electrical Design Engineer | — | Atlanta, GA | — | 68d | [apply](https://recruiting2.ultipro.com/SAL1016SALO/JobBoard/3347ce03-ba60-4bdc-8af2-26369c80b18f/OpportunityDetail?opportunityId=ae935882-26cf-4e85-96a8-add491a9cc49) |
 | Freeform | Process Engineer (New Grad Summer 2027) | Summer 2027 | Los Angeles, CA | — | 68d | [apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895822003) |
 | Freeform | Process Engineer (New Grad December 2026) | 2026 | Los Angeles, CA | — | 68d | [apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7827086003) |
 | Freeform | Mechanical Engineer (New Grad Summer 2027) | Summer 2027 | Los Angeles, CA | — | 68d | [apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7894094003) |
@@ -350,8 +350,8 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | ELCCO | Electrical Apprentice | — | Kahului, HI | — | 70d | [apply](https://elcco.applytojob.com/apply/sfZ0iBX9VG/Electrical-Apprentice) |
 | HNTB | New Grad Electrical Engineer I - Winter/Summer 2027 | Winter 2027 | Kansas City, MO | — | 70d | [apply](https://hntb.wd5.myworkdayjobs.com/HNTB_Careers/job/Kansas-City-MO/New-Grad-Electrical-Engineer-I---Winter-Summer-2027_R-31351-1) |
 | Advanced Energy Industries | Rotational Field Application Engineer | — | Milpitas, CA | — | 71d | [apply](https://jobs.advanced-energy.com/job/Milpitas-Rotational-Field-Application-Engineer-CA-95035/1331850100/) |
-| DEKA Research & Development | Junior Plastics Engineer | — | Manchester, NH | — | 71d | [apply](https://deka.applytojob.com/apply/18yyyGzNUr/Junior-Plastics-Engineer) |
-| Dewberry | Entry Level Mechanical Engineer - Plumbing/Fire Protection | — | Raleigh, NC | — | 72d | [apply](https://careers-dewberry.icims.com/jobs/16398/entry-level-mechanical-engineer---plumbing-fire-protection/job?in_iframe=1) |
+| DEKA Research & Development | Junior Plastics Engineer | — | Manchester, NH | — | 72d | [apply](https://deka.applytojob.com/apply/18yyyGzNUr/Junior-Plastics-Engineer) |
+| civ.works | Entry Level Mechanical Engineer - Plumbing/Fire Protection | — | Raleigh, NC | — | 72d | [apply](https://careers-dewberry.icims.com/jobs/16398/entry-level-mechanical-engineer---plumbing-fire-protection/job?in_iframe=1) |
 | Beyond New Horizons | Early Career Plant Operations Engineer (Multiple Openings) | — | Arnold AFB, TN | — | 72d | [apply](https://careers-bnh.icims.com/jobs/25060/early-career-plant-operations-engineer-%28multiple-openings%29/job?in_iframe=1) |
 | Amazon Business | Mechatronic Apprentice, DAL3 RME | — | Dallas, TX | — | 72d | [apply](https://www.amazon.jobs/en/jobs/10553705/mechatronic-apprentice-dal3-rme) |
 | Enercon Services | New Graduate- Associate Transmission Engineer - Power Delivery Team | — | Kennesaw, GA | — | 72d | [apply](https://collegecareers-enercon.icims.com/jobs/4218/login) |
@@ -359,9 +359,9 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Enercon Services | New Graduate- Associate Mechanical Engineer - Nuclear Design Team | — | Kennesaw, GA | — | 72d | [apply](https://collegecareers-enercon.icims.com/jobs/4211/login) |
 | Enercon Services | New Graduate- Associate Mechanical Engineer - Data Center Mission Critical Team | — | Kennesaw, GA | — | 72d | [apply](https://collegecareers-enercon.icims.com/jobs/4212/login) |
 | Enercon Services | New Graduate- Associate Instrumentation & Controls (I&C) Engineer - Nuclear Design Team | — | Kennesaw, GA | — | 72d | [apply](https://collegecareers-enercon.icims.com/jobs/4215/login) |
-| Duro-Last | Midlothian New Graduate Engineer Mechanical TX 76065 | — | Midlothian, TX | — | 72d | [apply](https://careers.amrize.com/amrize/job/Midlothian-New-Graduate-Engineer-Mechanical-TX-76065/1406030500/) |
-| Duro-Last | Midlothian New Graduate Engineer Electrical TX 76065 | — | Midlothian, TX | — | 72d | [apply](https://careers.amrize.com/amrize/job/Midlothian-New-Graduate-Engineer-Electrical-TX-76065/1406467800/) |
-| Duro-Last | Bloomsdale Electrical Engineer%2C New Graduate MO 63627 | — | Bloomsdale, MO | — | 72d | [apply](https://careers.amrize.com/amrize/job/Bloomsdale-Electrical-Engineer%2C-New-Graduate-MO-63627/1423398900/) |
+| Amrize Building Envelope | Midlothian New Graduate Engineer Mechanical TX 76065 | — | Midlothian, TX | — | 75d | [apply](https://careers.amrize.com/Amrize/job/Midlothian-New-Graduate-Engineer-Mechanical-TX-76065/1406030500/) |
+| Amrize Building Envelope | Midlothian New Graduate Engineer Electrical TX 76065 | — | Midlothian, TX | — | 75d | [apply](https://careers.amrize.com/Amrize/job/Midlothian-New-Graduate-Engineer-Electrical-TX-76065/1406467800/) |
+| Amrize | Bloomsdale Electrical Engineer%2C New Graduate MO 63627 | — | Bloomsdale, MO | — | 75d | [apply](https://careers.amrize.com/Amrize/job/Bloomsdale-Electrical-Engineer%2C-New-Graduate-MO-63627/1423398900/) |
 | General Dynamics Mission Systems | ASIC FPGA Engineer – Entry Level | — | Boise, ID | — | 73d | [apply](https://careers-gdms.icims.com/jobs/75010/asic-fpga-engineer-%e2%80%93-entry-level/job?in_iframe=1) |
 | Meta | Network Production Engineer (University Grad) | — | Menlo Park, CA | — | 73d | [apply](https://www.metacareers.com/jobs/28245852058411164/) |
 | General Dynamics | Electrical Engineer – Entry Level | — | Pittsfield, MA | — | 74d | [apply](https://careers-gdms.icims.com/jobs/74926/electrical-engineer-%e2%80%93-entry-level/job?in_iframe=1) |
@@ -373,14 +373,14 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | FM Industries | Entry Level Semiconductor Production Technicians - 2nd Shift | — | Phoenix, AZ | — | 74d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2fdc5f60-bc22-4e20-a849-63772de4cb8e&jobId=9201173317914_1&lang=en_US) |
 | General Dynamics Mission Systems | Entry-Level Electrical Hardware Engineer – FPGA, Networking &amp; Cybersecurity | — | Pittsfield, MA | — | 75d | [apply](https://careers-gdms.icims.com/jobs/74925/entry-level-electrical-hardware-engineer-%e2%80%93-fpga%2c-networking-%26-cybersecurity/job?in_iframe=1) |
 | Applied Materials Korea | Industrial Engineer I New College Grad Bachelor S Austin Tx | — | Austin, TX | — | 75d | [apply](https://jobs.appliedmaterials.com/job/austin/industrial-engineer-i-new-college-grad-bachelor-s-austin-tx/95/100654815712) |
-| General Dynamics Mission Systems | Manufacturing Engineer - Entry Level | — | Scottsdale, AZ | — | 75d | [apply](https://careers-gdms.icims.com/jobs/74807/manufacturing-engineer---entry-level/job?in_iframe=1) |
+| General Dynamics Mission Systems | Manufacturing Engineer - Entry Level | — | Scottsdale, AZ | — | 76d | [apply](https://careers-gdms.icims.com/jobs/74807/manufacturing-engineer---entry-level/job?in_iframe=1) |
 | Beyond New Horizons | Early Career Test Operations Engineer (Multiple Openings) | — | Arnold AFB, TN | — | 76d | [apply](https://careers-bnh.icims.com/jobs/24996/early-career-test-operations-engineer-%28multiple-openings%29/job?in_iframe=1) |
 | Boeing | Entry-level Digital Electronics Circuit & Unit Hardware Design Engineer | — | USA - El Segundo, CA | — | 76d | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Entry-level-Digital-Electronics-Circuit---Unit-Hardware-Design-Engineer_JR2026523829-2) |
 | Aero | 2027 Entry Level DSP & SDR Engineer | 2027 | Chantilly, VA | — | 76d | [apply](https://aero.wd5.myworkdayjobs.com/External/job/Chantilly-VA/Entry-Level-DSP---SDR-Engineer_R016560) |
 | Deringer-Ney | Junior Quality Control Engineer | — | Bloomfield, CT | — | 76d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=75a227fc-db57-4f3f-8db9-f0da1611a4d7&jobId=9203246041015_1&lang=en_US) |
 | Booz Allen Hamilton | Mechanical Engineer, Junior | — | Panama City Beach, FL | — | 76d | [apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Panama-City-Beach-FL/Mechanical-Engineer--Junior_R0249394-1) |
-| Wade Trim | Entry Level Substation Electrical Engineer - #3041 | — | Detroit, MI | — | 76d | [apply](https://jobs.lever.co/wadetrim/fc699822-162f-4d0c-9f35-1590cf7f06fa) |
-| Wade Trim | Entry Level Civil/Mechanical Engineer - #3043 | — | Fort Worth, TX | — | 76d | [apply](https://jobs.lever.co/wadetrim/31517226-8d05-4221-a6db-43b6f75b8503) |
+| Wade Trim | Entry Level Substation Electrical Engineer - #3041 | — | Detroit, MI | — | 77d | [apply](https://jobs.lever.co/wadetrim/fc699822-162f-4d0c-9f35-1590cf7f06fa) |
+| Wade Trim | Entry Level Civil/Mechanical Engineer - #3043 | — | Fort Worth, TX | — | 77d | [apply](https://jobs.lever.co/wadetrim/31517226-8d05-4221-a6db-43b6f75b8503) |
 | Tuskegee University | Cloud Hardware Development Engineer, AWS - Early Career (2026) | 2026 | Seattle, WA | — | 77d | [apply](https://www.amazon.jobs/en/jobs/10530353/cloud-hardware-development-engineer-aws-early-career-2026) |
 | TownTasks | Junior Electrical Engineer Huger | — | HUGER, SC | — | 77d | [apply](https://towntasks.com/jobs/junior-electrical-engineer-huger-10258) |
 | TownTasks | Entry Level Process Engineer Madawaska | — | Madawaska, ME | — | 77d | [apply](https://towntasks.com/jobs/entry-level-process-engineer-madawaska-9979) |
@@ -397,9 +397,9 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Applied Materials Korea | Process Engineer New College Grad Bs Ms Degree Santa Clara Ca | — | Santa Clara, CA | — | 77d | [apply](https://jobs.appliedmaterials.com/job/santa-clara/process-engineer-new-college-grad-bs-ms-degree-santa-clara-ca/95/100013436720) |
 | FSGCalifornia | PreFab Electrical Apprentice- Indentured | — | San Antonio, TX | $16.37/hr | 77d | [apply](https://careers-fsg.icims.com/jobs/2462/prefab-electrical-apprentice--indentured/job?in_iframe=1) |
 | Quantiq Partners | Hardware Developer- New Graduate | — | Chicago, IL | — | 77d | [apply](https://job-boards.greenhouse.io/quantiq/jobs/4280673009) |
-| Hose Master | Entry-Level Manufacturing Engineer | — | Euclid, OH | — | 77d | [apply](https://hosemaster.wd12.myworkdayjobs.com/HoseMaster_Careers/job/Euclid-OH/Entry-Level-Manufacturing-Engineer_R293) |
-| Compunetix | Junior Hardware Engineer | — | Monroeville, PA | — | 77d | [apply](https://jobs.jobvite.com/compunetix/job/ol3oAfw6) |
-| Epic Mountain Express | Entry-Level Ski Lift Electrical Technician | — | Park City, UT | — | 77d | [apply](https://jobs.vailresortscareers.com/park/job/Park-City-Entry-Level-Ski-Lift-Electrical-Technician-UT-84060/1410841500/) |
+| Hose Master | Entry-Level Manufacturing Engineer | — | Euclid, OH | — | 78d | [apply](https://hosemaster.wd12.myworkdayjobs.com/HoseMaster_Careers/job/Euclid-OH/Entry-Level-Manufacturing-Engineer_R293) |
+| Compunetix | Junior Hardware Engineer | — | Monroeville, PA | — | 78d | [apply](https://jobs.jobvite.com/compunetix/job/ol3oAfw6) |
+| Epic Mountain Express | Entry-Level Ski Lift Electrical Technician | — | Park City, UT | — | 78d | [apply](https://jobs.vailresortscareers.com/park/job/Park-City-Entry-Level-Ski-Lift-Electrical-Technician-UT-84060/1410841500/) |
 | SEKISUI Aerospace | Aerospace Production Worker - Entry Level 1st & 2nd Shifts | — | Sumner, WA | — | 78d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=54a4e977-5ddb-4e59-a5e5-1fdd0b57dc57&jobId=9200837191446_1&lang=en_US) |
 | Fuyao Glass America | Junior Tooling Engineer - Final Assembly Technology Department | — | Moraine, OH | — | 78d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&jobId=9201140157008_1&lang=en_US) |
 | Hanwha Aerospace USA | Junior Manufacturing Engineer | — | Newington, CT | — | 78d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0154d29-83d9-46ef-a8dc-cf55a3170849&jobId=9200901282961_1&lang=en_US) |
@@ -440,6 +440,8 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | RBC Aerocomponents | Manufacturing Engineer Trainee | — | Ball Ground, GA | — | 78d | [apply](https://recruiting.ultipro.com/ROL1001RBCAI/JobBoard/323503a8-be53-4e45-a425-31ab5d011434/OpportunityDetail?opportunityId=bb99a00a-48fb-49c0-a9d1-29fdae472a0f) |
 | RBC Aircraft Products | Manufacturing Engineer - Entry level | — | Torrington, CT | — | 78d | [apply](https://recruiting.ultipro.com/ROL1001RBCAI/JobBoard/323503a8-be53-4e45-a425-31ab5d011434/OpportunityDetail?opportunityId=0891feda-3753-4bf8-b61d-3b07cd7d7b13) |
 | Western Flyer Xpress | Jr. RPA Developer | — | Nashville, TN | — | 78d | [apply](https://westernexp.wd5.myworkdayjobs.com/WSX/job/Nashville-TN/Jr-RPA-Developer_R2170-2) |
+| La Paloma | Power Plant Engineer, Entry Level | — | McKittrick, CA | — | 78d | [apply](https://recruiting2.ultipro.com/NAE1000NAES/JobBoard/f858dd65-f751-41a6-add7-7b877e9b6076/OpportunityDetail?opportunityId=720fd142-53f9-4ee4-97ba-60ae9c23b1fe) |
+| La Paloma | Controls Engineer, Distributed Control System (DCS), Entry Level | — | McKittrick, CA | — | 78d | [apply](https://recruiting2.ultipro.com/NAE1000NAES/JobBoard/f858dd65-f751-41a6-add7-7b877e9b6076/OpportunityDetail?opportunityId=16f741ae-7217-4bd4-8f6e-905d3d346259) |
 | The Gund | Entry Level CNC Programmer Operator I | — | Amsterdam, NY | — | 78d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4408624/342e86af-f7a3-4e5d-9df1-9776ffb413ff) |
 | SpaceX | New Graduate Engineer, Power Generation (Starship) | — | Starbase, TX | — | 79d | [apply](https://boards.greenhouse.io/spacex/jobs/8803009002?gh_jid=8803009002) |
 | DOC Services | Mechanical Engineer - Product Design & Development (Entry Level) | — | Lake City, MN | — | 79d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4375744/e4878719-8343-49e2-b88a-e434f3557389) |
@@ -453,13 +455,13 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Compass Systems | Junior Structural Integrity Engineer | — | Lexington Park, MD | — | 79d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4125686/ca3794dd-0ba1-4022-a734-6b353b5ed91f) |
 | Torch Technologies | Junior Radar Engineer | — | Huntsville, AL | — | 79d | [apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Junior-Radar-Engineer_R1273) |
 | Gotion | Junior Process Engineer | — | Manteno, IL | — | 79d | [apply](https://job-boards.greenhouse.io/gotion/jobs/8483936002) |
+| Seasats | Junior Mechanical Engineer | — | San Diego, CA | — | 79d | [apply](https://seasats.breezy.hr/p/4ad4fe8354f6-junior-mechanical-engineer) |
 | Burrow Global | Junior Automation Control Systems Engineer | — | Houston, TX | — | 79d | [apply](https://recruiting.ultipro.com/BUR1007BURGL/JobBoard/9c525d61-0246-4aa7-8473-c65b008aad6f/OpportunityDetail?opportunityId=8836d206-1eea-42b3-9a4a-0b72ff72075a) |
 | ITT | Jr Power Electronics Engineer | — | Syracuse, NY | — | 79d | [apply](https://careersenus-itt-inc.icims.com/jobs/16313/jr-power-electronics-engineer/job?in_iframe=1) |
 | Torch Technologies | Entry-Level Radar Engineer | — | Huntsville, AL | — | 79d | [apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Entry-Level-Radar-Engineer_R1397) |
-| Dewberry | Entry Level Mechanical Engineer | — | Fairfax, VA +3 | — | 79d | [apply](https://careers-dewberry.icims.com/jobs/16218/entry-level-mechanical-engineer/job?in_iframe=1) |
-| civ.works | Entry Level Mechanical Engineer | — | Raleigh, NC | — | 79d | [apply](https://careers-dewberry.icims.com/jobs/16234/entry-level-mechanical-engineer/job?in_iframe=1) |
-| Dewberry | Entry Level Electrical Engineer | — | Jackson, MS +3 | — | 79d | [apply](https://careers-dewberry.icims.com/jobs/16355/entry-level-electrical-engineer/job?in_iframe=1) |
-| civ.works | Entry Level Electrical Engineer | — | Raleigh, NC | — | 79d | [apply](https://careers-dewberry.icims.com/jobs/16216/entry-level-electrical-engineer/job?in_iframe=1) |
+| civ.works | Entry Level Mechanical Engineer | — | Fairfax, VA +3 | — | 79d | [apply](https://careers-dewberry.icims.com/jobs/16218/entry-level-mechanical-engineer/job?in_iframe=1) |
+| Dewberry | Entry Level Mechanical Engineer | — | Birmingham, AL | — | 79d | [apply](https://careers-dewberry.icims.com/jobs/16217/entry-level-mechanical-engineer/job?in_iframe=1) |
+| civ.works | Entry Level Electrical Engineer | — | Jackson, MS +3 | — | 79d | [apply](https://careers-dewberry.icims.com/jobs/16355/entry-level-electrical-engineer/job?in_iframe=1) |
 | Hazen and Sawyer | Entry Level Electrical Designer/Engineer | — | Raleigh, NC | — | 79d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=92597001-ac6f-4a45-92ec-13f78d7b2194&jobId=1333569915_1842&lang=en_US) |
 | Matrix Service | Electrical Apprentice | — | Republic, WA | — | 79d | [apply](https://recruiting2.ultipro.com/MAT1001MATRX/JobBoard/e2066553-1aa4-4be3-8ce9-1c277556c696/OpportunityDetail?opportunityId=bd78d0dd-30ad-4f50-8ae4-b2db8644fdbe) |
 | CEI | Early Career Mechanical Engineer Opportunities | — | Albany, NY | — | 79d | [apply](https://jobs-challp.icims.com/jobs/7796/early-career-mechanical-engineer-opportunities/job?in_iframe=1) |

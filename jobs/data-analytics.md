@@ -1,8 +1,8 @@
 # 📊 Data & Analytics
 
-**119 roles** · updated `2026-11-30 08:10 UTC` · [← all categories](../README.md)
+**112 roles** · updated `2026-11-30 11:33 UTC` · [← all categories](../README.md)
 
-Newest first. A role posted in several cities is listed once, with `+N` for the others (3 extra postings folded in); every one is in [`listings.json`](../data/listings.json). At most 8 per employer here — the full set is in the JSON.
+Newest first. A role posted in several cities is listed once, with `+N` for the others (2 extra postings folded in); every one is in [`listings.json`](../data/listings.json). At most 8 per employer here — the full set is in the JSON.
 
 **Legend:** 🛂 does **not** sponsor visas · 🇺🇸 requires US citizenship · 🌏 sponsorship available — each read from the posting's own text. No marker means neither source says anything.
 
@@ -17,22 +17,15 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Applied Fluid Power | Data Analyst I Entry Level | — | NC | — | today | [apply](https://jobs.applied.com/us/en/job/JR105872/Data-Analyst-I-Entry-Level) |
 | Metaphase Consulting | Junior Alteryx Data Analytics Consultant for TBM | — | Washington, DC | — | today | [apply](https://jobs.jobvite.com/metaphaseconsulting/job/oiZ9BfwL) |
 | Altamira Technologies | Entry Level Intelligence Analyst – TS/SCI CI Poly | — | Aurora, CO | — | today | [apply](https://jobs.jobvite.com/altamiracorps/job/o0p7AfwQ) |
-| VetJobs | Health System Specialist (Trainee) | — | Kansas City, MO | — | today | [apply](https://jobs.vetjobs.org/jobs/health-system-specialist-trainee/F4290A48457E4B1F86158314D7D850F1) |
 | LOCKHEED MARTIN | Data Analyst Asc - Early Career | — | Fort Worth, TX | — | today | [apply](https://lockheedmartin.eightfold.ai/careers/job/996476920156) |
-| VetJobs | Entry Level Data Engineer | — | Minneapolis, MN | — | today | [apply](https://jobs.vetjobs.org/jobs/entry-level-data-engineer/DD49F016F5094EE8A2C81DA5307C2CD3) |
-| VetJobs | Junior Database Specialist | — | Hyattsville, MD +1 | — | today | [apply](https://jobs.vetjobs.org/jobs/junior-database-specialist/BFE897BB1B9645E989ED1160E5953B82) |
 | LOCKHEED MARTIN | Data Scientist Asc - Early Career | — | Marietta, GA +1 | — | today | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477837891) |
 | RED Cedar Harmonia | Junior Data Analyst | — | El Paso, TX | — | today | [apply](https://careers-steampunk.icims.com/jobs/7740/junior-data-analyst/job?in_iframe=1) |
 | Atlee Commons II | Jr. Business Analyst - Digital Platform | — | Ashland, VA | — | today | [apply](https://recruiting.ultipro.com/EVB1000/JobBoard/9d0d7952-0a51-ebe8-b310-f2497b57604b/OpportunityDetail?opportunityId=c911077c-4e5c-4e20-92a6-7190bb8a3796) |
 | SBT Global | Jr. Data Architect/Engineer | — | Plano, TX | — | today | [apply](https://jobs.smartrecruiters.com/sbtglobalinc/3743990016679186) |
-| VetJobs | Entry Level Intelligence Analyst – TS/SCI CI Poly | — | Aurora, CO | — | today | [apply](https://jobs.vetjobs.org/jobs/entry-level-intelligence-analyst-tssci-ci-poly/07121B4442A749C5ACD51F2EDABD4E5D) |
 | Vanguard | Junior Investment Data Analyst | — | Scottsdale, AZ | — | today | [apply](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Scottsdale-AZ/Junior-Investment-Data-Analyst_183945-1) |
 | NASCAR | Junior Data Scientist | — | Daytona Beach, FL | — | today | [apply](https://nascar.wd1.myworkdayjobs.com/NASCAR/job/Daytona-Beach-FL/Junior-Data-Scientist_JR14445) |
 | Vantor | Junior Data Engineer (TS/SCI) | — | Herndon, VA | — | today | [apply](https://maxar.wd1.myworkdayjobs.com/Vantor/job/Herndon-VA/Junior-Data-Engineer--TS-SCI-_R24867-3) |
-| VetJobs | Junior Investment Data Analyst | — | Scottsdale, AZ | — | today | [apply](https://jobs.vetjobs.org/jobs/junior-investment-data-analyst/865810F443674B27A22AB32875105A12) |
 | BDO USA | Jr. AI Business Analyst | — | Houston, TX | — | today | [apply](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOExperiencedCareers/job/14722) |
-| VetJobs | Business Analyst Jr | — | Washington, DC | — | today | [apply](https://jobs.vetjobs.org/jobs/business-analyst-jr/D765011C96324D2D9499FF8A42D7EDB3) |
-| VetJobs | Junior Database Administrator and Applications Developer 🇺🇸 | — | Anaheim, CA | — | today | [apply](https://jobs.vetjobs.org/jobs/junior-database-administrator-and-applications-developer/18551558D3AD4DDA958A165D8336289E) |
 | StoneX Group | Junior Business Analyst | — | Chicago, IL | — | today | [apply](https://careers-stonex.icims.com/jobs/16559/junior-business-analyst/job?in_iframe=1) |
 | HCI Management Services | Junior Data Scientist | — | Fairfax, VA | — | 27d | [apply](https://careers-allnativegroup.icims.com/jobs/10863/junior-data-scientist/job?in_iframe=1) |
 | AECOM | Entry-Level Digital Solutions Business Analyst | — | Germantown, MD | — | 27d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000159214369) |
@@ -43,7 +36,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Luxury Presence | Junior Data Specialist (Remote) | — | Remote | — | 37d | [apply](https://jobs.lever.co/luxurypresence/eaf2e426-725a-4563-ac47-b917b27a209d) |
 | Global Tel Link | Associate (Entry Level) Criminal Intelligence Analyst | — | Columbus, OH | — | 37d | [apply](https://careers-viapath.icims.com/jobs/4034/associate-%28entry-level%29-criminal-intelligence-analyst/job?in_iframe=1) |
 | AECOM | Entry-Level Environmental Statistician | — | Grand Rapids, MI +1 | — | 37d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000157479969) |
-| Zel Technologies | Junior Data Engineer | — | Charlottesville, VA | — | 37d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=143ad7a2-63a5-4e78-bb9e-f11b63c50548&jobId=9201090776720_1&lang=en_US) |
+| Zel Technologies | Junior Data Engineer | — | Charlottesville, VA | — | 38d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=143ad7a2-63a5-4e78-bb9e-f11b63c50548&jobId=9201090776720_1&lang=en_US) |
 | LexisNexis | General Management Associate, Executive Development Rotational Program (Hybrid) | — | USA - Raleigh, NC | — | 38d | [apply](https://relx.wd3.myworkdayjobs.com/LexisNexisLegal/job/USA---Raleigh-NC-RDU/General-Management-Associate--Executive-Development-Rotational-Program--Hybrid-_R119011) |
 | LOCKHEED MARTIN | Database Administration Asc - Early Career | — | Herndon, VA | — | 38d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477235430) |
 | Otis Elevator | Data Science & Analytics – Early Career Digital Technology Rising Leaders Program | — | Remote | — | 38d | [apply](https://otis.wd504.myworkdayjobs.com/REC_Ext_Gateway/job/OTCTH-Connecticut-Home-Offices-Remote-Location-Remote-City-CT-06032-USA/Data-Science---Analytics---Early-Career-Digital-Technology-Rising-Leaders-Program_20170326) |
@@ -59,7 +52,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Gravity IT Resources | 10188 Data Analyst I Junior Cma Specialist Charlotte North Carolina | — | Charlotte, NC | — | 46d | [apply](https://www.gravityitresources.com/job/10188-data-analyst-i-junior-cma-specialist-charlotte-north-carolina/) |
 | Woolpert | Jr. Data Engineer / Analyst 🇺🇸 | — | Remote | — | 47d | [apply](https://job-boards.greenhouse.io/woolpert/jobs/4434848009) |
 | Arrow Electronics | Apprentice - Cloud Infrastructure | — | KA Bangalore India SKAV Seethalakshmi GESC, IN | — | 48d | [apply](https://arrow.wd1.myworkdayjobs.com/AC/job/IN-KA-Bangalore-India-SKAV-Seethalakshmi-GESC/Apprentice---Cloud-Infrastructure_R247419) |
-| Pivot Path Solutions | Junior Database Developer | — | Jacksonville, FL | — | 50d | [apply](https://pivotpathsolutions.applytojob.com/apply/hJjk4qLNsT/Junior-Database-Developer) |
+| Pivot Path Solutions | Junior Database Developer | — | Jacksonville, FL | — | 51d | [apply](https://pivotpathsolutions.applytojob.com/apply/hJjk4qLNsT/Junior-Database-Developer) |
 | Lendable | Junior Data Engineer | — | Remote | — | 51d | [apply](https://jobs.ashbyhq.com/lendable/4479f8fd-0910-48f5-9525-62e55bef2edc) |
 | Circle Logistics | Entry Level Data Engineer | — | Fort Wayne, IN | — | 51d | [apply](https://jobs.smartrecruiters.com/CircleLogistics1/3743990016023696) |
 | Amentum | Identity Intelligence Analyst - Junior | — | Charlottesville, VA | — | 52d | [apply](https://veterans.amentumcareers.com/jobs/identity-intelligence-analyst-junior/4B4A344B713F434E88FE631C1C5D084C) |
@@ -72,7 +65,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Amentum | Financial Crimes Intelligence Analyst (Junior) | — | Vienna, VA | — | 55d | [apply](https://veterans.amentumcareers.com/jobs/financial-crimes-intelligence-analyst-junior/D25000FB46124466AD3A1F34652F2E41) |
 | Black Canyon Consulting | Junior Data Scientist | — | Bethesda, MD | — | 55d | [apply](https://job-boards.greenhouse.io/blackcanyonconsulting/jobs/8012994003) |
 | Broadridge | Junior Database Administrator | — | Newark, NJ | — | 57d | [apply](https://broadridge.wd5.myworkdayjobs.com/Careers/job/Newark-NJ/Junior-Database-Administrator_JR1086356) |
-| Sentinel Health Services | Junior Data Engineer | — | Wakefield, MA | $85,000–$93,000 | 58d | [apply](https://sentinelgroup.applytojob.com/apply/0RWBNqCbAy/Junior-Data-Engineer) |
+| Sentinel Group | Junior Data Engineer | — | Wakefield, MA | $85,000–$93,000 | 58d | [apply](https://sentinelgroup.applytojob.com/apply/0RWBNqCbAy/Junior-Data-Engineer) |
 | Eos Energy Enterprises | Jr. R&D Data Engineer | — | Edison, NJ | — | 58d | [apply](https://eosenergystorage.wd1.myworkdayjobs.com/EoS/job/NJ-Edison/Jr-R-D-Data-Engineer_R6114) |
 | GlobalFoundries | Business Analyst (2027 New College Graduate) | 2027 | Austin, TX | — | 59d | [apply](https://globalfoundries.eightfold.ai/careers/job/563980770505842) |
 | FTI Defense - Frontier Technology | Early Career Associate Data Scientist | — | Norfolk, VA | — | 60d | [apply](https://careers-ftidefense.icims.com/jobs/7093/early-career-associate-data-scientist/job?in_iframe=1) |
@@ -121,7 +114,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Tempus AI | Junior Clinical Trials Data Specialist | — | Remote | — | 79d | [apply](https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Remote---Illinois/Junior-Clinical-Trials-Data-Specialist_JR202600459) |
 | vTech Solution | Jr. Business Analyst | — | Harrisburg, PA | — | 79d | [apply](https://jobs.smartrecruiters.com/VTechSolution1/108163953) |
 | CGS Federal | HR Data Analytics & Reporting Specialist (HRDARS) – Junior | — | Washington, DC | — | 79d | [apply](https://jobs.lever.co/cgsfederal/4bab3e18-7cf6-4d4f-aa11-56db4e83e7ed) |
-| The Poole and Kent | Business Data Analyst, Construction (Entry Level) | — | Baltimore, MD | $65,000–$95,000 | 79d | [apply](https://careers-emcorgroup.icims.com/jobs/1763/business-data-analyst%2c-construction-%28entry-level%29/job?in_iframe=1) |
+| Newcomb and | Business Data Analyst, Construction (Entry Level) | — | Baltimore, MD | $65,000–$95,000 | 79d | [apply](https://careers-emcorgroup.icims.com/jobs/1763/business-data-analyst%2c-construction-%28entry-level%29/job?in_iframe=1) |
 | CGS Federal | Analytics/Dashboarding Analyst (ADA) – Junior | — | Washington, DC | — | 79d | [apply](https://jobs.lever.co/cgsfederal/3c087454-4d74-4a3a-afe6-e2b18ca0fbfb) |
 | Amentum | Identity Intelligence Analyst (Junior-Level)(Deployable) | — | Charlottesville, VA | — | 80d | [apply](https://veterans.amentumcareers.com/jobs/identity-intelligence-analyst-junior-leveldeployable/C4F7195532EE45BF92903C33374EC9D1) |
 | Amentum | Cyber Intelligence Analyst – Junior | — | Washington, DC | — | 80d | [apply](https://veterans.amentumcareers.com/jobs/cyber-intelligence-analyst-junior/905FB6AED1B54C858E17B630E29839F1) |

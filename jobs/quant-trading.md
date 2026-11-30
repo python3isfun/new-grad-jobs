@@ -1,6 +1,6 @@
 # 📈 Quant & Trading
 
-**77 roles** · updated `2026-11-30 08:10 UTC` · [← all categories](../README.md)
+**77 roles** · updated `2026-11-30 11:33 UTC` · [← all categories](../README.md)
 
 Newest first. A role posted in several cities is listed once, with `+N` for the others (2 extra postings folded in); every one is in [`listings.json`](../data/listings.json). At most 8 per employer here — the full set is in the JSON.
 
@@ -12,7 +12,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Arcadia | Junior Process Analyst | — | Vernon, CA | — | today | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ccd74f4a-a9f5-457b-9738-346574383d58&jobId=9207434786028_1&lang=en_US) |
 | AVER | Junior Operations Research Analyst | — | Vienna, VA | $55,000–$70,000 | today | [apply](https://jobs.jobvite.com/avercareers/job/oDe9Bfwl) |
 | EaglePicher Technologies | Financial Analyst - Entry Level | — | Joplin C Street, MO | — | today | [apply](https://careers-eaglepicher.icims.com/jobs/3234/financial-analyst---entry-level/job?in_iframe=1) |
-| Accenture Federal Services | Recruiting Research Analyst (Entry Level) | — | Baltimore, MD | — | today | [apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4732103006?gh_jid=4732103006) |
+| ASM Research, An Accenture Federal Services | Recruiting Research Analyst (Entry Level) | — | Baltimore, MD | — | today | [apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4732103006?gh_jid=4732103006) |
 | EliseAI | Junior Research Scientist | — | San Francisco, CA +1 | — | today | [apply](https://jobs.ashbyhq.com/EliseAI/2c7b711e-2fd2-439f-a3da-f9ac435e900a) |
 | TransPerfect Connect | Sales Operations Associate, AI & Automation (Entry Level) | — | Austin, TX | — | today | [apply](https://transperfect.com/o/sales-operations-associate-ai-automation-entry-level) |
 | New Era | Jr. Analyst, Financial Planning & Analysis | — | Buffalo, NY | — | today | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=18098c7f-fdf4-46de-9c26-0338429b6bc4&jobId=9201600136614_59&lang=en_US) |
@@ -25,8 +25,6 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Leidos | Junior Program Financial Analyst | — | Remote | — | today | [apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Junior-Program-Financial-Analyst_R-00196388) |
 | Ferrovial | Finance Junior Analyst | — | Austin, TX | — | today | [apply](https://ferrovial.wd3.myworkdayjobs.com/Ferrovial_Career_Site/job/Austin-TX/Finance-Junior-Analyst_JR20329) |
 | Global Seamless | Operations Analyst SRE Entry Level | — | Lafayette, LA | — | today | [apply](https://opportunities.ledfaststart.com/global/en/job/J1126-1327/Operations-Analyst-SRE-Entry-Level) |
-| VetJobs | Entry Level Finance Analyst - Kiewit Mining Group | — | Soda Springs, ID | — | today | [apply](https://jobs.vetjobs.org/jobs/entry-level-finance-analyst-kiewit-mining-group/8CD9C496432E460C86113BD590FCF6F1) |
-| VetJobs | System Analyst - Jr. Audio Visual (A/V) Engineer | — | New York, NY | — | today | [apply](https://jobs.vetjobs.org/jobs/system-analyst-jr-audio-visual-av-engineer/8138EDC69A2B4EA680F0E1A0E60C918C) |
 | Centennial Technologies | Jr. Financial Analyst | — | VA | — | 28d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4390796/6e15f830-9542-464b-9137-7f4f78e2e720) |
 | Systems Planning & Analysis | Operations Research Analyst - Junior/Journeyman | — | Chantilly, VA | — | 29d | [apply](https://careers-spa.icims.com/jobs/23658/login) |
 | Systems Planning & Analysis | Jr. Operations Research Analyst | — | Alexandria, VA | — | 29d | [apply](https://careers-spa.icims.com/jobs/22873/login) |
@@ -34,7 +32,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Systems Planning & Analysis | Jr. Financial Analyst | — | Arlington, VA | — | 29d | [apply](https://careers-spa.icims.com/jobs/23386/login) |
 | INSPYR Solutions | 26 160297 Junior Treasury Analyst San Antonio Tx | — | San Antonio, TX | — | 30d | [apply](https://www.inspyrsolutions.com/job/26-160297-junior-treasury-analyst-san-antonio-tx/) |
 | HarperCollins | Junior Analyst, Business Process Reengineering (NYC Hybrid) | — | New York, NY | — | 31d | [apply](https://careers-harpercollins.icims.com/jobs/5499/junior-analyst%2c-business-process-reengineering-%28nyc-hybrid%29/job?in_iframe=1) |
-| THE UPS STORE | Jr TMS Operations Analyst | — | BANGALORE SCS OFFICE NEW INBRU, IN | — | 31d | [apply](https://hcmportal.wd5.myworkdayjobs.com/Search/job/IN---BANGALORE-SCS-OFFICE----NEW-INBRU/Jr-TMS-Operations-Analyst_R26031107) |
+| THE UPS STORE | Jr TMS Operations Analyst | — | BANGALORE SCS OFFICE NEW INBRU, IN | — | 32d | [apply](https://hcmportal.wd5.myworkdayjobs.com/Search/job/IN---BANGALORE-SCS-OFFICE----NEW-INBRU/Jr-TMS-Operations-Analyst_R26031107) |
 | NVIDIA | Research Scientist, Electronic Design Automation - New College Grad 2026 | 2026 | Santa Clara, CA | — | 33d | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Electronic-Design-Automation---New-College-Grad-2026_JR2012979) |
 | Vanguard | Fund Accounting Junior Analyst | — | Scottsdale, AZ | — | 33d | [apply](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Scottsdale-AZ/Fund-Accounting-Junior-Analyst_183421) |
 | Old Mission | Fundamental Research Analyst - 2027 Graduate Program - (August Start) | 2027 | Chicago, IL | — | 36d | [apply](https://jobs.ashbyhq.com/old-mission-capital/872722df-97c6-4f8f-aa45-be0dee3ea88d) |
@@ -45,6 +43,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Google DeepMind | Associate Finance Analyst, University Graduate | — | Chicago, IL +1 | — | 39d | [apply](https://www.google.com/about/careers/applications/jobs/results/76356752739574470) |
 | University of Virginia's College at Wise | JR. FINANCIAL ANALYST - SAN FRANCISCO, CA | — | San Francisco, CA | — | 40d | [apply](https://career8.successfactors.com/career?company=CGNA&career_job_req_id=1583406&career_ns=job_listing&navBarLevel=JOB_SEARCH&_appTemplateId=1733) |
 | Citi One Realty | Market Operations Junior Analyst Program Hybrid | — | Getzville, NY | — | 41d | [apply](https://jobs.citi.com/job/getzville/market-operations-junior-analyst-program-hybrid/287/102161073776) |
+| 84 Lumber | Junior Financial Analyst-Store Finance | — | Eighty Four, PA | — | 41d | [apply](https://careers-84lumber.icims.com/jobs/26205/login) |
 | Healy Tibbitts Builders | Grapevine Finance Analyst MEC Transportation %28Entry Level%29 TX | — | Grapevine, TX | — | 45d | [apply](https://kiewitcareers.kiewit.com/MEC/job/Grapevine-Finance-Analyst-MEC-Transportation-%28Entry-Level%29-TX/1440438000/) |
 | Johnson Controls | Pricing Analyst - Rotational Program | — | Milwaukee, WI | — | 45d | [apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Milwaukee-Wisconsin-United-States-of-America/Pricing-Analyst---Rotational-Program_WD30281515) |
 | QinetiQ US | Operations Analyst - Jr | — | Virginia Beach, VA | — | 46d | [apply](https://careers-qinetiqus.icims.com/jobs/12349/operations-analyst---jr/job?in_iframe=1) |
@@ -64,7 +63,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Stewart & Stevenson Power Products | Jr. Pricing Analyst | — | Houston, TX | — | 62d | [apply](https://stewartstevenson-kirbycorp.icims.com/jobs/4501/jr.-pricing-analyst/job?in_iframe=1) |
 | Oliver James | Junior Digital Finance Analyst | — | Remote | $60,000–$65,000 | 64d | [apply](https://www.oliverjames.com/en/jobs/junior-digital-finance-analyst-14648/) |
 | Drummac | Junior Financial Analyst | — | Seattle, WA | — | 65d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7c116ec3-ef0f-42e8-8bf0-491739a45ba3&jobId=9203170551104_1&lang=en_US) |
-| Unitedengineparts | Jr. Pricing Analyst | — | Houston, TX | — | 65d | [apply](https://unitedcareers-kirbycorp.icims.com/jobs/4501/jr.-pricing-analyst/job?in_iframe=1) |
+| Unitedengineparts | Jr. Pricing Analyst | — | Houston, TX | — | 66d | [apply](https://unitedcareers-kirbycorp.icims.com/jobs/4501/jr.-pricing-analyst/job?in_iframe=1) |
 | Novogradac | Junior Real Estate Analyst | — | Dallas, TX | — | 67d | [apply](https://novoco.wd108.myworkdayjobs.com/novogradac/job/Dallas-TX/Junior-Real-Estate-Analyst_JR100487) |
 | Cherokee Federal | Jr Financial Analyst | — | Baltimore, MD | — | 73d | [apply](https://ibtcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/43721) |
 | TownTasks | Entry Level Mill Operations Analyst Madawaska | — | Madawaska, ME | — | 77d | [apply](https://towntasks.com/jobs/entry-level-mill-operations-analyst-madawaska-10193) |
@@ -74,7 +73,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | MN-Corp | Finance Rotational Analyst | — | CHANHASSEN, MN | — | 77d | [apply](https://recruiting2.ultipro.com/INS1019IDINC/JobBoard/7c738a3c-d4fc-47cd-b249-7f6630f4216e/OpportunityDetail?opportunityId=41f0c4f8-1b8c-4c4b-9db7-1547f57b05c2) |
 | Allison Transmission | Junior Financial Analyst | — | Indianapolis, IN | — | 77d | [apply](https://allisontransmission.wd1.myworkdayjobs.com/ATI-External/job/Indianapolis-IN/Junior-Financial-Analyst_R008037) |
 | Sears | College Management Trainee- Financial Analyst | — | Longwood, FL | — | 78d | [apply](https://jobs.smartrecruiters.com/sears2/102210652) |
-| Barclays Bank Delaware | Banking Analyst Coverage M And A Graduate Program 2027 New York City | 2027 | New York, NY | — | 78d | [apply](https://search.jobs.barclays/job/new-york/banking-analyst-coverage-m-and-a-graduate-program-2027-new-york-city/13015/100032499616) |
+| Barclays Investment Bank | Banking Analyst Coverage M And A Graduate Program 2027 New York City | 2027 | New York, NY | — | 78d | [apply](https://search.jobs.barclays/job/new-york/banking-analyst-coverage-m-and-a-graduate-program-2027-new-york-city/13015/100032499616) |
 | Snowflake | AI Research Scientist, New Grad – Agents & Reinforcement Learning | — | Bellevue, WA | $176,000–$230,000 | 78d | [apply](https://jobs.ashbyhq.com/snowflake/1bad12df-f443-426f-9d09-e96fc780d698) |
 | Donatech | Accounting Clerk/ Jr. Financial Analyst | — | Blacksburg, VA | — | 78d | [apply](https://jobs.smartrecruiters.com/Donatech/743999668086096) |
 | Integrated Resources | Financial Analyst, Junior | — | Newark, NJ | — | 79d | [apply](https://jobs.smartrecruiters.com/IntegratedResourcesINC/743999656017933) |
@@ -83,6 +82,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | HPE Aruba Networking | IT Operations Analyst, Jr. | — | Cape Canaveral, FL | — | 79d | [apply](https://jobs-bylight.icims.com/jobs/11188/it-operations-analyst%2c-jr./job?in_iframe=1) |
 | City National Bank of Florida | Financial Analyst Junior | — | Coral Gables, FL | — | 79d | [apply](https://careers.citynational.com/job/coral-gables/financial-analyst-junior/41192/98516368000) |
 | Cayuse Native Hawaiian Veterans | Operations Analyst - Junior | — | Washington, DC | $87,500–$90,000 | 79d | [apply](https://careers-cayuseholdings.icims.com/jobs/4184/operations-analyst---junior/job?in_iframe=1) |
+| SOSi | Jr. Geospatial Research Analyst | — | Remote | — | 79d | [apply](https://jobs.smartrecruiters.com/SOSi1/3743990013838839) |
 | Peraton Labs | Special Technical Operations (STO) Analyst - Junior | — | Fort Belvoir, VA | — | 80d | [apply](https://careers-peraton.icims.com/jobs/167699/special-technical-operations-%28sto%29-analyst---junior/job?in_iframe=1) |
 | Peraton Labs | Space Operations Analyst Junior | — | Fort Belvoir, VA | — | 80d | [apply](https://careers-peraton.icims.com/jobs/168142/space-operations-analyst-junior/job?in_iframe=1) |
 

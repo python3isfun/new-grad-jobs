@@ -1,13 +1,17 @@
 # 💻 Software Engineering
 
-**680 roles** · updated `2026-11-30 08:10 UTC` · [← all categories](../README.md)
+**667 roles** · updated `2026-11-30 11:33 UTC` · [← all categories](../README.md)
 
-Newest first. A role posted in several cities is listed once, with `+N` for the others (95 extra postings folded in); every one is in [`listings.json`](../data/listings.json). At most 8 per employer here — the full set is in the JSON.
+Newest first. A role posted in several cities is listed once, with `+N` for the others (88 extra postings folded in); every one is in [`listings.json`](../data/listings.json). At most 8 per employer here — the full set is in the JSON.
 
 **Legend:** 🛂 does **not** sponsor visas · 🇺🇸 requires US citizenship · 🌏 sponsorship available — each read from the posting's own text. No marker means neither source says anything.
 
 | Company | Role | Term | Location | Salary | Age | Apply |
 |---|---|---|---|---|---|---|
+| NetApp | Tel Aviv Junior UI Engineer | — | Tel Aviv, IL | — | today | [apply](https://jobs.netapp.com/job/Tel-Aviv-Junior-UI-Engineer/1453595000/) |
+| NetApp | San Jose NetApp Emerging Talent Entry Level Software Engineer %28Systems%29 CA 95128 | — | San Jose, CA | — | today | [apply](https://jobs.netapp.com/job/San-Jose-NetApp-Emerging-Talent-Entry-Level-Software-Engineer-%28Systems%29-CA-95128/1451950100/) |
+| Redhorse | Cloud Software Engineer (Full-Stack and AI) - Junior Level | — | Gainesville, VA | — | today | [apply](https://jobs.lever.co/redhorsecorp/be90f883-2ec0-460f-8d20-241e4c54951f) |
+| Epia Neuro | Junior Quality Engineer | — | Alameda, CA | $75,000–$95,000 | today | [apply](https://jobs.ashbyhq.com/epianeuro/c3419190-2c51-4434-94ee-8f67c8830cb9) |
 | One Kings Lane | Junior Software Engineer | — | Remote | — | today | [apply](https://jobs.lever.co/cscgeneration-2/61ba3ce6-b92b-45b4-932d-0c66e5e19185) |
 | Shield AI | Engineer I, Software Test and Automation - New Grad - 6218 | — | San Diego, CA | $77,200–$115,800 | today | [apply](https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d) |
 | Parallel Web Systems | Early Career Software Engineer, Developer Experience | — | San Francisco, CA | $150,000–$300,000 | today | [apply](https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c) |
@@ -29,7 +33,6 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Ford Motor | Thermal Firmware Integration Engineer - Early Career Program, Advanced EV | — | Palo Alto, CA | — | today | [apply](https://ford.eightfold.ai/careers/job/563568454116699) |
 | Torch Technologies | Systems Engineer, Junior | — | Hanscom AFB, MA | — | today | [apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Hanscom-AFB-MA/Systems-Engineer--Junior_R2173) |
 | EverWatch | Software Engineer, Junior | — | Annapolis Junction, MD | — | today | [apply](https://everwatch-everwatchsolutions.icims.com/jobs/3834/software-engineer%2c-junior/job?in_iframe=1) |
-| NOMAD | Software Engineer New Grad Machine Learning Platform Quora Quora | — | Remote | $97,600–$139,000 | today | [apply](https://www.workingnomads.com/jobs/software-engineer-new-grad-machine-learning-platform-quora-quora-2055654) |
 | BMO Capital Markets | Software Developer New Or Recent Graduate | — | Berkeley Heights, NJ | — | today | [apply](https://jobs.bmo.com/global/en/job/R260023733/Software-Developer-New-or-Recent-Graduate) |
 | Torch Technologies | Junior-Level Modeling & Simulation Software Engineer | — | Huntsville, AL | — | today | [apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Junior-Level-Modeling---Simulation-Software-Engineer_R2207) |
 | STC, an Arcfield | Junior Systems Engineer | — | Chantilly, VA | — | today | [apply](https://careers-arcfield1.icims.com/jobs/8898/login) |
@@ -81,34 +84,25 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | General Dynamics Mission Systems | CWL Systems Engineer – Entry Level | — | Manassas, VA | — | today | [apply](https://careers-gdms.icims.com/jobs/83484/cwl-systems-engineer-%e2%80%93-entry-level/job?in_iframe=1) |
 | Georgia Tech Research Institute | Wireless Security Engineer Open Rank Entry To Junior Cipher Atlanta Georgia United States | — | Atlanta, GA | — | today | [apply](https://careers.gtri.gatech.edu/jobs/wireless-security-engineer-open-rank-entry-to-junior-cipher-atlanta-georgia-united-states) |
 | LOCKHEED MARTIN | Systems Integration/Test Engineer-Early Career | — | Courtland, AL | — | today | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477794968) |
-| VetJobs | Software Engineer - Early Career | — | Moorestown, NJ +4 | — | today | [apply](https://jobs.vetjobs.org/jobs/software-engineer-early-career/D7FD1547294A41828C36C1D5D16CD485) |
 | Zimmer Biomet | Metrology Programmer Technician Trainee | — | Warsaw, IN | — | today | [apply](https://careers.zimmerbiomet.com/us/en/job/13554/Metrology-Programmer-Technician-Trainee) |
 | Freedom Technology Solutions Group | Junior Software Engineer 817 | — | Annapolis Junction, MD | — | today | [apply](https://job-boards.greenhouse.io/freedomconsulting/jobs/5308625007) |
 | TAK Broadband | Junior IT Security Administrator | — | Sioux Falls, SD | — | today | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4622494/e620422b-a536-4b6a-8c5d-07d7bdacd7a8) |
-| VetJobs | Junior IT Business Analyst | — | Saint Paul, MN | — | today | [apply](https://jobs.vetjobs.org/jobs/junior-it-business-analyst/F8E42BEFD203470BBE171644BF524AE2) |
 | CrossCountry Consulting | Jr. Forward Deployed Software Engineer - (VA) | — | McLean, VA | — | today | [apply](https://jobs.lever.co/crosscountry-consulting/80bd96d8-b824-40ef-9cfe-01860583c4fe) |
 | CrossCountry Consulting | Jr. Forward Deployed Software Engineer - (PA) | — | Philadelphia, PA | — | today | [apply](https://jobs.lever.co/crosscountry-consulting/5f8a920b-77ed-4200-b37d-1f5d68c1bc21) |
 | Oregon Steel Mills | Jr. Automation Engineer | — | Pueblo, CO | — | today | [apply](https://orionsteel.wd5.myworkdayjobs.com/externalcareers/job/Pueblo-CO-USA/Jr-Automation-Engineer_R8325) |
-| VetJobs | Data Center Construction - Junior to Mid Project Manager | — | Minneapolis, MN | — | today | [apply](https://jobs.vetjobs.org/jobs/data-center-construction-junior-to-mid-project-manager/172297B6AEFE48E09F83F8EB879F8720) |
 | Peraton Labs | Junior Tool Support Software Engineer | — | Annapolis Junction, MD | — | today | [apply](https://careers-peraton.icims.com/jobs/174948/junior-tool-support-software-engineer/job?in_iframe=1) |
 | Peraton Labs | Junior Software Engineer (AWS Cloud Services) | — | Lanham, MD | — | today | [apply](https://careers-peraton.icims.com/jobs/173228/junior-software-engineer-%28aws-cloud-services%29/job?in_iframe=1) |
-| Peraton | Junior Level Test Systems Engineer | — | Springfield, VA | — | today | [apply](https://careers-peraton.icims.com/jobs/178135/junior-level-test-systems-engineer/job?in_iframe=1) |
-| Peraton Labs | Junior Level Test Systems Engineer | — | Chantilly, VA +1 | — | today | [apply](https://careers-peraton.icims.com/jobs/173533/junior-level-test-systems-engineer/job?in_iframe=1) |
+| Peraton Labs | Junior Level Test Systems Engineer | — | Springfield, VA +1 | — | today | [apply](https://careers-peraton.icims.com/jobs/178135/junior-level-test-systems-engineer/job?in_iframe=1) |
 | Peraton Labs | Junior Level Systems Engineer | — | Chantilly, VA | — | today | [apply](https://careers-peraton.icims.com/jobs/173564/junior-level-systems-engineer/job?in_iframe=1) |
 | Peraton Labs | IT Monitoring Administrator - Junior | — | Herndon, VA +1 | — | today | [apply](https://careers-peraton.icims.com/jobs/174076/it-monitoring-administrator---junior/job?in_iframe=1) |
-| Peraton | Entry-level Software Engineer - TS/SCI w Poly | — | Fort Meade, MD | — | today | [apply](https://careers-peraton.icims.com/jobs/173645/entry-level-software-engineer---ts-sci-w-poly/job?in_iframe=1) |
+| Peraton Labs | Entry-level Software Engineer - TS/SCI w Poly | — | Fort Meade, MD | — | today | [apply](https://careers-peraton.icims.com/jobs/173645/entry-level-software-engineer---ts-sci-w-poly/job?in_iframe=1) |
 | Intercontinental Exchange | Junior Technician, Data Center Operations | — | Chicago, IL | — | today | [apply](https://careers-ice.icims.com/jobs/13942/junior-technician%2c-data-center-operations/job?in_iframe=1) |
 | Command Post Technologies | Junior Information Security Systems Engineer (ISSE) | — | Orlando, FL | — | today | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4653598/0136e448-2ebc-4615-ba54-adf9d180d4fb) |
-| VetJobs | Junior Backend / Full-Stack Track Developer (AI-Driven) | — | Irving, TX | — | today | [apply](https://jobs.vetjobs.org/jobs/junior-backend-full-stack-track-developer-ai-driven/F864E07E885E4815A205C3E0FE5AC6B5) |
 | Georgia Tech Research Institute | Embedded Real Time Software Engineer Entry Level Asl Open Rank Atlanta Georgia United States | — | Atlanta, GA | — | today | [apply](https://careers.gtri.gatech.edu/jobs/embedded-real-time-software-engineer-entry-level-asl-open-rank-atlanta-georgia-united-states) |
-| VetJobs | Junior Moodle/Drupal Developer | — | Rockville, MD | — | today | [apply](https://jobs.vetjobs.org/jobs/junior-moodledrupal-developer/412DBBEBAD2B4D8D87FF4DFA51C70083) |
 | SWJ TECHNOLOGY | Junior AI Vision &amp; Automation Engineer – Automotive Manufacturing | — | Vance, AL | — | today | [apply](https://swjtechnology.applytojob.com/apply/sdXb4mCfYl/Junior-AI-Vision-Automation-Engineer-Automotive-Manufacturing) |
-| VetJobs | Jr Technical Applications Engineer | — | Louisville, KY | — | today | [apply](https://jobs.vetjobs.org/jobs/jr-technical-applications-engineer/9C7E7AD49F924F7B8CA13E25D9D4C561) |
-| VetJobs | MODEL BASED SYSTEMS ENGINEER - ENTRY LEVEL | — | Newport News, VA | — | today | [apply](https://jobs.vetjobs.org/jobs/model-based-systems-engineer-entry-level/8B837C33C510438BAE17F1111D0A3438) |
 | Library Systems & Services | Junior Web Developer | — | Aurora, CO | — | today | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4680307/76bcc424-026d-4675-ae29-6b7421f8fb19) |
 | Metaphase Consulting | Junior Application Developer (Power Platform) for TBM | — | Washington, DC | — | today | [apply](https://jobs.jobvite.com/metaphaseconsulting/job/osX8AfwR) |
 | RTI International | Early-Career Platform Engineer - Cloud Engineering, DevOps, Systems Architecture | — | Durham, NC | — | today | [apply](https://uscareers-rtiinc.icims.com/jobs/14131/login) |
-| VetJobs | Systems Engineer Asc - Early Career | — | Virtual Two, CO +2 | — | today | [apply](https://jobs.vetjobs.org/jobs/systems-engineer-asc-early-career/3FDD7B535FDF41CEA1EBADE97A85A266) |
 | Integration Innovation | Entry Level Software Engineer | — | Huntsville, AL | — | today | [apply](https://careers-i3-corps.icims.com/jobs/5218/login) |
 | GlobalFoundries | AI Processor Hardware/Software Integration Engineer (2027 New College Graduate) | 2027 | Richardson, TX | — | today | [apply](https://globalfoundries.eightfold.ai/careers/job/563980770505814) |
 | SkillStorm | Junior Software Developer | — | Washington, DC | $60,000–$64,000 | today | [apply](https://careers.skillstorm.com/jobs/junior-software-developer-42610) |
@@ -186,7 +180,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Northwood Space | Software Engineer- Early Career (Platform) | — | Los Angeles, CA, CA | $123,000–$140,000 | 31d | [apply](https://jobs.ashbyhq.com/northwoodspace/f7b9e8d5-7368-4a54-b445-ff647f12b1b6) |
 | GlobalFoundries | Software Engineer (2027 New College Graduate) | 2027 | Santa Clara, CA +1 | — | 31d | [apply](https://globalfoundries.eightfold.ai/careers/job/563980770505818) |
 | Torch Technologies | Entry-Level Systems Test Engineer | — | Huntsville, AL | — | 31d | [apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Entry-Level-Systems-Test-Engineer_R2137) |
-| ADN Group | Junior Product Analyst And Quality Assurance Remote | — | Eden Prairie, MN | — | 31d | [apply](https://careers.unitedhealthgroup.com/job/eden-prairie/junior-product-analyst-and-quality-assurance-remote/34088/101089069072) |
+| ADN Group | Junior Product Analyst And Quality Assurance Remote | — | Eden Prairie, MN | — | 32d | [apply](https://careers.unitedhealthgroup.com/job/eden-prairie/junior-product-analyst-and-quality-assurance-remote/34088/101089069072) |
 | Glean | Software Engineer, University Grad | — | Mountain View, CA | — | 32d | [apply](https://job-boards.greenhouse.io/gleanwork/jobs/4748567005) |
 | The Fountain Group | Associate Software Test Engineer Recent Grads Welcome | — | Tucson, AZ | $42.00/hr–$45.00/hr | 32d | [apply](https://www.thefountaingroup.com/job/18471/associate_software_test_engineer_recent_grads_welcome?change_lang=en) |
 | Brown & Brown | Junior HubSpot Developer | — | Plano, TX | — | 32d | [apply](https://bbinsurance.wd1.myworkdayjobs.com/Careers/job/Plano-TX-USA/Junior-HubSpot-Developer_R26_0000003694) |
@@ -207,15 +201,15 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | CrossCountry Consulting | Forward Deployed Software Engineer (Recent Graduate) - Chicago | — | Chicago, IL | — | 33d | [apply](https://jobs.lever.co/crosscountry-consulting/10ecb553-0393-4e7b-af5a-88a1947a0769) |
 | Analog Devices | Field Applications Engineer (Graduate Rotational Program) | — | Bloomington, MN | — | 33d | [apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MN-Bloomington/Field-Applications-Engineer--Graduate-Rotational-Program-_R267392) |
 | Vori Health | Jr DevOps Engineer (100% Remote) | — | Nashville, TN | — | 33d | [apply](https://recruiting.ultipro.com/VOR1001VORI/JobBoard/e5f59222-eab9-4772-8e33-f436c4f4a1f6/OpportunityDetail?opportunityId=4ff13e45-4335-4a9f-9248-f1e5843e84ee) |
-| Visionist | Junior Software Engineer | — | Columbia, MD | — | 33d | [apply](https://jobs.jobvite.com/visionist/job/o0UYAfwc) |
-| Visionist | Junior Full Stack Software Engineer | — | Annapolis Junction, MD | — | 33d | [apply](https://jobs.jobvite.com/visionist/job/ot4ZAfwQ) |
+| Visionist | Junior Software Engineer | — | Columbia, MD | — | 34d | [apply](https://jobs.jobvite.com/visionist/job/o0UYAfwc) |
+| Visionist | Junior Full Stack Software Engineer | — | Annapolis Junction, MD | — | 34d | [apply](https://jobs.jobvite.com/visionist/job/ot4ZAfwQ) |
 | Amentum | Junior Web Developer | — | Dahlgren, VA | — | 34d | [apply](https://veterans.amentumcareers.com/jobs/junior-web-developer/D075C996CBE84E06B68F648BC9AA0B8A) |
 | General Dynamics | Software Engineer – Entry Level | — | Bloomington, MN +3 | — | 34d | [apply](https://careers-gdms.icims.com/jobs/75968/software-engineer-%e2%80%93-entry-level/job?in_iframe=1) |
 | General Dynamics Mission Systems | Systems Test Engineer – Entry Level | — | Scottsdale, AZ | — | 34d | [apply](https://careers-gdms.icims.com/jobs/75785/systems-test-engineer-%e2%80%93-entry-level/job?in_iframe=1) |
 | General Dynamics Mission Systems | Software Engineer – Entry Level | — | Manassas, VA +1 | — | 34d | [apply](https://careers-gdms.icims.com/jobs/75277/software-engineer-%e2%80%93-entry-level/job?in_iframe=1) |
 | Old Mission | Software Engineer – 2027 Graduate Program (August Start) | 2027 | Chicago, IL | — | 36d | [apply](https://jobs.ashbyhq.com/old-mission-capital/78e433a8-cd5f-404d-8f58-3fcb61e9837d) |
-| Redhorse | Junior GIS Analyst | — | Arlington, VA | — | 36d | [apply](https://jobs.lever.co/redhorsecorp/6b6efa8a-1efe-4ffb-b0ad-798500fda6fb) |
-| Martek Global | Junior Computer Operator - Aberdeen Proving Ground, MD | — | Aberdeen Proving Ground, MD | $18.00/hr–$20.00/hr | 36d | [apply](https://martekglobal.applytojob.com/apply/PqkQztjf8R/Junior-Computer-Operator-Aberdeen-Proving-Ground-MD) |
+| Redhorse | Junior GIS Analyst | — | Arlington, VA | — | 37d | [apply](https://jobs.lever.co/redhorsecorp/6b6efa8a-1efe-4ffb-b0ad-798500fda6fb) |
+| Martek Global | Junior Computer Operator - Aberdeen Proving Ground, MD | — | Aberdeen Proving Ground, MD | $18.00/hr–$20.00/hr | 37d | [apply](https://martekglobal.applytojob.com/apply/PqkQztjf8R/Junior-Computer-Operator-Aberdeen-Proving-Ground-MD) |
 | INDUS Technology | Jr. ERP Systems Analyst | — | Norfolk, VA | — | 37d | [apply](https://careers-industechnology.icims.com/jobs/2307/jr.-erp-systems-analyst/job?in_iframe=1) |
 | Georgia Tech Research Institute | Embedded Real Time Software Engineer Junior To Mid Level Asl Open Rank Atlanta Georgia United States | — | Atlanta, GA | — | 37d | [apply](https://careers.gtri.gatech.edu/jobs/embedded-real-time-software-engineer-junior-to-mid-level-asl-open-rank-atlanta-georgia-united-states) |
 | Torch Technologies | Junior Modeling and Simulation (M&S) Software Developer | — | Huntsville, AL | — | 37d | [apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Junior-Modeling-and-Simulation--M-S--Software-Developer_R2086) |
@@ -236,13 +230,14 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Pure Storage | Junior DevOps Engineer | — | Santa Clara, CA | — | 39d | [apply](https://job-boards.greenhouse.io/purestorage/jobs/8282746) |
 | civ.works | Entry Level Geospatial Analyst | — | Fairfax, VA | — | 39d | [apply](https://careers-dewberry.icims.com/jobs/16495/entry-level-geospatial-analyst/job?in_iframe=1) |
 | GlobalFoundries | AI Software Engineer (2027 New College Graduate) | 2027 | Santa Clara, CA | — | 39d | [apply](https://globalfoundries.eightfold.ai/careers/job/563980770505821) |
-| NOMAD | Full Stack Software Engineer New Grad Quora Remote Quora | — | Remote | $97,600–$139,000 | 39d | [apply](https://www.workingnomads.com/jobs/full-stack-software-engineer-new-grad-quora-remote-quora) |
 | NetApp | San Jose Entry Level Software Engineer ANF %28Azure NetApp Files%29 CA 95128 | — | San Jose, CA | — | 39d | [apply](https://jobs.netapp.com/job/San-Jose-Entry-Level-Software-Engineer-ANF-%28Azure-NetApp-Files%29-CA-95128/1407688600/) |
 | Irvine Technology | 23499 Junior Developer Onsite Las Vegas Nevada | — | Las Vegas, NV | — | 40d | [apply](https://www.irvinetechcorp.com/job/23499-junior-developer-onsite-las-vegas-nevada/) |
 | Quora | Full Stack Software Engineer, New Grad - Quora (Remote) | — | Remote | — | 40d | [apply](https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52) |
 | NVIDIA | Software Engineer, Agent Performance Modeling - New College Grad 2026 | 2026 | Santa Clara, CA | — | 40d | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Agent-Performance-Modeling---New-College-Grad-2026_JR2028350) |
 | Marsh McLennan | IT Business Analyst Entry Level Insurance | — | Kalispell, MT | — | 40d | [apply](https://careers.marsh.com/global/en/job/MAMCGLOBALR362982EXTERNALENGLOBAL/IT-Business-Analyst-Entry-Level-Insurance) |
+| Brain | Machine Learning Engineer, 2027 New Grad | 2027 | San Francisco, CA | — | 40d | [apply](https://jobs.ashbyhq.com/brainco/4c9f8f00-0caf-4927-80da-02a3e53cb0cd) |
 | Marsh McLennan Agency | IT Business Analyst (Entry Level, Insurance) | — | Kalispell, MT | — | 40d | [apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/Kalispell---Timberwolf/IT-Business-Analyst--Entry-Level--Insurance-_R_362982) |
+| Brain | AI Security Engineer, 2027 New Grad | 2027 | San Francisco, CA | — | 40d | [apply](https://jobs.ashbyhq.com/brainco/32c4e1c9-ccd1-4dca-a68b-31ad1b868030) |
 | Brain | AI Platform Engineer, 2027 New Grad | 2027 | San Francisco, CA | — | 40d | [apply](https://jobs.ashbyhq.com/brainco/4d39773e-f4c3-49c1-87c3-812a9804fb15) |
 | BAE Systems | Jr PLM Application Developer | — | Rockville, MD | — | 40d | [apply](https://jobs.baesystems.com/global/en/job/126818BR/Jr-PLM-Application-Developer) |
 | ASM Research, An Accenture Federal Services | Penetration Tester Jr | — | Ashburn, VA | — | 40d | [apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4723547006?gh_jid=4723547006) |
@@ -258,11 +253,11 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | GlobalFoundries | AI/ML Systems Engineer (2027 New College Graduate) | 2027 | Richardson, TX | — | 41d | [apply](https://globalfoundries.eightfold.ai/careers/job/563980770505716) |
 | Amazon Science | Software Development Engineer, Early Career - 2027 (US) | 2027 | Seattle, WA | — | 41d | [apply](https://www.amazon.jobs/en/jobs/10583340/software-development-engineer-early-career-2027-us) |
 | ASM Research, An Accenture Federal Services | Junior Software Developer | — | St. Louis, MO | — | 41d | [apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4723148006?gh_jid=4723148006) |
+| Pickle Robot | Junior Systems Engineer | — | Charlestown, MA | — | 41d | [apply](https://jobs.lever.co/picklerobot/7ba1e281-6f42-4c05-a898-01529866eebc) |
 | Citi One Realty | Full Stack Java Developer Junior | — | Chennai, TN | — | 41d | [apply](https://jobs.citi.com/job/chennai/full-stack-java-developer-junior/287/102161055520) |
-| Arrow Electronics | IT Security Apprentice – AI Red Teaming & AI Risk Assessment | — | KA Bangalore India SKAV Seethalakshmi GESC, IN | — | 41d | [apply](https://arrow.wd1.myworkdayjobs.com/AC/job/IN-KA-Bangalore-India-SKAV-Seethalakshmi-GESC/IT-Security-Apprentice---AI-Red-Teaming---AI-Risk-Assessment_R247591-1) |
+| Arrow Electronics | IT Security Apprentice – AI Red Teaming & AI Risk Assessment | — | KA Bangalore India SKAV Seethalakshmi GESC, IN | — | 42d | [apply](https://arrow.wd1.myworkdayjobs.com/AC/job/IN-KA-Bangalore-India-SKAV-Seethalakshmi-GESC/IT-Security-Apprentice---AI-Red-Teaming---AI-Risk-Assessment_R247591-1) |
 | Irvine Technology | 23499 Junior Developer Onsite 2 3 Roles Las Vegas Nevada | — | Las Vegas, NV | — | 44d | [apply](https://www.irvinetechcorp.com/job/23499-junior-developer-onsite-2-3-roles-las-vegas-nevada/) |
 | Serverfarm | Junior Data Center Technician | — | Covington, GA | — | 44d | [apply](https://jobs.lever.co/serverfarm/84be608e-9f83-4119-88f3-4a63b4484bba) |
-| NOMAD | Machine Learning Engineer New Grad Quora Remote Quora | — | Remote | $107,360–$152,900 | 44d | [apply](https://www.workingnomads.com/jobs/machine-learning-engineer-new-grad-quora-remote-quora) |
 | SBT Global | Jr. AI Developer - Korean Bilingual MUST | — | Plano, TX | — | 45d | [apply](https://jobs.smartrecruiters.com/sbtglobalinc/3743990016165776) |
 | Zantech IT Services | Jr Web Applications Developer - Agile, ASP.Net, OOP | — | Remote +1 | — | 45d | [apply](https://zantech-it.breezy.hr/p/7d647100603f-jr-web-applications-developer-agile-asp-net-oop) |
 | Getinge | Bengaluru Apprenticeship Software Engineer | — | Bengaluru, IN | — | 45d | [apply](https://careers.getinge.com/job/Bengaluru-Apprenticeship-Software-Engineer/1447715433/) |
@@ -278,8 +273,10 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | iLawyerMarketing | Junior WordPress Developer, iLawyer Marketing | — | San Diego, CA | — | 46d | [apply](https://jobs.lever.co/rynoss/99fb30a5-ce87-48ee-b8da-933e53c20928) |
 | SBT Global | Jr. IT Security Admin (Korean Bilingual) | — | Plano, TX | — | 46d | [apply](https://jobs.smartrecruiters.com/sbtglobalinc/3743990016134104) |
 | Vantor | Junior Geospatial Analyst | — | McLean, VA | — | 46d | [apply](https://maxar.wd1.myworkdayjobs.com/Vantor/job/McLean-VA/Junior-Geospatial-Analyst_R24784) |
+| ARA | Junior Software Developer | — | Albuquerque, NM | — | 46d | [apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=4a45b594-2e7f-4042-9976-8a3b808265ca) |
 | Cerebras | Supplier Quality Engineer - New Grad | — | Sunnyvale, CA | — | 46d | [apply](https://jobs.ashbyhq.com/cerebras/04ce4198-d9b6-4aae-ad11-97708033f94a) |
 | Peraton | Dev/Sec/Ops Software Engineer (Jr.) - Space Programs | — | Las Cruces, NM | — | 46d | [apply](https://careers-peraton.icims.com/jobs/172371/dev-sec-ops-software-engineer-%28jr.%29---space-programs/job?in_iframe=1) |
+| Rohrer | Mastercam Programmer - Entry-Level | — | Bensenville, IL | — | 46d | [apply](https://recruiting.ultipro.com/ROH1000ROH/JobBoard/57243d86-b5d7-49e6-969a-ead0c23136c3/OpportunityDetail?opportunityId=1c17468e-3746-47b2-822c-39272b343550) |
 | Boeing | Entry Level Software Engineer–Developer (Development) | — | Oklahoma City, OK +1 | — | 46d | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tinker-AFB-OK/Entry-Level-Software-Engineer-Developer--Development-_JR2026522577-1) |
 | Boeing | Entry Level B1 Software Systems Engineer | — | Oklahoma City, OK | — | 46d | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tinker-AFB-OK/Entry-Level-B1-Software-Systems-Engineer_JR2026521428-2) |
 | Waites | Junior Software Engineer | — | Huntsville, AL | — | 46d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4557663/3cf27044-d2e4-413c-b583-29993a7a3b2f) |
@@ -298,10 +295,10 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | ELEVI Associates | Jr Level Software Developer | — | Annapolis Junction, MD | — | 48d | [apply](https://job-boards.greenhouse.io/eleviassociates/jobs/8015722003) |
 | Freemotion from iFIT | Junior AI Engineer | — | Remote | — | 48d | [apply](http://www.ifit.com/careers?gh_jid=4438032009) |
 | ASSYST | Full Stack Developer (Entry Level) | — | Sterling, VA | — | 48d | [apply](https://job-boards.greenhouse.io/assystinc/jobs/4436912009) |
-| OESC | Junior Developer | — | Fort Meade, MD | — | 48d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4575344/d15ab4ae-c8a7-4768-b462-868e5dbd35a8) |
+| OESC | Junior Developer | — | Fort Meade, MD | — | 49d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4575344/d15ab4ae-c8a7-4768-b462-868e5dbd35a8) |
 | NVIDIA | Software Engineer, DL Kernel Libraries - New College Grad 2027 | 2027 | Santa Clara, CA | — | 49d | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--DL-Kernel-Libraries---New-College-Grad-2027_JR2027337) |
 | Hays Electrical Services | Electrical Apprentice - Data Center | — | Dallas, TX +2 | $18.00/hr–$37.00/hr | 49d | [apply](https://hayselectricalservices.applytojob.com/apply/NiybOZQuUc/Electrical-Apprentice-Data-Center) |
-| Neo's Meats | JUNIOR FULL STACK DEVELOPER | — | Secaucus, NJ | — | 49d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4525589/5f0d0e56-fef6-451e-8eb5-d925719574ac) |
+| Neo's Meats | JUNIOR FULL STACK DEVELOPER | — | Secaucus, NJ | — | 50d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4525589/5f0d0e56-fef6-451e-8eb5-d925719574ac) |
 | ALTEN | SAP ABAP & BTP Full Stack Developer (Entry-Level) | — | Foster City, CA | — | 51d | [apply](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5262456007) |
 | SpaceX | New Graduate Engineer, Automation - '26/'27 (Starlink) | — | Bastrop, TX | — | 51d | [apply](https://boards.greenhouse.io/spacex/jobs/8877862002?gh_jid=8877862002) |
 | Accenture Federal Services | Junior Automation Test Engineer | — | Arlington, VA | — | 51d | [apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4720595006?gh_jid=4720595006) |
@@ -336,7 +333,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Freedom Technology Solutions Group | Backend Developer Junior 790 | — | St. Louis, MO | — | 55d | [apply](https://job-boards.greenhouse.io/freedomconsulting/jobs/5252868007) |
 | Via Logic | Operations Enhancement Analyst - Junior & Mid-Level [U.S. Citizenship & CBP High Trust Suitability Required] | — | Ashburn, VA | — | 55d | [apply](https://job-boards.greenhouse.io/vialogic/jobs/5442496008) |
 | Via Logic | Cyber Threat Hunt Analyst - Junior, Mid-Level & Senior [U.S. Citizenship, Top Secret Clearance w/SCI Eligibility Required] | — | Ashburn, VA | — | 55d | [apply](https://job-boards.greenhouse.io/vialogic/jobs/5441708008) |
-| Pangram Labs | Machine Learning Engineer (Junior) | — | Brooklyn, NY | $135,000–$150,000 | 55d | [apply](https://jobs.ashbyhq.com/pangramlabs/52d3bc99-944f-4ed7-ae61-8ed5333fff1d) |
+| Pangram Labs | Machine Learning Engineer (Junior) | — | Brooklyn, NY | $135,000–$150,000 | 56d | [apply](https://jobs.ashbyhq.com/pangramlabs/52d3bc99-944f-4ed7-ae61-8ed5333fff1d) |
 | Veradigm® | Entry Level Salesforce Engineer | — | Remote | — | 57d | [apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Remote---US/Entry-Level-Salesforce-Engineer_JR11088) |
 | Harvey | Software Engineer, New Grad (2027) | 2027 | New York, NY +1 | $165,000–$181,500 | 58d | [apply](https://jobs.ashbyhq.com/harvey/4d8dc9ba-eb86-4d88-af7d-65d2fdaf3fdc) |
 | STC, an Arcfield | NAVSEA Risk Management Frame (RMF) Information Systems Security Engineer (ISSE) Junior-Mid Role | — | Newport, RI | — | 58d | [apply](https://careers-arcfield1.icims.com/jobs/8729/login) |
@@ -349,6 +346,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Georgia Tech Research Institute | Software Engineer Junior To Mid Level Asl Huntsville Al Open Rank Huntsville Alabama United States E147 4fce A8d7 | — | Huntsville, AL | — | 60d | [apply](https://careers.gtri.gatech.edu/jobs/software-engineer-junior-to-mid-level-asl-huntsville-al-open-rank-huntsville-alabama-united-states-ce74c84e-e147-4fce-a8d7-0355e0666949) |
 | FTI Defense - Frontier Technology | Associate Software Developer – Early Career / Student Talent | — | Norfolk, VA | — | 60d | [apply](https://careers-ftidefense.icims.com/jobs/7096/associate-software-developer-%e2%80%93-early-career---student-talent/job?in_iframe=1) |
 | NVIDIA | Applied Machine Learning Engineer, AI for VLSI Design - New College Grad 2026 | 2026 | Santa Clara, CA | — | 61d | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Machine-Learning-Engineer--AI-for-VLSI-Design---New-College-Grad-2026_JR2026576) |
+| SOSi | Junior Systems Engineer | — | Joint Base Pearl Harbor Hickam, HI | — | 61d | [apply](https://jobs.smartrecruiters.com/SOSi1/3743990015768896) |
 | Cole Engineering Services | Jr. Cyber Security Engineer | — | Orlando, FL | — | 61d | [apply](https://jobs-cesi.icims.com/jobs/11474/jr.-cyber-security-engineer/job?in_iframe=1) |
 | Laminar Engineering | (Jr) Machine Learning (ML) Developer | — | Boston, MA | — | 61d | [apply](https://jobs.lever.co/runlaminar/827f30da-67cd-4274-91e7-87fb12019a23) |
 | SpaceX | New Graduate Engineer, Software (Starfall) 🇺🇸 | — | Hawthorne, CA | — | 62d | [apply](https://boards.greenhouse.io/spacex/jobs/8854394002?gh_jid=8854394002) |
@@ -356,6 +354,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Amentum | Junior Integration Engineer 🇺🇸 | — | Vandenberg Air Force Base, CA | — | 62d | [apply](https://veterans.amentumcareers.com/jobs/junior-integration-engineer/91A258464D364609B50A7315FE5FCD10) |
 | Harbor | Junior Developer (Finance Systems) | — | Remote | — | 62d | [apply](https://job-boards.greenhouse.io/harborglobal/jobs/5238900007) |
 | Swarm Aero | Software Engineer, Real-Time Systems (Early Career) 🇺🇸 | — | Remote | $170,000–$220,000 | 62d | [apply](https://jobs.ashbyhq.com/swarmaero/7d3783c5-f98c-4def-8c33-6de907aab30e) |
+| ARA | Junior Information System Security Engineer (ISSE) | — | Raleigh, NC | — | 62d | [apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=7a72c316-97b1-4e8e-aeaf-057c7cd196aa) |
 | RoviSys Building Technologies | Entry Level Engineer/Developer | — | Portage, MI +3 | — | 62d | [apply](https://careers-rovisys.icims.com/jobs/2155/entry-level-engineer-developer/job?in_iframe=1) |
 | General Dynamics | Entry Level Cyber Systems Engineer | — | Manassas, VA | — | 62d | [apply](https://careers-gdms.icims.com/jobs/75177/entry-level-cyber-systems-engineer/job?in_iframe=1) |
 | Freedom Technology Solutions Group | Junior System Engineer 784 | — | Annapolis Junction, MD | — | 62d | [apply](https://job-boards.greenhouse.io/freedomconsulting/jobs/5250215007) |
@@ -365,8 +364,8 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Grand Canyon Education | IT Business Analyst I - (Junior level, must reside in Phoenix, AZ) | — | Phoenix, AZ | — | 65d | [apply](https://gcu.wd1.myworkdayjobs.com/GCE/job/AZ-Phoenix/IT-Business-Analyst-I_R000068915) |
 | Quora | Software Engineer New Grad, Machine Learning Platform - Quora (Remote) | — | Remote | — | 65d | [apply](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) |
 | By Light Professional IT Services | Jr. Cyber Security Engineer | — | Orlando, FL | — | 65d | [apply](https://jobs-bylight.icims.com/jobs/11474/jr.-cyber-security-engineer/job?in_iframe=1) |
-| Tech7 Consulting | Junior Software Engineer | — | Colorado Springs, CO | — | 65d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c6af4c44-fb18-4561-9bb3-9eb4a6ca21d7&jobId=9201883392598_1&lang=en_US) |
-| Rockwell Collins Simulation & Training Solutions | 2027 Entry Level - Associate Quality Engineer - Johnson City, TN | 2027 | Johnson City, TN | — | 65d | [apply](https://textron.taleo.net/careersection/textron_ur/jobdetail.ftl?job=1543377) |
+| Tech7 Consulting | Junior Software Engineer | — | Colorado Springs, CO | — | 66d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c6af4c44-fb18-4561-9bb3-9eb4a6ca21d7&jobId=9201883392598_1&lang=en_US) |
+| Rockwell Collins Simulation & Training Solutions | 2027 Entry Level - Associate Quality Engineer - Johnson City, TN | 2027 | Johnson City, TN | — | 66d | [apply](https://textron.taleo.net/careersection/textron_ur/jobdetail.ftl?job=1543377) |
 | Bluestone Logic | Jr. Mobile iOS Developer | — | Atlanta, GA | — | 66d | [apply](https://jobs.smartrecruiters.com/blueStone/86671665) |
 | AMAZON | Software Development Engineer I, Annapurna Labs, Early Career - 2027 | 2027 | Cupertino, CA | — | 66d | [apply](https://www.amazon.jobs/en/jobs/10558915/software-development-engineer-i-annapurna-labs-early-career-2027) |
 | Laminar Engineering | Junior Software Engineer, Edge Platform | — | Boston, MA | — | 66d | [apply](https://jobs.lever.co/runlaminar/1112d528-3de4-4be2-b889-faa7f80381b6) |
@@ -376,7 +375,6 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Luxe AI Systems | Software Engineer, Public Sector - New Grad | — | San Francisco, CA | — | 67d | [apply](https://job-boards.greenhouse.io/scaleai/jobs/4736426005) |
 | Radiance Technologies | Junior Software Engineer | — | Beavercreek, OH | — | 67d | [apply](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Beavercreek-OH/Junior-Software-Engineer_HR102428) |
 | AECOM | Entry-Level Civil OSP Design Specialist - Hiring Event with AECOM - Philadelphia | — | Philadelphia, PA | — | 67d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000151438599) |
-| Peraton Labs | Model-Based System Engineer (MBSE) - Junior | — | Suitland, MD | — | 67d | [apply](https://careers-peraton.icims.com/jobs/171131/model-based-system-engineer-%28mbse%29---junior/job?in_iframe=1) |
 | Dewberry | Junior GIS Developer | — | Tampa, FL | — | 67d | [apply](https://careers-dewberry.icims.com/jobs/16384/junior-gis-developer/job?in_iframe=1) |
 | DecisionPoint | Junior Software Developer | — | Scott AFB, IL | — | 68d | [apply](https://careers-decisionpointcorp.icims.com/jobs/3786/junior-software-developer/job?in_iframe=1) |
 | Saga | 2027 Early Career Firmware Engineer 🇺🇸 | 2027 | Costa Mesa, CA | — | 68d | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5246141007?gh_jid=5246141007) |
@@ -385,7 +383,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Freeform | Software Engineer (New Grad December 2026) | 2026 | Los Angeles, CA | — | 68d | [apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826634003) |
 | Markon | Junior Software Engineer | — | McLean, VA | $140,000–$170,000 | 68d | [apply](https://careers-markon.icims.com/jobs/8693/junior-software-engineer/job?in_iframe=1) |
 | Susquehanna International Group | Associate Linux/Windows Engineer - New Grad | — | PA | — | 68d | [apply](https://careers-sig.icims.com/jobs/9408/associate-linux-windows-engineer----new-grad/job?in_iframe=1) |
-| Pioneering Evolution | Junior Software Engineer (.NET/Angular) | — | Arlington, VA | — | 68d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6a353f7f-f18f-48ad-ac9e-c2ba710d511c&jobId=9201656471906_1&lang=en_US) |
+| Pioneering Evolution | Junior Software Engineer (.NET/Angular) | — | Arlington, VA | — | 69d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6a353f7f-f18f-48ad-ac9e-c2ba710d511c&jobId=9201656471906_1&lang=en_US) |
 | Toyota | Software Engineer (Early Career Professional) | — | Plano, TX | — | 69d | [apply](https://toyota.wd503.myworkdayjobs.com/TMNA/job/Plano-Texas/Software-Engineer--Early-Career-Professional-_10325071) |
 | Barrios Technology | Junior Systems Engineer | — | Houston, TX | — | 69d | [apply](https://careers-barrios.icims.com/jobs/2881/junior-systems-engineer/job?in_iframe=1) |
 | General Matter | Test Engineer (New Grad) | — | Los Angeles, CA | — | 69d | [apply](https://job-boards.greenhouse.io/generalmatter/jobs/5375985008) |
@@ -395,6 +393,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Captivation | Junior Systems Engineer (Hybrid) - Jira/Confluence/Agile/Java/JavaScript | — | Annapolis Junction, MD | — | 69d | [apply](https://job-boards.greenhouse.io/captivation/jobs/5426730008) |
 | Applied Materials Korea | 2027 Software Engineer New College Grad Bachelor S Gloucester Ma | 2027 | Gloucester, MA | — | 69d | [apply](https://jobs.appliedmaterials.com/job/gloucester/2027-software-engineer-new-college-grad-bachelor-s-gloucester-ma/95/100930333376) |
 | ID.me | Summer 2027- Software Development Engineer - New Grad | Summer 2027 | Mountain View, CA | — | 70d | [apply](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7980382003) |
+| Revel | Software Engineer - Test (Entry-Junior) 🇺🇸 | — | Los Angeles, CA | — | 70d | [apply](https://jobs.ashbyhq.com/revel/014c6445-bf8c-4213-ad97-faa83d129199) |
 | STC, an Arcfield | Entry level Software Engineer | — | Middletown, RI | — | 70d | [apply](https://careers-arcfield1.icims.com/jobs/8643/login) |
 | STC, an Arcfield | Entry Level Systems Engineer | — | Middletown, RI | — | 70d | [apply](https://careers-arcfield1.icims.com/jobs/8645/login) |
 | Geo Owl | Cartographic Analyst Apprentice | — | Springfield, VA | — | 70d | [apply](https://geoowl.applytojob.com/apply/lvTIoh8S9K/Cartographic-Analyst-Apprentice) |
@@ -409,12 +408,12 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Unrivaled Basketball | Junior Software Engineer | — | Remote | — | 73d | [apply](http://unrivaled.basketball/careers?gh_jid=4320749009) |
 | Georgia Tech Research Institute | Software Engineer Junior To Experienced Asl Huntsville Al Open Rank Huntsville Alabama United States | — | Huntsville, AL | — | 74d | [apply](https://careers.gtri.gatech.edu/jobs/software-engineer-junior-to-experienced-asl-huntsville-al-open-rank-huntsville-alabama-united-states) |
 | Georgia Tech Research Institute | Model Based Systems Engineer Junior Asl Huntsville Al Open Rank Huntsville Alabama United States | — | Huntsville, AL | — | 74d | [apply](https://careers.gtri.gatech.edu/jobs/model-based-systems-engineer-junior-asl-huntsville-al-open-rank-huntsville-alabama-united-states) |
-| Sentinel Health Services | Junior Fullstack Software Engineer | — | Wakefield, MA | $88,000–$93,000 | 74d | [apply](https://sentinelgroup.applytojob.com/apply/Vjwkld3rI6/Junior-Fullstack-Software-Engineer) |
-| Parallel Web Systems | Early Career Research Engineer | — | San Francisco, CA | $150,000–$300,000 | 74d | [apply](https://jobs.ashbyhq.com/parallel/056e41f8-7d5f-41c1-99fd-bf002dc072fd) |
+| Sentinel Group | Junior Fullstack Software Engineer | — | Wakefield, MA | $88,000–$93,000 | 74d | [apply](https://sentinelgroup.applytojob.com/apply/Vjwkld3rI6/Junior-Fullstack-Software-Engineer) |
+| Parallel Web Systems | Early Career Research Engineer | — | San Francisco, CA | $150,000–$300,000 | 75d | [apply](https://jobs.ashbyhq.com/parallel/056e41f8-7d5f-41c1-99fd-bf002dc072fd) |
 | AMAZON | Software Development Engineer, Amazon Leo, Early Career - 2026 | 2026 | Redmond, WA | — | 80d | [apply](https://www.amazon.jobs/en/jobs/10513110/software-development-engineer-amazon-leo-early-career-2026) |
 | Whole Foods Market | Software Development Engineer, Amazon Dedicated Cloud, Early Career - 2026, Amazon Dedicated Cloud (ADC) | 2026 | Seattle, WA | — | 77d | [apply](https://www.amazon.jobs/en/jobs/10529546/software-development-engineer-amazon-dedicated-cloud-early-career-2026-amazon-dedicated-cloud-adc) |
 | Muon Space | Software Engineer, Entry-Level | — | San Jose, CA | — | 75d | [apply](https://job-boards.greenhouse.io/muonspace/jobs/5204498007) |
-| General Dynamics | Systems Engineer – Entry Level | — | Pittsfield, MA | — | 75d | [apply](https://careers-gdms.icims.com/jobs/74765/systems-engineer-%e2%80%93-entry-level/job?in_iframe=1) |
+| General Dynamics | Systems Engineer – Entry Level | — | Pittsfield, MA | — | 76d | [apply](https://careers-gdms.icims.com/jobs/74765/systems-engineer-%e2%80%93-entry-level/job?in_iframe=1) |
 | DecisionPoint | Software Developer (Entry-level) | — | Remote | — | 76d | [apply](https://careers-decisionpointcorp.icims.com/jobs/3766/software-developer-%28entry-level%29/job?in_iframe=1) |
 | UICGS / Bowhead Family of Companies | Junior Systems Engineer (MBSE) | — | Stafford, VA | $85,000–$95,000 | 76d | [apply](https://bowheadcareers-uicalaska.icims.com/jobs/26147/junior-systems-engineer-%28mbse%29/job?in_iframe=1) |
 | UICGS / Bowhead Family of Companies | Junior Systems Engineer (ESOH) | — | Stafford, VA | $85,000–$95,000 | 76d | [apply](https://bowheadcareers-uicalaska.icims.com/jobs/26148/junior-systems-engineer-%28esoh%29/job?in_iframe=1) |
@@ -439,11 +438,11 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Global Seamless | SAP S 4hana ABAP Developer Jr CGI | — | Lafayette, LA | — | 77d | [apply](https://opportunities.ledfaststart.com/global/en/job/18407/SAP-S-4HANA-ABAP-Developer-Jr-CGI) |
 | Task Impetus | Job Posting Junior Quality Analyst Work From Home Solana Beach California | — | Solana Beach, CA | — | 77d | [apply](https://www.taskimpetusinc.com/jobs/job-posting-junior-quality-analyst-work-from-home-solana-beach-california/) |
 | Impyrian Power Systems | JAVA DEVELOPER (JUNIOR) - ANGULAR | — | Ashburn, VA | — | 77d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=876e8e9a-6eff-40ff-895a-31ac5ebc66fb&jobId=9201020847979_1&lang=en_US) |
-| Bitdeer | SRE Monitoring Platform Software Engineer (Entry Level) | — | Remote | — | 77d | [apply](https://bitdeer.breezy.hr/p/ed6314823d0c-sre-monitoring-platform-software-engineer-entry-level) |
-| DigiFlight | Jr. Software Engineer | — | Huntsville, AL | — | 77d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244a96b2-61cf-4805-839d-558c7cbe4e3c&jobId=9201220910329_1&lang=en_US) |
-| Interclypse | Junior Full Stack Software Engineer (JAVA) | — | Annapolis Junction, MD | — | 77d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4088649/6ea91ea2-804f-462b-9fd7-63453b2902ab) |
-| Audible | Software Development Engineer Early Career | — | Cambridge, MA | — | 77d | [apply](https://www.audiblecareers.com/job/cambridge/software-development-engineer-early-career/27552/100193825568) |
-| PrideStaff Phoenix Metro - Scottsdale | Jr Web Developer | — | Tustin, CA | — | 77d | [apply](https://jobs.pridestaff.com/job/PRIDUS588541/Jr-Web-Developer) |
+| Bitdeer | SRE Monitoring Platform Software Engineer (Entry Level) | — | Remote | — | 78d | [apply](https://bitdeer.breezy.hr/p/ed6314823d0c-sre-monitoring-platform-software-engineer-entry-level) |
+| DigiFlight | Jr. Software Engineer | — | Huntsville, AL | — | 78d | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244a96b2-61cf-4805-839d-558c7cbe4e3c&jobId=9201220910329_1&lang=en_US) |
+| Interclypse | Junior Full Stack Software Engineer (JAVA) | — | Annapolis Junction, MD | — | 78d | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4088649/6ea91ea2-804f-462b-9fd7-63453b2902ab) |
+| Audible | Software Development Engineer Early Career | — | Cambridge, MA | — | 78d | [apply](https://www.audiblecareers.com/job/cambridge/software-development-engineer-early-career/27552/100193825568) |
+| PrideStaff Phoenix Metro - Scottsdale | Jr Web Developer | — | Tustin, CA | — | 78d | [apply](https://jobs.pridestaff.com/job/PRIDUS588541/Jr-Web-Developer) |
 | Old Mission | Junior Trading Operations/DevOps Engineer | — | Chicago, IL | — | 78d | [apply](https://www.oldmissioncapital.com/careers/?gh_jid=7989374003) |
 | Thermo Fisher Scientific | Junior Analyst Digital Solutions Designe | — | Remote | — | 78d | [apply](https://jobs.thermofisher.com/global/en/job/R-01345532/Junior-Analyst-Digital-Solutions-Designe) |
 | Bot Auto | Algorithm Engineer, Deep Learning & Vision (New Grad) | — | Houston, TX | — | 78d | [apply](https://job-boards.greenhouse.io/botauto/jobs/5371947008) |
@@ -489,6 +488,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | General Dynamics | Junior Systems Engineer (cleared) | — | Dedham, MA | — | 78d | [apply](https://careers-gdms.icims.com/jobs/73920/junior-systems-engineer-%28cleared%29/job?in_iframe=1) |
 | Collabera | Junior Developer | — | Charlotte, NC | — | 78d | [apply](https://jobs.smartrecruiters.com/Collabera2/89849262) |
 | Collabera | Jr. Web Developer | — | Columbia, MD | — | 78d | [apply](https://jobs.smartrecruiters.com/Collabera2/83708881) |
+| Hudson Manpower | Jr. Software Engineer - Commercial Money Movement - USC and GC Candidates ONLY | — | Cincinnati, OH | — | 78d | [apply](https://hudsonmanpower.recruitee.com/o/jr-software-engineer-commercial-money-movement) |
 | Collabera | Jr. HTML Developer | — | New York, NY | — | 78d | [apply](https://jobs.smartrecruiters.com/Collabera2/98074500) |
 | Arete | Jr Web Application Programmer | — | Montgomery, AL | — | 78d | [apply](https://jobs.smartrecruiters.com/AreteTechnologiesInc/743999653332828) |
 | Applied Compute | Hardware Integration Engineer - New Grad (2027) | 2027 | Sunnyvale, CA | $110,000–$148,000 | 78d | [apply](https://jobs.ashbyhq.com/applied/4c3cd892-2ef0-40b6-877a-39540a224a5c) |
@@ -502,6 +502,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Infojini | Jr. Web Developer | — | Suitland-Silver Hill, MD | — | 78d | [apply](https://jobs.smartrecruiters.com/InfojiniInc1/83960780) |
 | Infojini | Jr-level Web Developer | — | Suitland-Silver Hill, MD | — | 78d | [apply](https://jobs.smartrecruiters.com/InfojiniInc1/83979193) |
 | Infojini | Jr .Net Developer | — | Raleigh, NC | — | 78d | [apply](https://jobs.smartrecruiters.com/InfojiniInc1/101416874) |
+| Sentry | Software Engineer, New Grad (2027) | 2027 | Remote | $75,000–$80,000 | 78d | [apply](https://jobs.ashbyhq.com/sentry/f345b525-b2e9-4dc1-bec1-85fb4c3b3cf2) |
 | Artech | Junior Embedded Engineer | — | Troy, MI | — | 78d | [apply](https://jobs.smartrecruiters.com/ArtechInformationSystemLLC/91888143) |
 | CORSAIR | Junior Web Project Manager | — | Milpitas, CA | — | 78d | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8894) |
 | Faros | Software Engineer - New Grad | — | San Mateo, CA | $100,000–$180,000 | 78d | [apply](https://jobs.ashbyhq.com/faros-ai/622e1f1e-4a39-4e7c-8526-1189ca588066) |
@@ -542,6 +543,7 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 | Palantir Technologies | Software Engineer, New Grad - Defense | — | New York, NY +1 | — | 79d | [apply](https://jobs.lever.co/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278) |
 | Notion Islamabad | Software Engineer, New Grad (Dec 2026) | 2026 | San Francisco, CA | — | 79d | [apply](https://jobs.ashbyhq.com/notion/e32799d2-8ef8-4803-8189-c72514afa816) |
 | Palantir Technologies | Software Engineer, New Grad | — | New York, NY +1 | — | 79d | [apply](https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92) |
+| Pylon | Software Engineer, New Grad | — | San Francisco, CA | $150,000–$180,000 | 79d | [apply](https://jobs.ashbyhq.com/pylon-labs/38814ce7-217b-40f2-9ba5-8a7733a5691d) |
 | Notion Islamabad | Software Engineer, Growth (Early Career) | — | San Francisco, CA | — | 79d | [apply](https://jobs.ashbyhq.com/notion/297b4ece-765f-4eea-b1b8-46057cb6501f) |
 | Notion Islamabad | Software Engineer, Early Career (AI) | — | San Francisco, CA | — | 79d | [apply](https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28) |
 | Koah | Software Engineer, Early Career | — | San Francisco, CA | $120,000–$160,000 | 79d | [apply](https://jobs.ashbyhq.com/koahlabs/197c931d-3cda-44b3-b26b-470976730808) |
