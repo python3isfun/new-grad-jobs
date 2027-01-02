@@ -1,6 +1,6 @@
 # ✈️ Aerospace & Marine
 
-**133 roles** · updated `2027-01-01 16:37 UTC` · [← all categories](../README.md)
+**130 roles** · updated `2027-01-02 16:36 UTC` · [← all categories](../README.md)
 
 Newest first. A role posted in several cities is listed once, with `+N` for the others (37 extra postings folded in); every one is in [`listings.json`](../data/listings.json). At most 8 per employer here — the full set is in the JSON.
 
@@ -8,118 +8,115 @@ Newest first. A role posted in several cities is listed once, with `+N` for the 
 
 | Company | Role | Term | Location | Salary | Age | Apply |
 |---|---|---|---|---|---|---|
-| AECOM | Entry-Level Roadway Design Engineer - Hiring Event with AECOM - Coral Gables, FL | — | Tampa, FL +1 | — | today | [apply](https://jobs.smartrecruiters.com/AECOM2/744000169430219) |
-| Voyager Technologies | GNC Engineer Entry Level | — | Pittsburgh, PA | — | today | [apply](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4568530009) |
-| WSP | Early Career Plumbing Design Engineer | — | Atlanta, GA | — | 1d | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101977) |
-| GlobalFoundries | CPU IP Design Engineer (2027 New College Graduate) | 2027 | Santa Clara, CA | — | 2d | [apply](https://globalfoundries.eightfold.ai/careers/job/563980770505809) |
-| Amentum | Junior Engineering Technician | — | Norfolk, VA +1 | — | 3d | [apply](https://veterans.amentumcareers.com/jobs/junior-engineering-technician/5E083538A8B14121AFF6F28A223241CE) |
-| Aecon Group | Charlotte Junior Engineer%2C Instrumentation &amp; Controls NC 28201 | — | Charlotte, NC | — | 4d | [apply](https://jobs.aecon.com/job/Charlotte-Junior-Engineer%2C-Instrumentation-&amp;-Controls-NC-28201/609192217/) |
-| Quest Global | Junior Delivery Assurance Field Engineer | — | Remote | — | 8d | [apply](https://careers.quest-global.com/global/en/job/P-125724/Junior-Delivery-Assurance-Field-Engineer) |
-| Piramal Pharma Solutions | Trainee - Engineering | — | Ennore, TN | — | 11d | [apply](https://piramalpharma.wd102.myworkdayjobs.com/PIRAMAL_EXTERNAL_CAREERS/job/Ennore-TN/Trainee---Engineering_R00005752) |
-| Healthcare IT Resources | Surgery Field Engineer Apprentice New Orleans | — | Remote | — | 13d | [apply](https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4050907EXTERNALENGLOBAL/Surgery-Field-Engineer-Apprentice-New-Orleans) |
-| KLA | Semiconductor Field Service Engineer - New College Grads | — | Boise, ID | — | 14d | [apply](https://kla.wd1.myworkdayjobs.com/UR/job/Boise-ID/Semiconductor-Field-Service-Engineer---New-College-Grads_2639745) |
-| LOCKHEED MARTIN | Design Engineer Asc - Early Career | — | Fort Worth, TX | — | 14d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478040078) |
-| LOCKHEED MARTIN | Aeronautical Engineer - Early Career | — | Marietta, GA | — | 14d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478490866) |
-| Westinghouse Electric | Cranberry Township Fleet Design Engineer %28early career%29 PA 16066 | — | Cranberry Township, PA | — | 16d | [apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Fleet-Design-Engineer-%28early-career%29-PA-16066/1458925200/) |
-| Flatiron Construction | New Grad Field Engineer I | — | Renton, WA +1 | — | 16d | [apply](https://careers-fdcorp.icims.com/jobs/10984/new-grad-field-engineer-i/job?in_iframe=1) |
-| LOCKHEED MARTIN | Engineering Aide Sr (Optical Systems) -Entry Level/Hourly | — | Louisville, CO | — | 19d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478361897) |
-| Healthcare IT Resources | Field Service Engineer Apprentice Nashville TN | — | Remote, TN | — | 19d | [apply](https://careers.gehealthcare.com/fr/fr/job/GEVGHLGLOBALR4050405EXTERNALFRFR/Field-Service-Engineer-Apprentice-Nashville-TN) |
-| Healthcare IT Resources | Field Service Engineer Apprentice | — | Remote, OH +4 | — | 19d | [apply](https://careers.gehealthcare.com/fr/fr/job/GEVGHLGLOBALR4051035EXTERNALFRFR/Field-Service-Engineer-Apprentice) |
-| Healthcare IT Resources | Field Service Engineer Apprentice San Antonio | — | Remote, TX | — | 20d | [apply](https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4050470EXTERNALENGLOBAL/Field-Service-Engineer-Apprentice-San-Antonio) |
-| Healthcare IT Resources | Field Service Engineer Apprentice Minneapolis MN | — | Remote, MN | — | 20d | [apply](https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4050367EXTERNALENGLOBAL/Field-Service-Engineer-Apprentice-Minneapolis-MN) |
-| Healthcare IT Resources | Field Service Engineer Apprentice Houston Metro | — | Remote, TX | — | 20d | [apply](https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4050431EXTERNALENGLOBAL/Field-Service-Engineer-Apprentice-Houston-Metro) |
-| Healthcare IT Resources | Field Engineer Apprentice Richmond VA | — | Richmond, VA | — | 20d | [apply](https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4051053EXTERNALENGLOBAL/Field-Engineer-Apprentice-Richmond-VA) |
-| Healthcare IT Resources | Field Engineer Apprentice Florida | — | Remote, FL | — | 20d | [apply](https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4051057EXTERNALENGLOBAL/Field-Engineer-Apprentice-Florida) |
-| Kimley-Horn | Entry Level Mechanical Engineering Analyst- Land Development | — | Frisco, TX | — | 20d | [apply](https://careers-kimley-horn.icims.com/jobs/32650/login) |
-| Kimley-Horn | Entry Level Mechanical Engineering Analyst | — | Richardson, TX | — | 20d | [apply](https://careers-kimley-horn.icims.com/jobs/32658/login) |
-| LOCKHEED MARTIN | Stress Analysis Engineer - Early Career | — | Fort Worth, TX | — | 22d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996476859265) |
-| LOCKHEED MARTIN | Service Life Analysis Engineer - Early Career | — | Fort Worth, TX +1 | — | 22d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477503126) |
-| Nesco Resource | Mechanical Technician Trainee In Skilled Trades Jobs | — | Katy, TX | $25.00/hr–$29.00/hr | 22d | [apply](https://www.nescoresource.com/job-details/mechanical-technician-trainee-in-skilled-trades-jobs-1828464) |
-| Kimley-Horn | Entry Level Land Development Engineering Analyst | — | Lakeland, FL | — | 22d | [apply](https://careers-kimley-horn.icims.com/jobs/32218/login) |
-| MasTec Industrial | Jr. Project Field Engineer- Civil | — | MANASSAS PARK, VA | — | 22d | [apply](https://lemcareers-mastec.icims.com/jobs/77996/login) |
-| Tighe & Bond | Entry Level Staff Engineer - Traffic Design | — | Westfield, MA | $67,088–$88,053 | 23d | [apply](https://careers-tighebond.icims.com/jobs/2159/entry-level-staff-engineer---traffic-design/job?in_iframe=1) |
-| Kimley-Horn | Entry Level Roadway Engineering Analyst | — | Bradenton, FL | — | 28d | [apply](https://careers-kimley-horn.icims.com/jobs/30725/login) |
-| Shimmick | New Grad- Field Engineer | — | CA +2 | — | 29d | [apply](https://careers-shimmick.icims.com/jobs/2947/new-grad--field-engineer/job?in_iframe=1) |
-| Halliburton | Field Engineer Entry Level Experienced Measurement Logging While Drilling | — | Prudhoe Bay, AK | — | 31d | [apply](https://careers.halliburton.com/job/prudhoe-bay/field-engineer-entry-level-experienced-measurement-logging-while-drilling/543/98246025424) |
-| Dragados USA | New College Grad Field Engineer | — | Havre De Grace, MD | — | 32d | [apply](https://careers-fdcorp.icims.com/jobs/9931/new-college-grad-field-engineer/job?in_iframe=1) |
-| GlobalFoundries | Facilities Engineering Technician, Bulk & Specialty Gas - Associates Degree (2027 New College Graduate) | 2027 | Essex, VT | — | 32d | [apply](https://globalfoundries.eightfold.ai/careers/job/563980770506571) |
-| Flatiron Construction | Field Engineer - New College Grad | — | Phoenix, AZ | — | 32d | [apply](https://careers-fdcorp.icims.com/jobs/9678/field-engineer---new-college-grad/job?in_iframe=1) |
-| Amentum | Junior Stress Analyst | — | Houston, TX | — | 32d | [apply](https://veterans.amentumcareers.com/jobs/junior-stress-analyst/5CC1BEEEC27E44DA9876C1C3796F0924) |
-| Amentum | Early Career Spaceflight Hardware Propulsion Engineer | — | Houston, TX | — | 32d | [apply](https://veterans.amentumcareers.com/jobs/early-career-spaceflight-hardware-propulsion-engineer/5A73E8E25DC34B468D76F1BD2E18F0C5) |
-| Eight Sleep | New Grad - Engineering (full-time) | — | New York City, NY | — | 32d | [apply](https://jobs.ashbyhq.com/eightsleep/1ea47d9f-b325-4fbb-a59e-f13646ad092c) |
-| AMERICAN SYSTEMS | Junior Naval Architect | — | Washington, DC | $85,000–$91,000 | 32d | [apply](https://careers-americansystems.icims.com/jobs/5191/junior-naval-architect/job?in_iframe=1) |
-| SpaceX | New Graduate Engineer, Propulsion (Raptor) | — | Hawthorne, CA | — | 32d | [apply](https://boards.greenhouse.io/spacex/jobs/8957363002?gh_jid=8957363002) |
-| SpaceX | New Graduate Engineer, Aerospace Software (Starfall) | — | Hawthorne, CA | — | 32d | [apply](https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002) |
-| BMO Capital Markets | Business And Process Analyst New Or Recent Graduate Opportunity Immediate Start Date | — | Chicago, IL | — | 32d | [apply](https://jobs.bmo.com/global/en/job/R260031118/Business-and-Process-Analyst-New-or-Recent-Graduate-Opportunity-Immediate-Start-Date) |
-| Eight Sleep | New Grad - Engineering | — | New York City, NY | — | 32d | [apply](https://jobs.ashbyhq.com/eightsleep/4bb1a9f1-bbad-4729-bccb-7a17f5601a79) |
-| TekSynap | Junior AV/VTC Design Engineer | — | Herndon, VA | — | 32d | [apply](https://careers-teksynap.icims.com/jobs/10195/junior-av-vtc-design-engineer/job?in_iframe=1) |
-| Pulice | Field Engineer - New College Grad | — | Phoenix, AZ | — | 32d | [apply](https://careers-pulice.icims.com/jobs/9678/field-engineer---new-college-grad/job?in_iframe=1) |
-| Black & Veatch | Orlando Junior Engineering Technician FL 32801 | — | Orlando, FL | — | 32d | [apply](https://careers.bv.com/job/Orlando-Junior-Engineering-Technician-FL-32801/1457832133/) |
-| NANA Worley | Start-up Field Engineer - North Slope, AK - Rotational | — | AK | — | 32d | [apply](https://nanaworley-nana.icims.com/jobs/27795/start-up-field-engineer---north-slope%2c-ak---rotational/job?in_iframe=1) |
-| Nesco Resource | Design Engineer Role Entry Level In Engineering Jobs | — | Troy, NY | $50,000–$60,000 | 32d | [apply](https://www.nescoresource.com/job-details/design-engineer-role-entry-level-in-engineering-jobs-1809681) |
-| LOCKHEED MARTIN | Flight Test Discipline Engineer - Early Career | — | Marietta, GA | — | 32d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477383043) |
-| Shield AI | Engineer I, Flight Test - New Grad - 6219 | — | San Diego, CA | $77,000–$115,000 | 32d | [apply](https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6) |
-| Flatiron Construction | New College Grad Field Engineer- Nor Cal Projects | — | Sacramento, CA | — | 32d | [apply](https://careers-fdcorp.icims.com/jobs/9197/new-college-grad-field-engineer--nor-cal-projects/job?in_iframe=1) |
-| General Matter | Field Engineer (New Grad) | — | Paducah, KY | — | 59d | [apply](https://job-boards.greenhouse.io/generalmatter/jobs/5466633008) |
-| Sargent Lundy | Piping Stress Engineer 1 (Entry-Level) - Nuclear | — | Chattanooga, TN +1 | — | 64d | [apply](https://careers-sargentlundy.icims.com/jobs/28408/piping-stress-engineer-1-%28entry-level%29---nuclear/job?in_iframe=1) |
-| Shimmick | New Grad- Traveling Field Engineer (Mission Critical) | — | Point Pleasant, WV | — | 65d | [apply](https://careers-shimmick.icims.com/jobs/3136/new-grad--traveling-field-engineer-%28mission-critical%29/job?in_iframe=1) |
-| Nova Engineering and Environmental | Entry-level Geotechnical Field Engineer (EIT) | — | Kennesaw, GA | — | 71d | [apply](https://recruiting.ultipro.com/NOV1013NOVAE/JobBoard/aecd1e88-706d-4e88-b1ad-814f7103d3a9/OpportunityDetail?opportunityId=d54454ee-536c-4097-88fd-2a27c6532078) |
-| Nova Engineering and Environmental | Entry-level CMT Field Engineer | — | Norcross, GA | — | 71d | [apply](https://recruiting.ultipro.com/NOV1013NOVAE/JobBoard/aecd1e88-706d-4e88-b1ad-814f7103d3a9/OpportunityDetail?opportunityId=c7981344-c91d-4133-81d7-0b13f3707300) |
-| Sargent Lundy | Piping Stress Engineer 1 (Entry-Level) - Nuclear (January 2027) | 2027 | Chicago, IL +1 | — | 73d | [apply](https://careers-sargentlundy.icims.com/jobs/28069/piping-stress-engineer-1-%28entry-level%29---nuclear-%28january-2027%29/job?in_iframe=1) |
-| Beyond New Horizons | Junior Design Engineer | — | Arnold AFB, TN | — | 76d | [apply](https://careers-bnh.icims.com/jobs/25313/junior-design-engineer/job?in_iframe=1) |
-| Core One | Field Engineer - Junior | — | Sterling, VA | — | 77d | [apply](https://job-boards.greenhouse.io/coreone/jobs/8885953002) |
-| LOCKHEED MARTIN | Engineering Aide Sr-Entry Level Hourly | — | King of Prussia, PA | — | 78d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477278414) |
-| Torch Technologies | Entry-Level Design Engineer/Analyst | — | Huntsville, AL | — | 86d | [apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Entry-Level-Design-Engineer-Analyst_R1997) |
-| Element Technologies | Entry Level Mechanical Technician | — | Longmont, CO | — | 87d | [apply](https://element-ext-us.icims.com/jobs/20181/entry-level-mechanical-technician/job?hub=11&amp;in_iframe=1) |
-| Peraton Labs | Junior Mechanical Technician (NASA Ballon Program) | — | Palestine, TX | — | 87d | [apply](https://careers-peraton.icims.com/jobs/171571/junior-mechanical-technician-%28nasa-ballon-program%29/job?in_iframe=1) |
-| Turner Construction | Entry Level Field Engineer - Haskell | — | Lueders, TX | — | 95d | [apply](https://turnerconstruction.csod.com/ux/ats/careersite/2/job/21831?c=turnerconstruction) |
-| SNYDER | Entry Level Vertical Structures Engineer - Buildings | — | Cedar Rapids, IA +2 | — | 99d | [apply](https://jobs-snyder-associates.icims.com/jobs/1522/login) |
-| Flatiron Construction | New College Grad-Field Engineer | — | Atlanta, GA | — | 100d | [apply](https://careers-fdcorp.icims.com/jobs/8124/new-college-grad-field-engineer/job?in_iframe=1) |
-| Turner Construction | Entry-Level Field Engineer - Cincinnati/Trenton/Kentucky | — | Cincinnati, OH | — | 101d | [apply](https://turnerconstruction.csod.com/ux/ats/careersite/2/job/21765?c=turnerconstruction) |
-| General Matter | Nuclear Engineer (New Grad) | — | Los Angeles, CA | — | 101d | [apply](https://job-boards.greenhouse.io/generalmatter/jobs/5375961008) |
-| Peraton | Mechanical Technician - Junior Level (NASA Ballon Program) | — | Palestine, TX | — | 104d | [apply](https://careers-peraton.icims.com/jobs/171009/mechanical-technician---junior-level-%28nasa-ballon-program%29/job?in_iframe=1) |
-| Kleinfelder | Entry Level Field Engineer | — | Austin, TX | — | 104d | [apply](https://careers-kleinfelder.icims.com/jobs/10210/entry-level-field-engineer/job?in_iframe=1) |
-| Enercon Services | New Graduate- Associate Safety Analysis Engineer - Nuclear Services Team | — | Kennesaw, GA | — | 105d | [apply](https://collegecareers-enercon.icims.com/jobs/4222/login) |
-| Enercon Services | New Graduate- Associate Pipe Stress Engineer - Nuclear Design Team | — | Kennesaw, GA | — | 105d | [apply](https://collegecareers-enercon.icims.com/jobs/4507/login) |
-| Enercon Services | New Graduate- Associate Mechanical Analysis Engineer - Nuclear Services Team | — | Kennesaw, GA | — | 105d | [apply](https://collegecareers-enercon.icims.com/jobs/4224/login) |
-| Enercon Services | New Graduate- Associate Electrical Analysis Engineer - Nuclear Services Team | — | Kennesaw, GA | — | 105d | [apply](https://collegecareers-enercon.icims.com/jobs/4223/login) |
-| Turner Construction | Entry Level Field Engineer - Toledo | — | Toledo, OH | — | 105d | [apply](https://turnerconstruction.csod.com/ux/ats/careersite/2/job/21747?c=turnerconstruction) |
-| Turner Construction | Entry Level Field Engineer - Detroit | — | Detroit, MI | — | 105d | [apply](https://turnerconstruction.csod.com/ux/ats/careersite/2/job/21749?c=turnerconstruction) |
-| Simpson Gumpertz & Heger | Field Engineer (Entry-level) – Water Infrastructure | — | Houston, TX | — | 106d | [apply](https://www.sgh.com/careers/job-openings/view-job/8810595002?gh_jid=8810595002) |
-| Skanska | New Grad Field Engineer I (Steel Bridge Construction) | — | Carteret, NJ | — | 106d | [apply](https://careers-skanska.icims.com/jobs/9157/login) |
-| Skanska | New Grad Field Engineer I (Heavy Civil Construction) | — | Queens, NY +5 | — | 106d | [apply](https://careers-skanska.icims.com/jobs/9159/login) |
-| Skanska | New Grad Field Engineer I (Geotechnical Construction) | — | Maspeth, NY | — | 106d | [apply](https://careers-skanska.icims.com/jobs/9161/login) |
-| IEA Constructors LLC, a MasTec | Jr. Project Field Engineer- Civil | — | MANASSAS PARK, VA | — | 107d | [apply](https://lemcareers-mastec.icims.com/jobs/68343/login) |
-| Nationwide-CO | Field Engineer - Primoris Renewable Energy (Early Careers 2025-2026) | 2025 | Aurora, CO | — | 109d | [apply](https://recruiting2.ultipro.com/PRI1028PSC/JobBoard/a908860d-c2d3-4d3f-9a9d-a1f47c3246dd/OpportunityDetail?opportunityId=7e9abc71-85be-4102-b0fa-2f3b4780b702) |
-| Flat Iron Construction | New Grad Field Engineer I | — | Renton, WA | — | 109d | [apply](https://careers-fdcorp.icims.com/jobs/9054/new-grad-field-engineer-i/job?in_iframe=1) |
-| Flat Iron Construction | New College Grad Field Engineer- Sacramento Projects | — | Sacramento, CA | — | 109d | [apply](https://careers-fdcorp.icims.com/jobs/9197/new-college-grad-field-engineer--sacramento-projects/job?in_iframe=1) |
-| Flatiron Construction | New College Grad Field Engineer - Bay Area Projects | — | Concord, CA | — | 109d | [apply](https://careers-fdcorp.icims.com/jobs/9198/new-college-grad-field-engineer---bay-area-projects/job?in_iframe=1) |
-| Flatiron Construction | New College Grad Field Engineer | — | Redding, CA +3 | — | 109d | [apply](https://careers-fdcorp.icims.com/jobs/9199/new-college-grad-field-engineer/job?in_iframe=1) |
-| Flat Iron Construction | Field Engineer - New College Grad | — | Austin, TX | — | 109d | [apply](https://careers-fdcorp.icims.com/jobs/8376/field-engineer---new-college-grad/job?in_iframe=1) |
-| Phase Matrix | Early Career Field Service Engineer, Power & Water Solutions | — | Pittsburgh, PA | — | 109d | [apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010371) |
-| DIGCO | Design Engineer I - Transmission Line - (New Grad) | — | Portland, OR | — | 109d | [apply](https://careers2-quanta.icims.com/jobs/18204/design-engineer-i---transmission-line---%28new-grad%29/job?hub=15&amp;in_iframe=1) |
-| The ComTran Group | Design Engineer I - Transmission Line - (New Grad) | — | St Louis, MO +9 | — | 109d | [apply](https://careers2-quanta.icims.com/jobs/18379/design-engineer-i---transmission-line---%28new-grad%29/job?hub=15&amp;in_iframe=1) |
-| PJ Helicopters | Design Engineer I - Transmission Line - (New Grad) | — | Houston, TX | — | 109d | [apply](https://careers2-quanta.icims.com/jobs/18193/design-engineer-i---transmission-line---%28new-grad%29/job?hub=15&amp;in_iframe=1) |
-| DIGCO | Design Engineer I - Substation - (New Grad) | — | Baton Rouge, LA +1 | — | 109d | [apply](https://careers2-quanta.icims.com/jobs/18243/design-engineer-i---substation---%28new-grad%29/job?hub=15&amp;in_iframe=1) |
-| Quanta Government Solutions | Design Engineer I - Substation - (New Grad) | — | Lone Tree, CO +5 | — | 109d | [apply](https://careers2-quanta.icims.com/jobs/18241/design-engineer-i---substation---%28new-grad%29/job?hub=15&amp;in_iframe=1) |
-| QUES | Design Engineer I - Substation - (New Grad) | — | Houston, TX | — | 109d | [apply](https://careers2-quanta.icims.com/jobs/18232/design-engineer-i---substation---%28new-grad%29/job?hub=15&amp;in_iframe=1) |
-| Applied Materials Korea | Applied Early Career Program Field Service Engineer | — | Phoenix, AZ | — | 110d | [apply](https://jobs.appliedmaterials.com/job/phoenix/applied-early-career-program-field-service-engineer/95/94018032656) |
-| Applied Materials Korea | Applied Early Career Installation Team Field Service Engineer | — | Boise, ID | — | 110d | [apply](https://jobs.appliedmaterials.com/job/boise/applied-early-career-installation-team-field-service-engineer/95/96992522768) |
-| Applied Materials Korea | 2027 Field Service Engineer New College Graduate Rotational Program Bachelor S Degree | 2027 | Phoenix, AZ | — | 110d | [apply](https://jobs.appliedmaterials.com/job/phoenix/2027-field-service-engineer-new-college-graduate-rotational-program-bachelor-s-degree/95/96768950224) |
-| THOR Solutions | Naval Architect, Junior | — | Washington, DC | $60,000–$90,000 | 110d | [apply](https://thorsolutionsllc.applytojob.com/apply/tWEnb8iEkF/Naval-Architect-Junior) |
-| Framatome North America | Early Careers Nuclear Engineer I (Richland) | — | Richland, WA | $86,000–$91,000 | 110d | [apply](https://careers-framatome.icims.com/jobs/3384/early-careers-nuclear-engineer-i-%28richland%29/job?in_iframe=1) |
-| Framatome North America | Early Careers Nuclear Engineer I (Lynchburg) | — | Lynchburg, VA | $78,000–$82,000 | 110d | [apply](https://careers-framatome.icims.com/jobs/3383/early-careers-nuclear-engineer-i-%28lynchburg%29/job?in_iframe=1) |
-| Warren Equipment | Technician Development Trainee | — | Brownfield, TX | — | 110d | [apply](https://recruiting2.ultipro.com/WAR1007/JobBoard/c797a398-9b95-4930-bf05-5a0dd78b6bca/OpportunityDetail?opportunityId=9bc6189c-0257-40b0-b419-20afc8d5d7dc) |
-| AECOM | Entry Level Roadway Design Engineer | — | Murray, UT | — | 110d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000146058430) |
-| Goodwin Recruiting | A0wr7000003ayudma0 Jr Field Service Engineer Allendale New Jersey | — | Allendale, NJ | $35.00/hr | 111d | [apply](https://www.goodwinrecruiting.com/job/a0wr7000003ayudma0-jr-field-service-engineer-allendale-new-jersey) |
-| SpaceX | New Graduate Engineer, Propulsion (Starship) | — | Starbase, TX | — | 111d | [apply](https://boards.greenhouse.io/spacex/jobs/8729085002?gh_jid=8729085002) |
-| SpaceX | New Graduate Engineer, GNC- '26/'27 (Starlink) | — | Redmond, WA | — | 111d | [apply](https://boards.greenhouse.io/spacex/jobs/8696105002?gh_jid=8696105002) |
-| Torch Technologies | Junior Propulsion Engineer | — | Redstone Arsenal, AL | — | 111d | [apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Redstone-Arsenal-AL/Junior-Propulsion-Engineer_R1586) |
-| Ardurra | Entry-Level Aviation Engineer | — | Boise, ID | — | 111d | [apply](https://recruiting.ultipro.com/KIN1006KEAI/JobBoard/8e199c52-6215-4abe-8c26-7a342cd4ff7e/OpportunityDetail?opportunityId=b93b098c-dbc0-47c3-941a-1439021d98c1) |
-| Turner Construction | Entry Level Field Engineer- South Florida | — | Miami, FL | — | 112d | [apply](https://turnerconstruction.csod.com/ux/ats/careersite/2/job/20684?c=turnerconstruction) |
-| Turner Construction | Entry Level Field Engineer- Orlando | — | Orlando, FL | — | 112d | [apply](https://turnerconstruction.csod.com/ux/ats/careersite/2/job/20686?c=turnerconstruction) |
-| Turner Construction | Entry Level Field Engineer, 2027 - Connecticut | 2027 | Shelton, CT | — | 112d | [apply](https://turnerconstruction.csod.com/ux/ats/careersite/2/job/21489?c=turnerconstruction) |
-| Turner Construction | Entry Level Field Engineer, 2027 - Buffalo | 2027 | Buffalo, NY | — | 112d | [apply](https://turnerconstruction.csod.com/ux/ats/careersite/2/job/21254?c=turnerconstruction) |
+| Gehl Food & Beverage | Field Service Engineer Trainee | — | Germantown, WI | — | today | [apply](https://recruiting.paylocity.com/recruiting/jobs/Details/4702027/a66cd574-0b8d-43ad-8d59-fdeae22ced45) |
+| AECOM | Entry-Level Roadway Design Engineer - Hiring Event with AECOM - Coral Gables, FL | — | Tampa, FL +1 | — | 1d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000169430219) |
+| Voyager Technologies | GNC Engineer Entry Level | — | Pittsburgh, PA | — | 1d | [apply](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4568530009) |
+| WSP | Early Career Plumbing Design Engineer | — | Atlanta, GA | — | 2d | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101977) |
+| GlobalFoundries | CPU IP Design Engineer (2027 New College Graduate) | 2027 | Santa Clara, CA | — | 3d | [apply](https://globalfoundries.eightfold.ai/careers/job/563980770505809) |
+| Amentum | Junior Engineering Technician | — | Norfolk, VA +1 | — | 4d | [apply](https://veterans.amentumcareers.com/jobs/junior-engineering-technician/5E083538A8B14121AFF6F28A223241CE) |
+| Aecon Group | Charlotte Junior Engineer%2C Instrumentation &amp; Controls NC 28201 | — | Charlotte, NC | — | 5d | [apply](https://jobs.aecon.com/job/Charlotte-Junior-Engineer%2C-Instrumentation-&amp;-Controls-NC-28201/609192217/) |
+| Quest Global | Junior Delivery Assurance Field Engineer | — | Remote | — | 9d | [apply](https://careers.quest-global.com/global/en/job/P-125724/Junior-Delivery-Assurance-Field-Engineer) |
+| Piramal Pharma Solutions | Trainee - Engineering | — | Ennore, TN | — | 12d | [apply](https://piramalpharma.wd102.myworkdayjobs.com/PIRAMAL_EXTERNAL_CAREERS/job/Ennore-TN/Trainee---Engineering_R00005752) |
+| Healthcare IT Resources | Surgery Field Engineer Apprentice New Orleans | — | Remote | — | 14d | [apply](https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4050907EXTERNALENGLOBAL/Surgery-Field-Engineer-Apprentice-New-Orleans) |
+| KLA | Semiconductor Field Service Engineer - New College Grads | — | Boise, ID | — | 15d | [apply](https://kla.wd1.myworkdayjobs.com/UR/job/Boise-ID/Semiconductor-Field-Service-Engineer---New-College-Grads_2639745) |
+| LOCKHEED MARTIN | Design Engineer Asc - Early Career | — | Fort Worth, TX | — | 15d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478040078) |
+| LOCKHEED MARTIN | Aeronautical Engineer - Early Career | — | Marietta, GA | — | 15d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478490866) |
+| Westinghouse Electric | Cranberry Township Fleet Design Engineer %28early career%29 PA 16066 | — | Cranberry Township, PA | — | 17d | [apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Fleet-Design-Engineer-%28early-career%29-PA-16066/1458925200/) |
+| Flatiron Construction | New Grad Field Engineer I | — | Renton, WA +1 | — | 17d | [apply](https://careers-fdcorp.icims.com/jobs/10984/new-grad-field-engineer-i/job?in_iframe=1) |
+| LOCKHEED MARTIN | Engineering Aide Sr (Optical Systems) -Entry Level/Hourly | — | Louisville, CO | — | 20d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478361897) |
+| Healthcare IT Resources | Field Service Engineer Apprentice Nashville TN | — | Remote, TN | — | 20d | [apply](https://careers.gehealthcare.com/fr/fr/job/GEVGHLGLOBALR4050405EXTERNALFRFR/Field-Service-Engineer-Apprentice-Nashville-TN) |
+| Healthcare IT Resources | Field Service Engineer Apprentice | — | Remote, OH +4 | — | 20d | [apply](https://careers.gehealthcare.com/fr/fr/job/GEVGHLGLOBALR4051035EXTERNALFRFR/Field-Service-Engineer-Apprentice) |
+| Healthcare IT Resources | Field Service Engineer Apprentice San Antonio | — | Remote, TX | — | 21d | [apply](https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4050470EXTERNALENGLOBAL/Field-Service-Engineer-Apprentice-San-Antonio) |
+| Healthcare IT Resources | Field Service Engineer Apprentice Minneapolis MN | — | Remote, MN | — | 21d | [apply](https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4050367EXTERNALENGLOBAL/Field-Service-Engineer-Apprentice-Minneapolis-MN) |
+| Healthcare IT Resources | Field Service Engineer Apprentice Houston Metro | — | Remote, TX | — | 21d | [apply](https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4050431EXTERNALENGLOBAL/Field-Service-Engineer-Apprentice-Houston-Metro) |
+| Healthcare IT Resources | Field Engineer Apprentice Richmond VA | — | Richmond, VA | — | 21d | [apply](https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4051053EXTERNALENGLOBAL/Field-Engineer-Apprentice-Richmond-VA) |
+| Healthcare IT Resources | Field Engineer Apprentice Florida | — | Remote, FL | — | 21d | [apply](https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4051057EXTERNALENGLOBAL/Field-Engineer-Apprentice-Florida) |
+| Kimley-Horn | Entry Level Mechanical Engineering Analyst- Land Development | — | Frisco, TX | — | 21d | [apply](https://careers-kimley-horn.icims.com/jobs/32650/login) |
+| Kimley-Horn | Entry Level Mechanical Engineering Analyst | — | Richardson, TX | — | 21d | [apply](https://careers-kimley-horn.icims.com/jobs/32658/login) |
+| LOCKHEED MARTIN | Stress Analysis Engineer - Early Career | — | Fort Worth, TX | — | 23d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996476859265) |
+| LOCKHEED MARTIN | Service Life Analysis Engineer - Early Career | — | Fort Worth, TX +1 | — | 23d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477503126) |
+| Nesco Resource | Mechanical Technician Trainee In Skilled Trades Jobs | — | Katy, TX | $25.00/hr–$29.00/hr | 23d | [apply](https://www.nescoresource.com/job-details/mechanical-technician-trainee-in-skilled-trades-jobs-1828464) |
+| Kimley-Horn | Entry Level Land Development Engineering Analyst | — | Lakeland, FL | — | 23d | [apply](https://careers-kimley-horn.icims.com/jobs/32218/login) |
+| MasTec Industrial | Jr. Project Field Engineer- Civil | — | MANASSAS PARK, VA | — | 23d | [apply](https://lemcareers-mastec.icims.com/jobs/77996/login) |
+| Tighe & Bond | Entry Level Staff Engineer - Traffic Design | — | Westfield, MA | $67,088–$88,053 | 24d | [apply](https://careers-tighebond.icims.com/jobs/2159/entry-level-staff-engineer---traffic-design/job?in_iframe=1) |
+| Kimley-Horn | Entry Level Roadway Engineering Analyst | — | Bradenton, FL | — | 29d | [apply](https://careers-kimley-horn.icims.com/jobs/30725/login) |
+| Shimmick | New Grad- Field Engineer | — | CA +2 | — | 30d | [apply](https://careers-shimmick.icims.com/jobs/2947/new-grad--field-engineer/job?in_iframe=1) |
+| Halliburton | Field Engineer Entry Level Experienced Measurement Logging While Drilling | — | Prudhoe Bay, AK | — | 32d | [apply](https://careers.halliburton.com/job/prudhoe-bay/field-engineer-entry-level-experienced-measurement-logging-while-drilling/543/98246025424) |
+| Dragados USA | New College Grad Field Engineer | — | Havre De Grace, MD | — | 33d | [apply](https://careers-fdcorp.icims.com/jobs/9931/new-college-grad-field-engineer/job?in_iframe=1) |
+| GlobalFoundries | Facilities Engineering Technician, Bulk & Specialty Gas - Associates Degree (2027 New College Graduate) | 2027 | Essex, VT | — | 33d | [apply](https://globalfoundries.eightfold.ai/careers/job/563980770506571) |
+| Flatiron Construction | Field Engineer - New College Grad | — | Phoenix, AZ | — | 33d | [apply](https://careers-fdcorp.icims.com/jobs/9678/field-engineer---new-college-grad/job?in_iframe=1) |
+| Amentum | Junior Stress Analyst | — | Houston, TX | — | 33d | [apply](https://veterans.amentumcareers.com/jobs/junior-stress-analyst/5CC1BEEEC27E44DA9876C1C3796F0924) |
+| Amentum | Early Career Spaceflight Hardware Propulsion Engineer | — | Houston, TX | — | 33d | [apply](https://veterans.amentumcareers.com/jobs/early-career-spaceflight-hardware-propulsion-engineer/5A73E8E25DC34B468D76F1BD2E18F0C5) |
+| Eight Sleep | New Grad - Engineering (full-time) | — | New York City, NY | — | 33d | [apply](https://jobs.ashbyhq.com/eightsleep/1ea47d9f-b325-4fbb-a59e-f13646ad092c) |
+| AMERICAN SYSTEMS | Junior Naval Architect | — | Washington, DC | $85,000–$91,000 | 33d | [apply](https://careers-americansystems.icims.com/jobs/5191/junior-naval-architect/job?in_iframe=1) |
+| SpaceX | New Graduate Engineer, Propulsion (Raptor) | — | Hawthorne, CA | — | 33d | [apply](https://boards.greenhouse.io/spacex/jobs/8957363002?gh_jid=8957363002) |
+| SpaceX | New Graduate Engineer, Aerospace Software (Starfall) | — | Hawthorne, CA | — | 33d | [apply](https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002) |
+| Eight Sleep | New Grad - Engineering | — | New York City, NY | — | 33d | [apply](https://jobs.ashbyhq.com/eightsleep/4bb1a9f1-bbad-4729-bccb-7a17f5601a79) |
+| TekSynap | Junior AV/VTC Design Engineer | — | Herndon, VA | — | 33d | [apply](https://careers-teksynap.icims.com/jobs/10195/junior-av-vtc-design-engineer/job?in_iframe=1) |
+| Pulice | Field Engineer - New College Grad | — | Phoenix, AZ | — | 33d | [apply](https://careers-pulice.icims.com/jobs/9678/field-engineer---new-college-grad/job?in_iframe=1) |
+| Black & Veatch | Orlando Junior Engineering Technician FL 32801 | — | Orlando, FL | — | 33d | [apply](https://careers.bv.com/job/Orlando-Junior-Engineering-Technician-FL-32801/1457832133/) |
+| NANA Worley | Start-up Field Engineer - North Slope, AK - Rotational | — | AK | — | 33d | [apply](https://nanaworley-nana.icims.com/jobs/27795/start-up-field-engineer---north-slope%2c-ak---rotational/job?in_iframe=1) |
+| Nesco Resource | Design Engineer Role Entry Level In Engineering Jobs | — | Troy, NY | $50,000–$60,000 | 33d | [apply](https://www.nescoresource.com/job-details/design-engineer-role-entry-level-in-engineering-jobs-1809681) |
+| LOCKHEED MARTIN | Flight Test Discipline Engineer - Early Career | — | Marietta, GA | — | 33d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477383043) |
+| Shield AI | Engineer I, Flight Test - New Grad - 6219 | — | San Diego, CA | $77,000–$115,000 | 33d | [apply](https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6) |
+| Flatiron Construction | New College Grad Field Engineer- Nor Cal Projects | — | Sacramento, CA | — | 33d | [apply](https://careers-fdcorp.icims.com/jobs/9197/new-college-grad-field-engineer--nor-cal-projects/job?in_iframe=1) |
+| General Matter | Field Engineer (New Grad) | — | Paducah, KY | — | 60d | [apply](https://job-boards.greenhouse.io/generalmatter/jobs/5466633008) |
+| Sargent Lundy | Piping Stress Engineer 1 (Entry-Level) - Nuclear | — | Chattanooga, TN +1 | — | 65d | [apply](https://careers-sargentlundy.icims.com/jobs/28408/piping-stress-engineer-1-%28entry-level%29---nuclear/job?in_iframe=1) |
+| Shimmick | New Grad- Traveling Field Engineer (Mission Critical) | — | Point Pleasant, WV | — | 66d | [apply](https://careers-shimmick.icims.com/jobs/3136/new-grad--traveling-field-engineer-%28mission-critical%29/job?in_iframe=1) |
+| Nova Engineering and Environmental | Entry-level Geotechnical Field Engineer (EIT) | — | Kennesaw, GA | — | 72d | [apply](https://recruiting.ultipro.com/NOV1013NOVAE/JobBoard/aecd1e88-706d-4e88-b1ad-814f7103d3a9/OpportunityDetail?opportunityId=d54454ee-536c-4097-88fd-2a27c6532078) |
+| Nova Engineering and Environmental | Entry-level CMT Field Engineer | — | Norcross, GA | — | 72d | [apply](https://recruiting.ultipro.com/NOV1013NOVAE/JobBoard/aecd1e88-706d-4e88-b1ad-814f7103d3a9/OpportunityDetail?opportunityId=c7981344-c91d-4133-81d7-0b13f3707300) |
+| Sargent Lundy | Piping Stress Engineer 1 (Entry-Level) - Nuclear (January 2027) | 2027 | Chicago, IL +1 | — | 74d | [apply](https://careers-sargentlundy.icims.com/jobs/28069/piping-stress-engineer-1-%28entry-level%29---nuclear-%28january-2027%29/job?in_iframe=1) |
+| Beyond New Horizons | Junior Design Engineer | — | Arnold AFB, TN | — | 77d | [apply](https://careers-bnh.icims.com/jobs/25313/junior-design-engineer/job?in_iframe=1) |
+| Core One | Field Engineer - Junior | — | Sterling, VA | — | 78d | [apply](https://job-boards.greenhouse.io/coreone/jobs/8885953002) |
+| LOCKHEED MARTIN | Engineering Aide Sr-Entry Level Hourly | — | King of Prussia, PA | — | 79d | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477278414) |
+| Torch Technologies | Entry-Level Design Engineer/Analyst | — | Huntsville, AL | — | 87d | [apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Entry-Level-Design-Engineer-Analyst_R1997) |
+| Element Technologies | Entry Level Mechanical Technician | — | Longmont, CO | — | 88d | [apply](https://element-ext-us.icims.com/jobs/20181/entry-level-mechanical-technician/job?hub=11&amp;in_iframe=1) |
+| Peraton Labs | Junior Mechanical Technician (NASA Ballon Program) | — | Palestine, TX | — | 88d | [apply](https://careers-peraton.icims.com/jobs/171571/junior-mechanical-technician-%28nasa-ballon-program%29/job?in_iframe=1) |
+| Turner Construction | Entry Level Field Engineer - Haskell | — | Lueders, TX | — | 96d | [apply](https://turnerconstruction.csod.com/ux/ats/careersite/2/job/21831?c=turnerconstruction) |
+| SNYDER | Entry Level Vertical Structures Engineer - Buildings | — | Cedar Rapids, IA +2 | — | 100d | [apply](https://jobs-snyder-associates.icims.com/jobs/1522/login) |
+| Flatiron Construction | New College Grad-Field Engineer | — | Atlanta, GA | — | 101d | [apply](https://careers-fdcorp.icims.com/jobs/8124/new-college-grad-field-engineer/job?in_iframe=1) |
+| Turner Construction | Entry-Level Field Engineer - Cincinnati/Trenton/Kentucky | — | Cincinnati, OH | — | 102d | [apply](https://turnerconstruction.csod.com/ux/ats/careersite/2/job/21765?c=turnerconstruction) |
+| General Matter | Nuclear Engineer (New Grad) | — | Los Angeles, CA | — | 102d | [apply](https://job-boards.greenhouse.io/generalmatter/jobs/5375961008) |
+| Peraton | Mechanical Technician - Junior Level (NASA Ballon Program) | — | Palestine, TX | — | 105d | [apply](https://careers-peraton.icims.com/jobs/171009/mechanical-technician---junior-level-%28nasa-ballon-program%29/job?in_iframe=1) |
+| Kleinfelder | Entry Level Field Engineer | — | Austin, TX | — | 105d | [apply](https://careers-kleinfelder.icims.com/jobs/10210/entry-level-field-engineer/job?in_iframe=1) |
+| Enercon Services | New Graduate- Associate Safety Analysis Engineer - Nuclear Services Team | — | Kennesaw, GA | — | 106d | [apply](https://collegecareers-enercon.icims.com/jobs/4222/login) |
+| Enercon Services | New Graduate- Associate Pipe Stress Engineer - Nuclear Design Team | — | Kennesaw, GA | — | 106d | [apply](https://collegecareers-enercon.icims.com/jobs/4507/login) |
+| Enercon Services | New Graduate- Associate Mechanical Analysis Engineer - Nuclear Services Team | — | Kennesaw, GA | — | 106d | [apply](https://collegecareers-enercon.icims.com/jobs/4224/login) |
+| Enercon Services | New Graduate- Associate Electrical Analysis Engineer - Nuclear Services Team | — | Kennesaw, GA | — | 106d | [apply](https://collegecareers-enercon.icims.com/jobs/4223/login) |
+| Turner Construction | Entry Level Field Engineer - Toledo | — | Toledo, OH | — | 106d | [apply](https://turnerconstruction.csod.com/ux/ats/careersite/2/job/21747?c=turnerconstruction) |
+| Turner Construction | Entry Level Field Engineer - Detroit | — | Detroit, MI | — | 106d | [apply](https://turnerconstruction.csod.com/ux/ats/careersite/2/job/21749?c=turnerconstruction) |
+| Simpson Gumpertz & Heger | Field Engineer (Entry-level) – Water Infrastructure | — | Houston, TX | — | 107d | [apply](https://www.sgh.com/careers/job-openings/view-job/8810595002?gh_jid=8810595002) |
+| Skanska | New Grad Field Engineer I (Steel Bridge Construction) | — | Carteret, NJ | — | 107d | [apply](https://careers-skanska.icims.com/jobs/9157/login) |
+| Skanska | New Grad Field Engineer I (Heavy Civil Construction) | — | Queens, NY +5 | — | 107d | [apply](https://careers-skanska.icims.com/jobs/9159/login) |
+| Skanska | New Grad Field Engineer I (Geotechnical Construction) | — | Maspeth, NY | — | 107d | [apply](https://careers-skanska.icims.com/jobs/9161/login) |
+| IEA Constructors LLC, a MasTec | Jr. Project Field Engineer- Civil | — | MANASSAS PARK, VA | — | 108d | [apply](https://lemcareers-mastec.icims.com/jobs/68343/login) |
+| Nationwide-CO | Field Engineer - Primoris Renewable Energy (Early Careers 2025-2026) | 2025 | Aurora, CO | — | 110d | [apply](https://recruiting2.ultipro.com/PRI1028PSC/JobBoard/a908860d-c2d3-4d3f-9a9d-a1f47c3246dd/OpportunityDetail?opportunityId=7e9abc71-85be-4102-b0fa-2f3b4780b702) |
+| Flat Iron Construction | New Grad Field Engineer I | — | Renton, WA | — | 110d | [apply](https://careers-fdcorp.icims.com/jobs/9054/new-grad-field-engineer-i/job?in_iframe=1) |
+| Flatiron Construction | New College Grad Field Engineer - Bay Area Projects | — | Concord, CA | — | 110d | [apply](https://careers-fdcorp.icims.com/jobs/9198/new-college-grad-field-engineer---bay-area-projects/job?in_iframe=1) |
+| Flatiron Construction | New College Grad Field Engineer | — | Redding, CA +3 | — | 110d | [apply](https://careers-fdcorp.icims.com/jobs/9199/new-college-grad-field-engineer/job?in_iframe=1) |
+| DIGCO | Design Engineer I - Transmission Line - (New Grad) | — | Portland, OR | — | 110d | [apply](https://careers2-quanta.icims.com/jobs/18204/design-engineer-i---transmission-line---%28new-grad%29/job?hub=15&amp;in_iframe=1) |
+| The ComTran Group | Design Engineer I - Transmission Line - (New Grad) | — | St Louis, MO +9 | — | 110d | [apply](https://careers2-quanta.icims.com/jobs/18379/design-engineer-i---transmission-line---%28new-grad%29/job?hub=15&amp;in_iframe=1) |
+| PJ Helicopters | Design Engineer I - Transmission Line - (New Grad) | — | Houston, TX | — | 110d | [apply](https://careers2-quanta.icims.com/jobs/18193/design-engineer-i---transmission-line---%28new-grad%29/job?hub=15&amp;in_iframe=1) |
+| DIGCO | Design Engineer I - Substation - (New Grad) | — | Baton Rouge, LA +1 | — | 110d | [apply](https://careers2-quanta.icims.com/jobs/18243/design-engineer-i---substation---%28new-grad%29/job?hub=15&amp;in_iframe=1) |
+| Quanta Government Solutions | Design Engineer I - Substation - (New Grad) | — | Lone Tree, CO +5 | — | 110d | [apply](https://careers2-quanta.icims.com/jobs/18241/design-engineer-i---substation---%28new-grad%29/job?hub=15&amp;in_iframe=1) |
+| QUES | Design Engineer I - Substation - (New Grad) | — | Houston, TX | — | 110d | [apply](https://careers2-quanta.icims.com/jobs/18232/design-engineer-i---substation---%28new-grad%29/job?hub=15&amp;in_iframe=1) |
+| Applied Materials Korea | Applied Early Career Program Field Service Engineer | — | Phoenix, AZ | — | 111d | [apply](https://jobs.appliedmaterials.com/job/phoenix/applied-early-career-program-field-service-engineer/95/94018032656) |
+| Applied Materials Korea | Applied Early Career Installation Team Field Service Engineer | — | Boise, ID | — | 111d | [apply](https://jobs.appliedmaterials.com/job/boise/applied-early-career-installation-team-field-service-engineer/95/96992522768) |
+| Applied Materials Korea | 2027 Field Service Engineer New College Graduate Rotational Program Bachelor S Degree | 2027 | Phoenix, AZ | — | 111d | [apply](https://jobs.appliedmaterials.com/job/phoenix/2027-field-service-engineer-new-college-graduate-rotational-program-bachelor-s-degree/95/96768950224) |
+| THOR Solutions | Naval Architect, Junior | — | Washington, DC | $60,000–$90,000 | 111d | [apply](https://thorsolutionsllc.applytojob.com/apply/tWEnb8iEkF/Naval-Architect-Junior) |
+| Framatome North America | Early Careers Nuclear Engineer I (Richland) | — | Richland, WA | $86,000–$91,000 | 111d | [apply](https://careers-framatome.icims.com/jobs/3384/early-careers-nuclear-engineer-i-%28richland%29/job?in_iframe=1) |
+| Framatome North America | Early Careers Nuclear Engineer I (Lynchburg) | — | Lynchburg, VA | $78,000–$82,000 | 111d | [apply](https://careers-framatome.icims.com/jobs/3383/early-careers-nuclear-engineer-i-%28lynchburg%29/job?in_iframe=1) |
+| Warren Equipment | Technician Development Trainee | — | Brownfield, TX | — | 111d | [apply](https://recruiting2.ultipro.com/WAR1007/JobBoard/c797a398-9b95-4930-bf05-5a0dd78b6bca/OpportunityDetail?opportunityId=9bc6189c-0257-40b0-b419-20afc8d5d7dc) |
+| AECOM | Entry Level Roadway Design Engineer | — | Murray, UT | — | 111d | [apply](https://jobs.smartrecruiters.com/AECOM2/744000146058430) |
+| Goodwin Recruiting | A0wr7000003ayudma0 Jr Field Service Engineer Allendale New Jersey | — | Allendale, NJ | $35.00/hr | 112d | [apply](https://www.goodwinrecruiting.com/job/a0wr7000003ayudma0-jr-field-service-engineer-allendale-new-jersey) |
+| SpaceX | New Graduate Engineer, Propulsion (Starship) | — | Starbase, TX | — | 112d | [apply](https://boards.greenhouse.io/spacex/jobs/8729085002?gh_jid=8729085002) |
+| SpaceX | New Graduate Engineer, GNC- '26/'27 (Starlink) | — | Redmond, WA | — | 112d | [apply](https://boards.greenhouse.io/spacex/jobs/8696105002?gh_jid=8696105002) |
+| Torch Technologies | Junior Propulsion Engineer | — | Redstone Arsenal, AL | — | 112d | [apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Redstone-Arsenal-AL/Junior-Propulsion-Engineer_R1586) |
+| Ardurra | Entry-Level Aviation Engineer | — | Boise, ID | — | 112d | [apply](https://recruiting.ultipro.com/KIN1006KEAI/JobBoard/8e199c52-6215-4abe-8c26-7a342cd4ff7e/OpportunityDetail?opportunityId=b93b098c-dbc0-47c3-941a-1439021d98c1) |
+| Turner Construction | Entry Level Field Engineer- South Florida | — | Miami, FL | — | 113d | [apply](https://turnerconstruction.csod.com/ux/ats/careersite/2/job/20684?c=turnerconstruction) |
+| Turner Construction | Entry Level Field Engineer- Orlando | — | Orlando, FL | — | 113d | [apply](https://turnerconstruction.csod.com/ux/ats/careersite/2/job/20686?c=turnerconstruction) |
+| Turner Construction | Entry Level Field Engineer, 2027 - Connecticut | 2027 | Shelton, CT | — | 113d | [apply](https://turnerconstruction.csod.com/ux/ats/careersite/2/job/21489?c=turnerconstruction) |
+| Turner Construction | Entry Level Field Engineer, 2027 - Buffalo | 2027 | Buffalo, NY | — | 113d | [apply](https://turnerconstruction.csod.com/ux/ats/careersite/2/job/21254?c=turnerconstruction) |
 
 [← back to the front page](../README.md)
 
